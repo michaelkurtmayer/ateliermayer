@@ -53,7 +53,7 @@ text:
 # pane), the same at web size. In /originals as inn_water_n1_full.png; cropped centred from
 # the 5000 x 3532 PNG to 5000 x 3374 (79 px off the top and bottom), the renders' 1.48 : 1.
 # View 34, the cover before it, follows it (first under "images:").
-# (Older images, not shown: ./images/axo.jpg, plan-ground.jpg, section.jpg.)
+# (Older images, not shown: ./images/axo.jpg, section.jpg. plan-ground.jpg is the 28 Nov plan below.)
 cover: ./images/render-water.jpg
 coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 
@@ -79,6 +79,23 @@ images:
   - src: ./images/render-shore.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # The ground floor plan, 28 Nov: Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-11-28.pdf
+  # (A0 landscape, 1:50), sent by the inn plan session; his words here: "upload it in the auberge,
+  # right before the section". A Python preview of the sheet (render_v4.py), not a Rhino print;
+  # its note saying so sits in the bottom margin and is cropped off with the title lines. New on
+  # 28 Nov: the retaining walls in stipple, shore planting up to the upper bedrooms, flagstones on
+  # the court, the bedrooms' path and a new accessible ramp along the rightmost wall, the guest
+  # parking 0.84 m nearer the road, the dining and mechanical volumes 0.6 m nearer the road, rugs,
+  # the sashes back in the glazing. The section below does not have these changes yet. Exported by
+  # export_web.py (Inn_Plan_Ground: the frame 10 mm in from the sides, 20 mm from top and bottom)
+  # and copied unchanged; the 400 dpi PDF is also in /originals. This file name held the 15 Nov
+  # plan preview before (not shown since 17 Nov; in git history). FR/DE caption as on the station
+  # page (DeepL, asked as "Ground floor plan, 1:50").
+  - src: ./images/plan-ground.jpg
+    src2x: ./images/plan-ground@2x.jpg
+    size: full
+    caption: { fr: 'Plan du rez-de-chaussée', en: 'Ground floor plan', de: 'Grundriss des Erdgeschosses' }
+    scale: '1:50'
   - src: ./images/section-d.jpg
     src2x: ./images/section-d@2x.jpg
     size: full
