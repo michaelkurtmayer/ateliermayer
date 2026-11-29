@@ -74,7 +74,7 @@ coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 #   FR/DE from DeepL, asked as "<name>, <scale>" so it reads them as drawings.
 #
 # The path view (the forest path to the tower's foot) was taken off the site on
-# 19 Nov (his call). The tower's renders are the cover (D3) and view 5 below (H2 until 28 Nov).
+# 19 Nov (his call). The tower's renders are the cover (D3) and view 5 below (at 35 mm since 29 Nov; H2 until 28 Nov).
 #
 # The three drawings: Sections_v6g/Plan_TowerV6cLookout, Section_TowerV6cLongLabelled and
 # Section_TowerV6cCrossLabelled (A1, 1:50), exported by export_web.py (Tower_Plan_Lookout,
@@ -105,7 +105,16 @@ coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 # or cables under it. The 24 Nov export is in Drawings/Archive/Web exports (before wall stipple
 # and the lookout top rail only, Nov 27)/.
 images:
-  # The tower's base since 28 Nov: view 5 at eye height 3 m (v5_eye3_current, Blender Cycles,
+  # The tower's base since 29 Nov: view 5 at 35 mm (v5_35mm_full, Blender Cycles, 1024 samples,
+  # finished 29 Nov 05:19), the same camera position and eye height (3 m) as the 28 Nov view 5
+  # below, the lens 35 mm instead of 50 mm, the camera level and the frame slid up so more of
+  # the tower shows (the roof still cut off); a low mist on the path toward the tower, no haze
+  # on the tower, the far forest's haze from 12 m; charcoal mesh, same sky, light and timber.
+  # Sent by the tower render session (his words there, 29 Nov: "Send to website to replace the
+  # other"); not in Final_Renders or the book. In /originals as tower_v5_35mm_29nov.png; cropped
+  # centred from the 3532 x 5000 PNG to 3374 x 5000 (79 px off each side). Same file name, place
+  # and caption as the 28 Nov view 5, which it replaces:
+  # The 28 Nov view 5 at eye height 3 m (v5_eye3_current, Blender Cycles,
   # 1024 samples, no denoiser, finished 28 Nov 01:07), from the south-west below the
   # platform's stone wall, looking up along the south face from the stair's side, 50 mm,
   # upright; the paving and the wall's coping in front, the forest path behind with grass
@@ -114,7 +123,7 @@ images:
   # website session to replace other tower base rendering"); not in Final_Renders or the
   # book. In /originals as tower_v5_eye3_current_28nov.png; cropped centred from the 3532 x
   # 5000 PNG to 3374 x 5000 (79 px off each side), the renders' 1.48 : 1.
-  # It replaces H2 (h2_turned_clearing_40mm_p16_full, 25 Nov; re-rendered 27 Nov with the
+  # It replaced H2 (h2_turned_clearing_40mm_p16_full, 25 Nov; re-rendered 27 Nov with the
   # mesh inside and charcoal, h2_turned_clearing_40mm_p16_full_27nov_inset_charcoal.png; both
   # still in /originals): H1's companion, eye 2.4 m, 40 mm, square onto the tower's long face,
   # the clearing past the corner; web file render-tower-clearing.jpg, on the site 25-28 Nov.
