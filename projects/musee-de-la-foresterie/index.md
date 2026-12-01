@@ -104,6 +104,12 @@ coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 # guardrail drawn as its top rail only, round the lookout and along the stair opening, no posts
 # or cables under it. The 24 Nov export is in Drawings/Archive/Web exports (before wall stipple
 # and the lookout top rail only, Nov 27)/.
+# All three reprinted 1 Dec 14:46-14:52 in the splice session (his words there: "send the new
+# drawings to the website session"): the 28 outriggers' log splices turned into their lean plane
+# (RULES 46a), so with the bolts out each piece pulls out square to its face; both sections show
+# the outriggers' splices on all 7 storeys with the bolt heads face-on, the lookout plan the
+# outriggers' slots open outward. The previous exports are in Drawings/Archive/Web exports
+# (before leaning splices in the lean plane, Dec 1)/.
 images:
   # The tower's base since 29 Nov: view 5 at 35 mm (v5_35mm_full, Blender Cycles, 1024 samples,
   # finished 29 Nov 05:19), the same camera position and eye height (3 m) as the 28 Nov view 5

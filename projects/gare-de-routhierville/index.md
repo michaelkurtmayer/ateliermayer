@@ -91,6 +91,14 @@ images:
   # The long section reprinted again 19:56 (same session, his words there: "i dont want to
   # see the railing behind the glazing on the long section", then "Yes, send it"): the
   # platform guard seen through the glazing between the cores is gone, nothing else changed.
+  # The two plans and the cross section reprinted 1 Dec 14:23-14:25 in the splice session (his
+  # words there: "send the new drawings to the website session"): the 14 props' log splices turned
+  # into their lean plane (RULES 46a), so with the bolts out each piece pulls out square to its
+  # face. The plans change at the props only; the cross section shows the prop's two splices
+  # with the bolt heads face-on, its label "Ø300 spruce log C24" moved to the lower prop. The
+  # long section was reprinted too but its export came out identical, so it was not replaced.
+  # The previous exports are in Drawings/Archive/Web exports (before leaning splices in the lean
+  # plane, Dec 1)/.
   - src: ./images/plan-ground.jpg
     src2x: ./images/plan-ground@2x.jpg
     size: full
