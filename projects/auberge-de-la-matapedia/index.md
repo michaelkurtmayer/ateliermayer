@@ -53,7 +53,7 @@ text:
 # pane), the same at web size. In /originals as inn_water_n1_full.png; cropped centred from
 # the 5000 x 3532 PNG to 5000 x 3374 (79 px off the top and bottom), the renders' 1.48 : 1.
 # View 34, the cover before it, follows it (first under "images:").
-# (Older images, not shown: ./images/axo.jpg, section.jpg. plan-ground.jpg is the 28 Nov plan below.)
+# (Older images, not shown: ./images/axo.jpg, section.jpg. plan-ground.jpg is the 30 Nov plan below.)
 cover: ./images/render-water.jpg
 coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 
@@ -79,7 +79,16 @@ images:
   - src: ./images/render-shore.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
-  # The ground floor plan, 28 Nov: Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-11-28.pdf
+  # The ground floor plan since 30 Nov: Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-11-30.pdf,
+  # the same A0 sheet and frame, still a Python preview. Sent by the inn plan session (his words
+  # there: "Let's use this one for now. Send it to the website session to replace the other
+  # one."). New against 28 Nov: no plant stipple anywhere (the shore plants on the bank and the
+  # trees and bushes between the bedrooms are off; the bank shows its contours and the two water
+  # lines only); the short retaining wall at Bedroom 5's left end removed, the wall from the
+  # staircase running straight into Bedroom 5's front wall. Everything else as on 28 Nov.
+  # Exported the same way (export_web.py Inn_Plan_Ground, only the source changed), same file
+  # names; the 30 Nov PDF is also in /originals. The 28 Nov plan, on the site 28-30 Nov:
+  # Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-11-28.pdf
   # (A0 landscape, 1:50), sent by the inn plan session; his words here: "upload it in the auberge,
   # right before the section". A Python preview of the sheet (render_v4.py), not a Rhino print;
   # its note saying so sits in the bottom margin and is cropped off with the title lines. New on
