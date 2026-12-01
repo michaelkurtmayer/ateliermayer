@@ -43,7 +43,14 @@ text:
   de: |
     [Projektbeschreibung folgt: Standort, Programm, Konzept und Bauausführung. Zwei bis vier kurze Absätze.]
 
-# The cover since 28 Nov, the view from the water (inn_water_n1_full, Blender Cycles, 1024
+# The cover since 1 Dec: the view from the water again, the full render of 1 Dec
+# (inn_water_full_1201, Blender Cycles, 5000 x 3532), the same camera and frame as the 27 Nov
+# render below, the model now with square windows in the bedrooms' end walls and spring rods
+# under the stacked walls. Sent by the inn perspective session with the 1 Dec view 34 (his words
+# there: "send the new renders to the website session"); not in Final_Renders or the book. In
+# /originals as inn_water_full_1201.png; cropped centred to 5000 x 3374 (79 px off the top and
+# bottom), no grading. Same file name and caption.
+# The cover 28 Nov-1 Dec, the view from the water (inn_water_n1_full, Blender Cycles, 1024
 # samples, no denoiser, the glass depth fix on, finished 27 Nov 23:25): from the Matapédia,
 # the bedroom volumes on their posts with cable cross-bracing over the bank's shrubs, the
 # lounge and kitchen / dining volumes behind, the forest in haze above, the river in front.
@@ -65,7 +72,13 @@ coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 #   the project page and used as alt text; scale: shown under it (drawings only).
 #   FR/DE from DeepL, asked as "<name>, <scale>" so it reads them as drawings.
 images:
-  # View 34 since 30 Nov: the full render of 30 Nov (inn_shore_34_plates_full, Blender Cycles,
+  # View 34 since 1 Dec: the full render of 1 Dec (inn_34_full_1201, Blender Cycles, 5000 x 3532),
+  # the same camera and frame, the model now with a small square window in each bedroom's end
+  # wall, spring rods under the stacked walls and slip joint slots in the logs. Sent by the inn
+  # perspective session (his words there: "send the new renders to the website session"); not in
+  # Final_Renders or the book. In /originals as inn_34_full_1201.png; cropped centred to
+  # 5000 x 3374 (79 px off the top and bottom), no grading. Same file name, place and caption.
+  # The 30 Nov view 34, on the site 30 Nov-1 Dec (inn_shore_34_plates_full, Blender Cycles,
   # 5000 x 3532), the same camera and frame as the 26 Nov view 34 below, on the current model:
   # a steel plate under the floor, turnbuckles on the cables. Sent by the inn perspective
   # session (his words there: "Send to website session to replace the other"); not in
