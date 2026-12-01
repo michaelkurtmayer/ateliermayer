@@ -86,7 +86,14 @@ images:
   - src: ./images/render-shore.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
-  # The ground floor plan since 30 Nov: Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-11-30.pdf,
+  # The ground floor plan since 1 Dec: Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-12-01.pdf,
+  # the same A0 sheet and frame, still a Python preview. Sent with the 1 Dec section by the inn
+  # drawings session (his words there: "send the updated drawings to the website session"). New
+  # against 30 Nov: the retaining walls in front of Bedrooms 2 and 4 only along their entrance
+  # landings, the ground there regraded as soft banks whose contours leave the existing ones
+  # gradually, the court's open edge eased the same way. Exported the same way, same file names;
+  # the 1 Dec PDF is also in /originals. The 30 Nov plan, on the site 30 Nov-1 Dec:
+  # Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-11-30.pdf,
   # the same A0 sheet and frame, still a Python preview. Sent by the inn plan session (his words
   # there: "Let's use this one for now. Send it to the website session to replace the other
   # one."). New against 28 Nov: no plant stipple anywhere (the shore plants on the bank and the
@@ -112,6 +119,17 @@ images:
     size: full
     caption: { fr: 'Plan du rez-de-chaussée', en: 'Ground floor plan', de: 'Grundriss des Erdgeschosses' }
     scale: '1:50'
+  # The cross section since 1 Dec: Drawings/Inn_Plan/work/Section_Inn_v4_D_preview_2026-12-01.pdf
+  # (A1, 1:50), through the Mudroom, Lounge and Bedroom 4, sent with the 1 Dec plan (same words).
+  # A Python preview, not a Rhino print: vector lines and an embedded stipple image, so
+  # export_web.py renders the page at 600 dpi (RENDER_DPI) before cropping to the A1 frame. Drawn
+  # on the plan's ground: the parking wall and the Mudroom wall as two walls with the walkway
+  # between, a low wall on the path's river edge, no wall at Bedroom 4's pit; no shore plant
+  # stipple (the background trees stay); the legs of Bedroom 3 and the Reception seen behind the
+  # cut with their foot lines, fins and bolts; no member tags. The 1 Dec PDF is also in
+  # /originals. It replaces the 19 Nov export of Inn_Plan/Section_Inn_v4_D_A1_1-50.pdf (a Rhino
+  # print, on the site 17 Nov-1 Dec; the exports are in Drawings/Archive/Web exports (before the
+  # inn plan and section of 1 Dec, Dec 1)/).
   - src: ./images/section-d.jpg
     src2x: ./images/section-d@2x.jpg
     size: full
