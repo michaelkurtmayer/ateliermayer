@@ -44,7 +44,14 @@ text:
     [Projektbeschreibung folgt: Standort, Programm, Konzept und Bauausführung. Zwei bis vier kurze Absätze.]
 
 # The cover (and the home photo): r0189, the close view along the road face from Chemin du
-# Rang-A. Since 25 Nov the newer render of the same view (station_road_r0189_full, Blender
+# Rang-A. Since 1 Dec the re-render of 1 Dec (station_road_r0189_leansplice_full, Blender
+# Cycles, 5000 x 3532): the same camera, light, haze and everything else as the 25 Nov render
+# below, only the 14 leaning props' splices turned into their lean plane (RULES 46a), the slot
+# facing the road and the M24 heads at the sides. Sent by the splice session (his words there:
+# "send to website session"); not in Final_Renders or the book. In /originals as
+# station_road_r0189_leansplice_full.png; cropped centred to 5000 x 3374 (79 px off the top and
+# bottom), no grading. Same file name and caption.
+# The cover 25 Nov-1 Dec: the newer render of the same view (station_road_r0189_full, Blender
 # Cycles, 1024 samples, finished overnight 24-25 Nov, the speck-fixed copy): the window frames
 # a duller grey steel, the shades down. Sent by the tower render session (his words there:
 # "Send all 4 to website session"); not in Final_Renders or the book. It replaces the 19 Nov
