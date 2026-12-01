@@ -65,7 +65,14 @@ coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 #   the project page and used as alt text; scale: shown under it (drawings only).
 #   FR/DE from DeepL, asked as "<name>, <scale>" so it reads them as drawings.
 images:
-  # View 34, the inn's first render and its cover 27-28 Nov (inn_shore_34_full, Blender Cycles,
+  # View 34 since 30 Nov: the full render of 30 Nov (inn_shore_34_plates_full, Blender Cycles,
+  # 5000 x 3532), the same camera and frame as the 26 Nov view 34 below, on the current model:
+  # a steel plate under the floor, turnbuckles on the cables. Sent by the inn perspective
+  # session (his words there: "Send to website session to replace the other"); not in
+  # Final_Renders or the book. In /originals as inn_shore_34_plates_full.png; cropped centred
+  # to 5000 x 3374 (79 px off the top and bottom), no grading. Same file name, place and
+  # caption as the 26 Nov view 34, which it replaces:
+  # The 26 Nov view 34, the inn's first render and its cover 27-28 Nov (inn_shore_34_full, Blender Cycles,
   # 1024 samples, no denoiser, the speck fill on, finished 26 Nov): from the shore of the
   # Matapédia, along the glazed river side of a bedroom volume standing on its legs over the
   # bank: open top-hung windows, the bed behind the glass, a second volume further along the
@@ -73,7 +80,7 @@ images:
   # (his words there, 27 Nov: "Send to website session"); not in Final_Renders or the book. The
   # window pistons and the door up to the window head are that session's reading, not yet
   # confirmed by him. Cropped centred from the 5000 x 3532 PNG to 5000 x 3374 (79 px off the
-  # top and bottom). Second since 28 Nov, when the water view became the cover; kept on the
+  # top and bottom). Second 28-30 Nov, after the water view became the cover; kept on the
   # page as nothing said to take it off. Until 27 Nov the page had no cover and started with
   # the cross section.
   - src: ./images/render-shore.jpg
