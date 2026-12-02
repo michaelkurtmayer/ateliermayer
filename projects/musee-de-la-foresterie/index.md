@@ -43,7 +43,17 @@ text:
   de: |
     [Projektbeschreibung folgt: Standort, Programm, Konzept und Bauausführung. Zwei bis vier kurze Absätze.]
 
-# The cover since 25 Nov, the tower from the air: D3 (f1b_fly_south_40mm_meadow_p16_d3_full,
+# The cover since 2 Dec, the tower's top over the trees: option 14 (tower_14_full, Blender
+# Cycles, 1024 samples, 2 Dec), a new camera on the clear-cut hillside about 35 m out and 26 m
+# up (the lookout's height), 35 mm, upright: the roof, the lookout deck and the upper floors
+# over the treetops, the misty forest behind; the same light, haze and timber as the other
+# renders. Sent by the splice session (his words there, in order: "Send to website", "make that
+# be the main image for that project", "remove the other tower top one"); not in Final_Renders
+# or the book. In /originals as tower_14_full.png; cropped centred from the 3532 x 5000 PNG to
+# 3374 x 5000 (79 px off each side), no grading. D3 below, the cover until then, was taken off
+# the same day ("the other tower top one"); its web file render-tower-aerial.jpg is in git
+# history, its PNGs stay in /originals.
+# The cover 25 Nov-2 Dec, the tower from the air: D3 (f1b_fly_south_40mm_meadow_p16_d3_full,
 # Blender Cycles, 1024 samples, finished overnight 24-25 Nov, the speck-fixed copy): F1b's
 # view from the air, head-on from the south, 40 mm lens, overcast with fog, with the eye
 # lowered so the underside of the roof shows, and the newer model (the roof sheet on the
@@ -63,7 +73,7 @@ text:
 # station's old track view); H2 below is the view at the tower's foot now. H1 stays in
 # /originals and the thesis folder. (H1 had replaced the 18 Nov clear-cut photomontage.)
 # H2 was in turn replaced by view 5 on 28 Nov (below).
-cover: ./images/render-tower-aerial.jpg
+cover: ./images/render-tower-hillside.jpg
 coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 
 # size: full (whole width), half (two side by side) or half-right (one image on the right half)
@@ -74,7 +84,7 @@ coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 #   FR/DE from DeepL, asked as "<name>, <scale>" so it reads them as drawings.
 #
 # The path view (the forest path to the tower's foot) was taken off the site on
-# 19 Nov (his call). The tower's renders are the cover (D3) and view 5 below (at 35 mm since 29 Nov; H2 until 28 Nov).
+# 19 Nov (his call). Since 2 Dec the tower's only render is the cover, option 14; D3 (the cover until then) and view 5 (at 35 mm 29 Nov-2 Dec; H2 until 28 Nov) were taken off that day.
 #
 # The three drawings: Sections_v6g/Plan_TowerV6cLookout, Section_TowerV6cLongLabelled and
 # Section_TowerV6cCrossLabelled (A1, 1:50), exported by export_web.py (Tower_Plan_Lookout,
@@ -111,7 +121,12 @@ coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 # outriggers' slots open outward. The previous exports are in Drawings/Archive/Web exports
 # (before leaning splices in the lean plane, Dec 1)/.
 images:
-  # The tower's base since 29 Nov: view 5 at 35 mm (v5_35mm_full, Blender Cycles, 1024 samples,
+  # View 5 (the tower's base) was taken off on 2 Dec with D3, when option 14 became the cover
+  # (his words here: "publish 14, take the other two off"); since then option 14 is the tower's
+  # only render. Its web file render-tower-base.jpg is in git history; the PNGs stay in
+  # /originals. The 1 Dec re-render with the leaning splices (v5_35mm_leansplice_full, in
+  # /originals) was set up 1 Dec but never published ("Not yet"). The history of view 5:
+  # The tower's base 29 Nov-2 Dec: view 5 at 35 mm (v5_35mm_full, Blender Cycles, 1024 samples,
   # finished 29 Nov 05:19), the same camera position and eye height (3 m) as the 28 Nov view 5
   # below, the lens 35 mm instead of 50 mm, the camera level and the frame slid up so more of
   # the tower shows (the roof still cut off); a low mist on the path toward the tower, no haze
@@ -133,9 +148,6 @@ images:
   # mesh inside and charcoal, h2_turned_clearing_40mm_p16_full_27nov_inset_charcoal.png; both
   # still in /originals): H1's companion, eye 2.4 m, 40 mm, square onto the tower's long face,
   # the clearing past the corner; web file render-tower-clearing.jpg, on the site 25-28 Nov.
-  - src: ./images/render-tower-base.jpg
-    size: full
-    caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
   - src: ./images/plan-lookout.jpg
     src2x: ./images/plan-lookout@2x.jpg
     size: full
