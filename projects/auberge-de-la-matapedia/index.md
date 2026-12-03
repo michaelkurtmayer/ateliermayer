@@ -132,7 +132,24 @@ images:
     size: full
     caption: { fr: 'Plan du rez-de-chaussée', en: 'Ground floor plan', de: 'Grundriss des Erdgeschosses' }
     scale: '1:50'
-  # The cross section since 1 Dec: Drawings/Inn_Plan/work/Section_Inn_v4_D_preview_2026-12-01.pdf
+  # The cross section since 2 Dec: Drawings/Inn_Plan/work/Section_Inn_v4_D_preview_2026-12-02_beams_whole.pdf,
+  # the same A1 sheet, frame and export (RENDER_DPI 600), only the file name changed. Sent by the
+  # inn plan and section session (his words there: "Draw them all whole", then "Send it"); it
+  # replaced, before either went live, that session's earlier 2 Dec section
+  # (Section_Inn_v4_D_preview_2026-12-02.pdf, "send to website session"). New against that one:
+  # the twelve cut long beams (the Mudroom's two middle beams; in the Lounge the river-side pair
+  # and the two single beams beside it; each in the floor and the roof) drawn as whole timber,
+  # not two leaves with a black plate between; the ground and wall stipple re-laid (same density,
+  # other dot positions). New in both against 1 Dec:
+  # only the square windows (a 0.50 m square hole through the stacked wall; outside, a 0.62 m pane
+  # in a slim steel frame): one at eye level in the Mudroom's back wall, two in the Lounge (eye
+  # level on the river side, high on the street side, sill 3.20 m, head 3.70 m), one at eye level
+  # in Bedroom 4, and Bedroom 3's seen from outside behind. The Mudroom's and Lounge's bays and
+  # the high window's height are that session's picks, not yet confirmed by him. The plan above
+  # does not show these windows yet. Both 2 Dec PDFs are also in /originals; the 1 Dec exports are
+  # in Drawings/Archive/Web exports (before the inn section with square windows, Dec 2)/, the
+  # earlier 2 Dec exports in .../Web exports (before the inn section with whole beams, Dec 2)/.
+  # The cross section 1-2 Dec: Drawings/Inn_Plan/work/Section_Inn_v4_D_preview_2026-12-01.pdf
   # (A1, 1:50), through the Mudroom, Lounge and Bedroom 4, sent with the 1 Dec plan (same words).
   # A Python preview, not a Rhino print: vector lines and an embedded stipple image, so
   # export_web.py renders the page at 600 dpi (RENDER_DPI) before cropping to the A1 frame. Drawn
