@@ -79,6 +79,18 @@ images:
   - src: ./images/render-west-end.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # The two interior views since 4 Dec (his "Publish" in the website session, placed here): view 18, the
+  # waiting room on the ground floor (station18_full_1204), then view 197, the residence above, the
+  # kitchen island (station197_full_1204); Blender Cycles, 5000 x 3532, rendered 4 Dec. Sent by the
+  # interior renders session (his ask there: send them to the website session); he judges them
+  # with the inn's Bedroom 2 (view 54), in that order. Not in Final_Renders or the book. In
+  # /originals; cropped centred to 5000 x 3374 (79 px off the top and bottom), no grading.
+  - src: ./images/render-interior-ground.jpg
+    size: full
+    caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  - src: ./images/render-interior-upper.jpg
+    size: full
+    caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
   # Front 3 (the head-on view of the track facade, from between the tracks) was taken
   # off on 20 Nov, his call; it is still in the thesis folder.
   # The two plans: Sections_v6g/Plan_StationV1Ground / First (A1, 1:50), exported by

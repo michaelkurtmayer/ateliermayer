@@ -99,6 +99,16 @@ images:
   - src: ./images/render-shore.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Bedroom 2 inside since 4 Dec (his "Publish" in the website session, placed here): view 54
+  # (inn54_full_1204, Blender Cycles, 5000 x 3532, rendered 4 Dec), the two beds, the stacked log
+  # wall with the bathroom behind, the river through the open top-hung window. Sent by the
+  # interior renders session with the station's views 18 and 197 (his ask there: send them to
+  # the website session). One fault open there: hard-edged grey patches in the wall's wood
+  # texture at 100 %, so a re-render may follow. Not in Final_Renders or the book. In
+  # /originals; cropped centred to 5000 x 3374 (79 px off the top and bottom), no grading.
+  - src: ./images/render-bedroom.jpg
+    size: full
+    caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
   # The ground floor plan since 1 Dec: Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-12-01.pdf,
   # the same A0 sheet and frame, still a Python preview. Sent with the 1 Dec section by the inn
   # drawings session (his words there: "send the updated drawings to the website session"). New
