@@ -44,7 +44,16 @@ text:
     [Projektbeschreibung folgt: Standort, Programm, Konzept und Bauausführung. Zwei bis vier kurze Absätze.]
 
 # The cover (and the home photo): r0189, the close view along the road face from Chemin du
-# Rang-A. Since 6 Dec (his "Publish both" in the website session) the re-render with the new
+# Rang-A. Since 6 Dec (his "Publish" in the website session) the re-render with the
+# interiors (station_road_interior, Blender Cycles, 1024 samples, 5000 x 3532, 6 Dec): the same
+# camera, light, haze, wood, building, ground and framing as the 5 Dec render below; only what
+# shows through the glass changed: the inside views' furniture (inn-style seats, rug, lamps), the
+# new glazing (matt steel frames, 3 mm seams, 6 mm glass), the sheer curtain downstairs and the
+# upstairs curtains in the new pleated cloth, hung drawn as before (and their reflections in the
+# bolt heads and the ramp's steel). Sent by the splice session (his words there: "Yes send it").
+# In /originals as station_road_interior.png; cropped centred to 5000 x 3374 (79 px off the top
+# and bottom), no grading. Same file name and caption. The 5 Dec render, the cover 6 Dec:
+# Since 6 Dec (his "Publish both" in the website session) the re-render with the new
 # wood (station_road_newwood, Blender Cycles, 5000 x 3532, 5 Dec): the same camera, light, haze
 # and leaning splices as the 1 Dec render below; only the timber changed (smaller knots, the
 # colour matched to his spruce photo, lighter), the same new wood as the tower's option 14.
