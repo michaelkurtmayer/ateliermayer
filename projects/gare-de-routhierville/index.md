@@ -44,7 +44,14 @@ text:
     [Projektbeschreibung folgt: Standort, Programm, Konzept und Bauausführung. Zwei bis vier kurze Absätze.]
 
 # The cover (and the home photo): r0189, the close view along the road face from Chemin du
-# Rang-A. Since 1 Dec the re-render of 1 Dec (station_road_r0189_leansplice_full, Blender
+# Rang-A. Since 6 Dec (his "Publish both" in the website session) the re-render with the new
+# wood (station_road_newwood, Blender Cycles, 5000 x 3532, 5 Dec): the same camera, light, haze
+# and leaning splices as the 1 Dec render below; only the timber changed (smaller knots, the
+# colour matched to his spruce photo, lighter), the same new wood as the tower's option 14.
+# Sent by the splice session (his words there: "Send to the website session"). In /originals as
+# station_road_newwood.png; cropped centred to 5000 x 3374 (79 px off the top and bottom), no
+# grading. Same file name and caption. The 1 Dec render, the cover 1-6 Dec:
+# The re-render of 1 Dec (station_road_r0189_leansplice_full, Blender
 # Cycles, 5000 x 3532): the same camera, light, haze and everything else as the 25 Nov render
 # below, only the 14 leaning props' splices turned into their lean plane (RULES 46a), the slot
 # facing the road and the M24 heads at the sides. Sent by the splice session (his words there:
@@ -71,7 +78,15 @@ images:
   # the tracks, the station on the right; on the site 20-25 Nov), was taken off on 25 Nov
   # at his ask ("Take out the previous track render of the station"); P8 below is the
   # track view now. n48 stays in /originals and the thesis folder.
-  # The west end, upright: P8 (station_west_end_p8_full, Blender Cycles, 1024 samples, finished
+  # The west end, upright: P8. Since 6 Dec (his "Publish both" in the website session) the
+  # re-render with the new wood (station_p8_newwood, Blender Cycles, 3532 x 5000, 5 Dec): the same
+  # camera, light and haze as the 25 Nov render below; only the timber changed (smaller knots, the
+  # colour matched to his spruce photo, lighter; the railway sleepers too, being timber), the same
+  # new wood as the road view and the tower. Sent by the splice session (his words there: "Send to
+  # website session"). In /originals as station_p8_newwood.png; cropped centred to 3374 x 5000 (79
+  # px off each side), no grading. Same file name, place and caption. The 25 Nov render, on the
+  # site 25 Nov-6 Dec:
+  # P8 (station_west_end_p8_full, Blender Cycles, 1024 samples, finished
   # overnight 24-25 Nov, the speck-fixed copy), along the tracks to the station's west end, every
   # shade down, the valley sides and layered trees behind in fog. Sent with the new r0189 (his
   # words: "Send all 4 to website session"); not in Final_Renders or the book. Cropped centred
