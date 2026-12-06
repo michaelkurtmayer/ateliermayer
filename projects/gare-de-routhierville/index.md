@@ -87,7 +87,17 @@ images:
   # the tracks, the station on the right; on the site 20-25 Nov), was taken off on 25 Nov
   # at his ask ("Take out the previous track render of the station"); P8 below is the
   # track view now. n48 stays in /originals and the thesis folder.
-  # The west end, upright: P8. Since 6 Dec (his "Publish both" in the website session) the
+  # The west end, upright: P8. Since 6 Dec (his "Publish" in the website session) the
+  # re-render with the interiors (station_p8_interior, Blender Cycles, 1024 samples, 3532 x 5000,
+  # 6 Dec): the same camera, light, haze, wood, building, ground, trees and sky as the 5 Dec render
+  # below. What changed: the platform benches are the new inn-style ones (burgundy leather seat and
+  # back on a steel frame) instead of bare steel; through the glass the inside views' furniture and
+  # the new glazing, as in the road view above; on the track side each shade roller's rod held by a
+  # small rectangular steel fin through every column, and each floor's shade cables ending
+  # separately on the floor beam. Sent by the splice session (his words there: "Send to website").
+  # In /originals as station_p8_interior.png; cropped centred to 3374 x 5000 (79 px off each
+  # side), no grading. Same file name, place and caption. The 5 Dec render, on the site 6 Dec:
+  # Since 6 Dec (his "Publish both" in the website session) the
   # re-render with the new wood (station_p8_newwood, Blender Cycles, 3532 x 5000, 5 Dec): the same
   # camera, light and haze as the 25 Nov render below; only the timber changed (smaller knots, the
   # colour matched to his spruce photo, lighter; the railway sleepers too, being timber), the same
