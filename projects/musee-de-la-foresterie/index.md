@@ -43,6 +43,14 @@ text:
   de: |
     [Projektbeschreibung folgt: Standort, Programm, Konzept und Bauausführung. Zwei bis vier kurze Absätze.]
 
+# Since 5 Dec (his "Publish" in the website session) the re-render of option 14 (tower_14_newwood, Blender Cycles,
+# 1024 samples, 3532 x 5000, 5 Dec): the same camera, trees, light and air as the 2 Dec render
+# below; only the tower changed (outside it 0.4 % of pixels differ, render noise): a little haze
+# on the tower, his pick "C" on 5 Dec, so it stands out less, and the new wood (smaller knots,
+# the colour matched to his spruce photo, a little lighter). Sent by the splice session (his
+# words there: "Send the new tower image to the website session"). In /originals as
+# tower_14_newwood.png; cropped centred to 3374 x 5000 (79 px off each side), no grading. Same
+# file name and caption. The 2 Dec render, the cover 2-5 Dec:
 # The cover since 2 Dec, the tower's top over the trees: option 14 (tower_14_full, Blender
 # Cycles, 1024 samples, 2 Dec), a new camera on the clear-cut hillside about 35 m out and 26 m
 # up (the lookout's height), 35 mm, upright: the roof, the lookout deck and the upper floors
