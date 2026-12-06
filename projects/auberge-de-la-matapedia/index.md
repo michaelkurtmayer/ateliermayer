@@ -43,7 +43,14 @@ text:
   de: |
     [Projektbeschreibung folgt: Standort, Programm, Konzept und Bauausführung. Zwei bis vier kurze Absätze.]
 
-# The cover since 1 Dec: the view from the water again, the full render of 1 Dec
+# The cover since 6 Dec (his "Publish" in the website session): the view from the water
+# re-rendered with the new wood (inn_water_newwood, Blender Cycles, 5000 x 3532, 5-6 Dec): the
+# same camera, frame and model as the 1 Dec render below; only the timber changed (smaller knots,
+# lighter, a little less saturated, 1.5 mm wall seams), the same wood as the tower, the station's
+# road view and P8. Sent by the splice session (his words there, 6 Dec: "Send to website
+# session"). In /originals as inn_water_newwood.png; cropped centred to 5000 x 3374 (79 px off
+# the top and bottom), no grading. Same file name and caption. The 1 Dec render, the cover 1-6 Dec:
+# The view from the water again, the full render of 1 Dec
 # (inn_water_full_1201, Blender Cycles, 5000 x 3532), the same camera and frame as the 27 Nov
 # render below, the model now with square windows in the bedrooms' end walls and spring rods
 # under the stacked walls. Sent by the inn perspective session with the 1 Dec view 34 (his words
@@ -72,7 +79,12 @@ coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 #   the project page and used as alt text; scale: shown under it (drawings only).
 #   FR/DE from DeepL, asked as "<name>, <scale>" so it reads them as drawings.
 images:
-  # View 34 since 1 Dec: the full render of 1 Dec (inn_34_full_1201, Blender Cycles, 5000 x 3532),
+  # View 34 since 6 Dec (his "Publish" in the website session): re-rendered with the new
+  # wood (inn_34_newwood, Blender Cycles, 5000 x 3532, 6 Dec), the same camera, frame and model as
+  # the 1 Dec render below; only the timber changed, as in the water view above. Sent by the
+  # splice session with it. In /originals as inn_34_newwood.png; cropped centred to 5000 x 3374,
+  # no grading. Same file name, place and caption. The 1 Dec view 34, on the site 1-6 Dec:
+  # The full render of 1 Dec (inn_34_full_1201, Blender Cycles, 5000 x 3532),
   # the same camera and frame, the model now with a small square window in each bedroom's end
   # wall, spring rods under the stacked walls and slip joint slots in the logs. Sent by the inn
   # perspective session (his words there: "send the new renders to the website session"); not in
