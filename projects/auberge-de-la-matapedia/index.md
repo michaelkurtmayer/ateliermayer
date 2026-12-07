@@ -111,6 +111,16 @@ images:
   - src: ./images/render-shore.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Bedroom 2 inside: view 54. Since 7 Dec (his "Publish" in the website session): the full re-render inn54_towersky
+  # (Blender Cycles, 5000 x 3532, 6 Dec), the same camera and exposure (render_gain 4.8, 256 spp,
+  # denoised); the sky behind the window is now the overcast HDRI the tower interiors use, no sun
+  # lamp, the room a touch warmer; the espresso machine on the counter is a new model, Saltano's
+  # "Espresso Machine" from Sketchfab, licence CC BY-NC 4.0, which needs a credit and allows
+  # non-commercial use only (where the credit goes is his call; the site has no credits yet, and
+  # he said "publish" with the question still open). Sent
+  # by the splice session (his words there: "Send to website"). In /originals as
+  # inn54_towersky_1206.png; cropped centred to 5000 x 3374 (79 px off the top and bottom), no
+  # grading. Same file name and caption. The 4 Dec view 54, on the site 4-6 Dec:
   # Bedroom 2 inside since 4 Dec (his "Publish" in the website session, placed here): view 54
   # (inn54_full_1204, Blender Cycles, 5000 x 3532, rendered 4 Dec), the two beds, the stacked log
   # wall with the bathroom behind, the river through the open top-hung window. Sent by the
