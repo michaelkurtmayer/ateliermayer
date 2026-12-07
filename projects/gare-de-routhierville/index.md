@@ -44,7 +44,16 @@ text:
     [Projektbeschreibung folgt: Standort, Programm, Konzept und Bauausführung. Zwei bis vier kurze Absätze.]
 
 # The cover (and the home photo): r0189, the close view along the road face from Chemin du
-# Rang-A. Since 6 Dec (his "Publish" in the website session) the re-render with the
+# Rang-A. Since 6 Dec (his "Publish" in the website session) the re-render without the
+# ground floor sheers (station_road_nosheer, Blender Cycles, 5000 x 3532, 6 Dec): the same as
+# the interiors render below except the ground floor glazing, where the red sheer curtains behind
+# the glass are gone (his words there: "Leave them out" for the inside views, then "Take them out
+# there too"); about 1 % of pixels differ, all behind that glass and in faint reflections on the
+# ramp's rail. Sent by the splice session (his words there: "send road to website session"). In
+# /originals as station_road_nosheer_1206.png (station_road_interior.png from
+# …/previews/2026-12-06_station_road_nosheer/); cropped centred to 5000 x 3374 (79 px off the top
+# and bottom), no grading. Same file name and caption. The interiors render, the cover 6 Dec:
+# Since 6 Dec (his "Publish" in the website session) the re-render with the
 # interiors (station_road_interior, Blender Cycles, 1024 samples, 5000 x 3532, 6 Dec): the same
 # camera, light, haze, wood, building, ground and framing as the 5 Dec render below; only what
 # shows through the glass changed: the inside views' furniture (inn-style seats, rug, lamps), the
