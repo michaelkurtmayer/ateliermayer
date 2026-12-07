@@ -156,6 +156,18 @@ images:
   # mesh inside and charcoal, h2_turned_clearing_40mm_p16_full_27nov_inset_charcoal.png; both
   # still in /originals): H1's companion, eye 2.4 m, 40 mm, square onto the tower's long face,
   # the clearing past the corner; web file render-tower-clearing.jpg, on the site 25-28 Nov.
+  # The tower's inside since 6 Dec (his "Publish" in the website session; placed here
+  # after the cover, the splice session's guess, which he published as set up): view 7-3 (v7_3,
+  # Blender Cycles, 256 spp, denoised, 5000 x 3532, 6 Dec), a middle storey (deck 4 of 8, eye
+  # 1.65 m over the steel floor) looking north, square to the mesh wall, the stair coming up
+  # through the floor on the left; the same light and recipe as the station's views 18 and 197
+  # and the inn's view 54. New, it replaces nothing. Sent by the splice session (his words there:
+  # "send to website session"); not in Final_Renders or the book. In /originals as
+  # tower_int_v7_3_1206.png (v7_3.png from …/previews/2026-12-06_int_tower_v7_3_full/); cropped
+  # centred to 5000 x 3374 (79 px off the top and bottom), no grading.
+  - src: ./images/render-interior.jpg
+    size: full
+    caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
   - src: ./images/plan-lookout.jpg
     src2x: ./images/plan-lookout@2x.jpg
     size: full
