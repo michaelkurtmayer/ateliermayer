@@ -122,6 +122,16 @@ images:
   - src: ./images/render-west-end.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # The two interior views. Since 7 Dec (his "Publish" in the website session): both re-rendered in full with the tower
+  # interiors' sky (station18_towersky and station197_towersky, Blender Cycles, 5000 x 3532, 6-7 Dec),
+  # the same cameras and exposure (render_gain 4.8, 256 spp, denoised); the sky outside is now the
+  # overcast HDRI the tower and inn interiors use, no sun lamp. View 18 also no longer has the red
+  # sheer curtains on the road-side glazing (his "Leave them out"), so it is clearly brighter, the
+  # timber frame seen straight through the glass; view 197 barely changes. No new third-party models.
+  # Sent by the splice session (his words there: "Send to website"). In /originals as
+  # station18_towersky_1207.png and station197_towersky_1207.png; cropped centred to 5000 x 3374
+  # (79 px off the top and bottom), no grading. Same file names and captions. The 4 Dec views, on
+  # the site 4-7 Dec:
   # The two interior views since 4 Dec (his "Publish" in the website session, placed here): view 18, the
   # waiting room on the ground floor (station18_full_1204), then view 197, the residence above, the
   # kitchen island (station197_full_1204); Blender Cycles, 5000 x 3532, rendered 4 Dec. Sent by the
