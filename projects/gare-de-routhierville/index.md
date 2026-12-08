@@ -43,6 +43,13 @@ text:
   de: |
     [Projektbeschreibung folgt: Standort, Programm, Konzept und Bauausführung. Zwei bis vier kurze Absätze.]
 
+# Since 8 Dec (his "Publish" in the website session): the cover (and home photo) r0189 as a colour-film photograph
+# (station_road_reala_1208, 8 Dec): the new-wood render given a Fujicolor Reala 100 look through
+# FLUX 3, then evened out in Photoshop. Sent by the splice session (his words there, 8 Dec: "send
+# all of these to the website session"). In /originals as station_road_reala_1208.png, 2436 x 1720
+# (the FLUX output limit, about half the size of the 5000 px renders), cropped centred at its own
+# size to 2436 x 1644 (38 px off the top and bottom), not upscaled, no grading. Same file name and
+# caption. The new-wood render before it:
 # Since 8 Dec (his "publish" in the website session): the new-wood re-render of the cover (and home photo) r0189
 # (station_road_newwood_1208, Blender Cycles, 8 Dec), the live render's own view, size and frame
 # with only the wood changed: a little darker and a touch more orange-brown, about 25 % of the
@@ -103,6 +110,13 @@ images:
   # the tracks, the station on the right; on the site 20-25 Nov), was taken off on 25 Nov
   # at his ask ("Take out the previous track render of the station"); P8 below is the
   # track view now. n48 stays in /originals and the thesis folder.
+  # Since 8 Dec (his "Publish" in the website session): the west end P8 as a colour-film photograph
+  # (station_p8_reala_1208, 8 Dec): the new-wood render given a Fujicolor Reala 100 look through
+  # FLUX 3, then evened out in Photoshop. Sent by the splice session (his words there, 8 Dec: "send
+  # all of these to the website session"). In /originals as station_p8_reala_1208.png, 1720 x 2436
+  # (the FLUX output limit, about half the size of the 5000 px renders), cropped centred at its own
+  # size to 1644 x 2436 (38 px off each side), not upscaled, no grading. Same file name and caption.
+  # The new-wood render before it:
   # Since 8 Dec (his "publish" in the website session): the new-wood re-render of the west end P8
   # (station_p8_newwood_1208, Blender Cycles, 8 Dec), the live render's own view, size and frame
   # with only the wood changed: a little darker and a touch more orange-brown, about 25 % of the
