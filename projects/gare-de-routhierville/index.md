@@ -164,6 +164,12 @@ images:
   - src: ./images/render-west-end.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Since 8 Dec (his "Publish" in the website session): view 197, the kitchen upstairs, the same lamps-on picture
+  # regraded in Photoshop to match the waiting room (station197_flash_lit_matched_1208, 8 Dec):
+  # cooler darks, more neutral whites, less saturation. Sent by the splice session (his words there,
+  # 8 Dec: "Send to website session"). In /originals as station197_flash_lit_matched_1208.png, 2436
+  # x 1720, cropped centred at its own size to 2436 x 1644 (38 px off the top and bottom) as before,
+  # not upscaled, no grading here. Same file name and caption. The lamps-on photograph before it:
   # Since 8 Dec (his "Publish both" in the website session): view 197, the kitchen upstairs, from a second FLUX 3
   # night-flash run (station197_flash_lit_1208, 8 Dec) with the pendant lamps on and more textured
   # steel, evened out in Photoshop to the waiting room, the back core wall calmed locally afterwards
