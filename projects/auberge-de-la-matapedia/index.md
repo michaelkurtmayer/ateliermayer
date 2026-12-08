@@ -43,6 +43,13 @@ text:
   de: |
     [Projektbeschreibung folgt: Standort, Programm, Konzept und Bauausführung. Zwei bis vier kurze Absätze.]
 
+# Since 8 Dec (his "publish" in the website session): the new-wood re-render of the cover, the view from the water
+# (inn_water_newwood_1208, Blender Cycles, 8 Dec), the live render's own view, size and frame with
+# only the wood changed: a little darker and a touch more orange-brown, about 25 % of the members
+# weathered grey. Sent by the splice session (his words there, 8 Dec: "Send all to the website
+# session."). In /originals as inn_water_newwood_1208.png; cropped centred as before to 5000 x
+# 3374 (79 px off the top and bottom), no grading. Same file name and caption. The view from the
+# water before it, the cover 6-8 Dec:
 # The cover since 6 Dec (his "Publish" in the website session): the view from the water
 # re-rendered with the new wood (inn_water_newwood, Blender Cycles, 5000 x 3532, 5-6 Dec): the
 # same camera, frame and model as the 1 Dec render below; only the timber changed (smaller knots,
@@ -79,6 +86,13 @@ coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 #   the project page and used as alt text; scale: shown under it (drawings only).
 #   FR/DE from DeepL, asked as "<name>, <scale>" so it reads them as drawings.
 images:
+  # Since 8 Dec (his "publish" in the website session): the new-wood re-render of view 34 (inn_34_newwood_1208,
+  # Blender Cycles, 8 Dec), the live render's own view, size and frame with only the wood changed:
+  # a little darker and a touch more orange-brown, about 25 % of the members weathered grey. Sent
+  # by the splice session (his words there, 8 Dec: "Send all to the website session."). In
+  # /originals as inn_34_newwood_1208.png; cropped centred as before to 5000 x 3374 (79 px off the
+  # top and bottom), no grading. Same file name and caption. View 34 before it, on the site 6-8
+  # Dec:
   # View 34 since 6 Dec (his "Publish" in the website session): re-rendered with the new
   # wood (inn_34_newwood, Blender Cycles, 5000 x 3532, 6 Dec), the same camera, frame and model as
   # the 1 Dec render below; only the timber changed, as in the water view above. Sent by the
@@ -111,6 +125,14 @@ images:
   - src: ./images/render-shore.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Since 8 Dec (his "publish" in the website session): the new-wood re-render of view 54 (inn54_newwood_1208,
+  # Blender Cycles, 8 Dec), the live render's own view, size and frame with only the wood changed:
+  # a little darker and a touch more orange-brown, about 25 % of the members weathered grey. Sent
+  # by the splice session (his words there, 8 Dec: "Send all to the website session."). The same
+  # espresso machine (Saltano, Sketchfab, CC BY-NC 4.0), so the credit question is unchanged. In
+  # /originals as inn54_newwood_1208.png; cropped centred as before to 5000 x 3374 (79 px off the
+  # top and bottom), no grading. Same file name and caption. View 54 before it, on the site 7-8
+  # Dec:
   # Bedroom 2 inside: view 54. Since 7 Dec (his "Publish" in the website session): the full re-render inn54_towersky
   # (Blender Cycles, 5000 x 3532, 6 Dec), the same camera and exposure (render_gain 4.8, 256 spp,
   # denoised); the sky behind the window is now the overcast HDRI the tower interiors use, no sun

@@ -43,6 +43,13 @@ text:
   de: |
     [Projektbeschreibung folgt: Standort, Programm, Konzept und Bauausführung. Zwei bis vier kurze Absätze.]
 
+# Since 8 Dec (his "publish" in the website session): the new-wood re-render of the cover (and home photo) r0189
+# (station_road_newwood_1208, Blender Cycles, 8 Dec), the live render's own view, size and frame
+# with only the wood changed: a little darker and a touch more orange-brown, about 25 % of the
+# members weathered grey. Sent by the splice session (his words there, 8 Dec: "Send all to the
+# website session."). In /originals as station_road_newwood_1208.png; cropped centred as before to
+# 5000 x 3374 (79 px off the top and bottom), no grading. Same file name and caption. The render
+# without the sheers, the cover 6-8 Dec:
 # The cover (and the home photo): r0189, the close view along the road face from Chemin du
 # Rang-A. Since 6 Dec (his "Publish" in the website session) the re-render without the
 # ground floor sheers (station_road_nosheer, Blender Cycles, 5000 x 3532, 6 Dec): the same as
@@ -96,6 +103,13 @@ images:
   # the tracks, the station on the right; on the site 20-25 Nov), was taken off on 25 Nov
   # at his ask ("Take out the previous track render of the station"); P8 below is the
   # track view now. n48 stays in /originals and the thesis folder.
+  # Since 8 Dec (his "publish" in the website session): the new-wood re-render of the west end P8
+  # (station_p8_newwood_1208, Blender Cycles, 8 Dec), the live render's own view, size and frame
+  # with only the wood changed: a little darker and a touch more orange-brown, about 25 % of the
+  # members weathered grey. Sent by the splice session (his words there, 8 Dec: "Send all to the
+  # website session."). In /originals as station_p8_newwood_1208.png; cropped centred as before to
+  # 3374 x 5000 (79 px off each side), no grading. Same file name and caption. The P8 before it,
+  # on the site 6-8 Dec:
   # The west end, upright: P8. Since 6 Dec (his "Publish" in the website session) the
   # re-render with the interiors (station_p8_interior, Blender Cycles, 1024 samples, 3532 x 5000,
   # 6 Dec): the same camera, light, haze, wood, building, ground, trees and sky as the 5 Dec render
@@ -122,6 +136,14 @@ images:
   - src: ./images/render-west-end.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Since 8 Dec (his "publish" in the website session): the new-wood re-renders of the two interior views 18 and 197
+  # (station18_newwood_1208 and station197_newwood_1208, Blender Cycles, 8 Dec), the live render's
+  # own view, size and frame with only the wood changed: a little darker and a touch more
+  # orange-brown, about 25 % of the members weathered grey. Sent by the splice session (his words
+  # there, 8 Dec: "Send all to the website session."). In /originals as station18_newwood_1208.png
+  # and station197_newwood_1208.png; cropped centred as before to 5000 x 3374 (79 px off the top
+  # and bottom), no grading. Same file name and caption. The tower-sky views before them, on the
+  # site 7-8 Dec:
   # The two interior views. Since 7 Dec (his "Publish" in the website session): both re-rendered in full with the tower
   # interiors' sky (station18_towersky and station197_towersky, Blender Cycles, 5000 x 3532, 6-7 Dec),
   # the same cameras and exposure (render_gain 4.8, 256 spp, denoised); the sky outside is now the

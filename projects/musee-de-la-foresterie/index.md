@@ -43,6 +43,13 @@ text:
   de: |
     [Projektbeschreibung folgt: Standort, Programm, Konzept und Bauausführung. Zwei bis vier kurze Absätze.]
 
+# Since 8 Dec (his "publish" in the website session): the new-wood re-render of the cover, option 14
+# (tower_14_newwood_1208, Blender Cycles, 8 Dec), the live render's own view, size and frame with
+# only the wood changed: a little darker and a touch more orange-brown, about 25 % of the members
+# weathered grey. Sent by the splice session (his words there, 8 Dec: "Send all to the website
+# session."). In /originals as tower_14_newwood_1208.png; cropped centred as before to 3374 x 5000
+# (79 px off each side), no grading. Same file name and caption. The option 14 before it, the
+# cover 5-8 Dec:
 # Since 5 Dec (his "Publish" in the website session) the re-render of option 14 (tower_14_newwood, Blender Cycles,
 # 1024 samples, 3532 x 5000, 5 Dec): the same camera, trees, light and air as the 2 Dec render
 # below; only the tower changed (outside it 0.4 % of pixels differ, render noise): a little haze
@@ -156,6 +163,14 @@ images:
   # mesh inside and charcoal, h2_turned_clearing_40mm_p16_full_27nov_inset_charcoal.png; both
   # still in /originals): H1's companion, eye 2.4 m, 40 mm, square onto the tower's long face,
   # the clearing past the corner; web file render-tower-clearing.jpg, on the site 25-28 Nov.
+  # Since 8 Dec (his "publish" in the website session): the new-wood re-render of the tower's inside, view 7-3
+  # (tower_int_v7_3_1208, Blender Cycles, 8 Dec), the live render's own view, size and frame with
+  # only the wood changed: a little darker and a touch more orange-brown, about 25 % of the
+  # members weathered grey. Sent by the splice session (his words there, 8 Dec: "Send all to the
+  # website session."). Clearly darker inside than the one before, as the deck is lit mostly by
+  # light bounced off the wood; he saw it and chose to send all nine. In /originals as
+  # tower_int_v7_3_1208.png; cropped centred as before to 5000 x 3374 (79 px off the top and
+  # bottom), no grading. Same file name and caption. View 7-3 before it, on the site 6-8 Dec:
   # The tower's inside since 6 Dec (his "Publish" in the website session; placed here
   # after the cover, the splice session's guess, which he published as set up): view 7-3 (v7_3,
   # Blender Cycles, 256 spp, denoised, 5000 x 3532, 6 Dec), a middle storey (deck 4 of 8, eye
