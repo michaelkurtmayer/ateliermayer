@@ -110,6 +110,13 @@ images:
   # the tracks, the station on the right; on the site 20-25 Nov), was taken off on 25 Nov
   # at his ask ("Take out the previous track render of the station"); P8 below is the
   # track view now. n48 stays in /originals and the thesis folder.
+  # Since 8 Dec (his "Publish both" in the website session): the west end P8 from a second FLUX 3 Reala run on the render
+  # (p8_reala_retry_1208, 8 Dec), evened out in Photoshop to match the other four Reala exteriors,
+  # the magenta taken out of the greys (3 passes). Sent by the splice session (his words there, 8
+  # Dec: "send the new railway one to the website session"). In /originals as
+  # p8_reala_retry_1208.png, 1720 x 2436, cropped centred at its own size to 1644 x 2436 (38 px off
+  # each side) as before, not upscaled, no grading. Same file name and caption. The copy without the
+  # magenta tint before it:
   # Since 8 Dec (his "Publish" in the website session): the west end P8 again with the magenta tint taken out of its
   # greys (steel, haze, water) (station_p8_reala_nomagenta_1208, 8 Dec); the same framing and
   # brightness, only the greys' colour differs. Sent by the splice session (his words there, 8 Dec:
@@ -157,6 +164,13 @@ images:
   - src: ./images/render-west-end.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Since 8 Dec (his "Publish both" in the website session): view 197, the kitchen upstairs, from a second FLUX 3
+  # night-flash run (station197_flash_lit_1208, 8 Dec) with the pendant lamps on and more textured
+  # steel, evened out in Photoshop to the waiting room, the back core wall calmed locally afterwards
+  # at his word. Sent by the splice session (his words there, 8 Dec: "Send to website session"). In
+  # /originals as station197_flash_lit_1208.png, 2436 x 1720, cropped centred at its own size to
+  # 2436 x 1644 (38 px off the top and bottom) as before, not upscaled, no grading. Same file name
+  # and caption. View 18 is unchanged. The first flash photographs before it:
   # Since 8 Dec (his "Publish" in the website session): the two interior views, 18 (the waiting room) and 197 (the
   # kitchen upstairs), as night flash photographs through FLUX 3, evened out in Photoshop to match
   # each other; framed square down the room, dark outside the glass. Sent by the splice session (his
