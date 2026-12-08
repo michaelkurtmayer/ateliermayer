@@ -170,6 +170,14 @@ images:
   # mesh inside and charcoal, h2_turned_clearing_40mm_p16_full_27nov_inset_charcoal.png; both
   # still in /originals): H1's companion, eye 2.4 m, 40 mm, square onto the tower's long face,
   # the clearing past the corner; web file render-tower-clearing.jpg, on the site 25-28 Nov.
+  # Since 8 Dec (his "Publish" in the website session): the tower's inside, view 7-3, as a colour-film photograph
+  # (tower_int_v7_3_reala_1208, 8 Dec): the new-wood render given a Fujicolor Reala 100 look through
+  # FLUX 3, then evened out in Photoshop like the five exteriors; lighter and cooler than the
+  # render, the forest behind the mesh paler. Sent by the splice session (his words there, 8 Dec:
+  # "leave the tower interior as is, send to website session"). In /originals as
+  # tower_int_v7_3_reala_1208.png, 2436 x 1720 (the FLUX output limit, about half the size of the
+  # 5000 px renders), cropped centred at its own size to 2436 x 1644 (38 px off the top and bottom),
+  # not upscaled, no grading. Same file name and caption. The new-wood render before it:
   # Since 8 Dec (his "publish" in the website session): the new-wood re-render of the tower's inside, view 7-3
   # (tower_int_v7_3_1208, Blender Cycles, 8 Dec), the live render's own view, size and frame with
   # only the wood changed: a little darker and a touch more orange-brown, about 25 % of the
