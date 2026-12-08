@@ -110,6 +110,13 @@ images:
   # the tracks, the station on the right; on the site 20-25 Nov), was taken off on 25 Nov
   # at his ask ("Take out the previous track render of the station"); P8 below is the
   # track view now. n48 stays in /originals and the thesis folder.
+  # Since 8 Dec (his "Publish" in the website session): the west end P8 again with the magenta tint taken out of its
+  # greys (steel, haze, water) (station_p8_reala_nomagenta_1208, 8 Dec); the same framing and
+  # brightness, only the greys' colour differs. Sent by the splice session (his words there, 8 Dec:
+  # "send the updated exterior renders to the website session"). In /originals as
+  # station_p8_reala_nomagenta_1208.png, cropped centred at its own size to 1644 x 2436 as before,
+  # not upscaled, no grading. Same file name and caption. The first colour-film photograph before
+  # it:
   # Since 8 Dec (his "Publish" in the website session): the west end P8 as a colour-film photograph
   # (station_p8_reala_1208, 8 Dec): the new-wood render given a Fujicolor Reala 100 look through
   # FLUX 3, then evened out in Photoshop. Sent by the splice session (his words there, 8 Dec: "send

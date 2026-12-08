@@ -93,6 +93,12 @@ coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 #   the project page and used as alt text; scale: shown under it (drawings only).
 #   FR/DE from DeepL, asked as "<name>, <scale>" so it reads them as drawings.
 images:
+  # Since 8 Dec (his "Publish" in the website session): view 34 on the shore again with the magenta tint taken out of
+  # its greys (steel, haze, water) (inn_34_reala_nomagenta_1208, 8 Dec); the same framing and
+  # brightness, only the greys' colour differs. Sent by the splice session (his words there, 8 Dec:
+  # "send the updated exterior renders to the website session"). In /originals as
+  # inn_34_reala_nomagenta_1208.png, cropped centred at its own size to 2436 x 1644 as before, not
+  # upscaled, no grading. Same file name and caption. The first colour-film photograph before it:
   # Since 8 Dec (his "Publish" in the website session): view 34 on the shore as a colour-film photograph
   # (inn_34_reala_1208, 8 Dec): the new-wood render given a Fujicolor Reala 100 look through FLUX 3,
   # then evened out in Photoshop. Sent by the splice session (his words there, 8 Dec: "send all of
