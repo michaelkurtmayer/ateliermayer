@@ -157,6 +157,14 @@ images:
   - src: ./images/render-west-end.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Since 8 Dec (his "Publish" in the website session): the two interior views, 18 (the waiting room) and 197 (the
+  # kitchen upstairs), as night flash photographs through FLUX 3, evened out in Photoshop to match
+  # each other; framed square down the room, dark outside the glass. Sent by the splice session (his
+  # words there, 8 Dec: "send all three to the website session"). Each 2436 x 1720 (the FLUX output
+  # limit, about half the size of the 5000 px renders), cropped centred at its own size to 2436 x
+  # 1644 (38 px off the top and bottom), not upscaled, no grading. Same file names and captions. In
+  # /originals as station18_flash_1208.png and station197_flash_1208.png. The new-wood renders
+  # before them:
   # Since 8 Dec (his "publish" in the website session): the new-wood re-renders of the two interior views 18 and 197
   # (station18_newwood_1208 and station197_newwood_1208, Blender Cycles, 8 Dec), the live render's
   # own view, size and frame with only the wood changed: a little darker and a touch more

@@ -145,6 +145,14 @@ images:
   - src: ./images/render-shore.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Since 8 Dec (his "Publish" in the website session): view 54, Bedroom 2 inside, the frosted glass behind the beds,
+  # as a night flash photograph through FLUX 3, evened out in Photoshop to match the station's
+  # waiting room; framed square down the room, dark outside the glass. Sent by the splice session
+  # (his words there, 8 Dec: "send all three to the website session"). 2436 x 1720 (the FLUX
+  # output limit, about half the size of the 5000 px renders), cropped centred at its own size to
+  # 2436 x 1644 (38 px off the top and bottom), not upscaled, no grading. Same file name and
+  # caption. The same espresso machine (Saltano, Sketchfab, CC BY-NC 4.0); the credit question is
+  # unchanged. In /originals as inn54_flash_1208.png. The new-wood render before it:
   # Since 8 Dec (his "publish" in the website session): the new-wood re-render of view 54 (inn54_newwood_1208,
   # Blender Cycles, 8 Dec), the live render's own view, size and frame with only the wood changed:
   # a little darker and a touch more orange-brown, about 25 % of the members weathered grey. Sent
