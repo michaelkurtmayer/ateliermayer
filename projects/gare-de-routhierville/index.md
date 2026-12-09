@@ -164,6 +164,14 @@ images:
   - src: ./images/render-west-end.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Since 9 Dec (his "Publish" in the website session): view 197, the kitchen upstairs, the
+  # regraded picture below with only the curtain tops changed (station197_flash_sleeve_1209, 9 Dec): FLUX had
+  # turned the cloth sleeve round the curtain rod into a brown bar; it is cloth now, like the inn bedroom's
+  # (3,488 pixels changed, the rest bit-identical). Sent by the station and tower re-render session (his words
+  # there, 9 Dec: "Send to website"). In /originals as station197_flash_sleeve_1209.png, 2436 x 1720, cropped
+  # centred at its own size to 2436 x 1644 (38 px off the top and bottom) as before (JPEG quality 90, 4:4:4,
+  # the same settings that reproduce the previous copy byte for byte), no grading here. Same file name and
+  # caption. The regraded picture before it:
   # Since 8 Dec (his "Publish" in the website session): view 197, the kitchen upstairs, the same lamps-on picture
   # regraded in Photoshop to match the waiting room (station197_flash_lit_matched_1208, 8 Dec):
   # cooler darks, more neutral whites, less saturation. Sent by the splice session (his words there,
