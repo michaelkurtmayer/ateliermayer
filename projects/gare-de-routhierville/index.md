@@ -110,6 +110,14 @@ images:
   # the tracks, the station on the right; on the site 20-25 Nov), was taken off on 25 Nov
   # at his ask ("Take out the previous track render of the station"); P8 below is the
   # track view now. n48 stays in /originals and the thesis folder.
+  # Since 9 Dec (his "Publish" in the website session): the west end P8 from a new FLUX
+  # Reala run on the original 8 Dec render (p8_reala_v2_1209, 9 Dec, job 84862a), evened locally to the
+  # previous P8's tone, the magenta taken out of the greys; the same geometry and framing (0 px drift).
+  # Sent by the station and tower re-render session (his words there, 9 Dec: "send p8 new v2 to
+  # website"). In /originals as p8_reala_v2_1209.png, 1720 x 2436, cropped centred at its own size to
+  # 1644 x 2436 (38 px off each side) as before (JPEG quality 90, 4:4:4, the settings that rebuild the
+  # previous copy byte for byte), not upscaled, no grading here. Same file name and caption. The second
+  # Reala run before it:
   # Since 8 Dec (his "Publish both" in the website session): the west end P8 from a second FLUX 3 Reala run on the render
   # (p8_reala_retry_1208, 8 Dec), evened out in Photoshop to match the other four Reala exteriors,
   # the magenta taken out of the greys (3 passes). Sent by the splice session (his words there, 8
