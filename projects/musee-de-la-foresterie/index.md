@@ -7,7 +7,7 @@
 
 # No article before the name since 21 Nov (his ask: "remove the le, la and l' from the project names"); it was "Le Musée de la Foresterie".
 title: Musée de la Foresterie
-order: 5
+order: 6
 year: '2026'
 location: Routhierville, Québec
 

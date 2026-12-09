@@ -12,8 +12,8 @@
 # in ./images/ and add an entry under "images:".
 
 title: Vallée de la Matapédia
-# Second on the Work page: the valley, between the province and the site
-order: 1
+# Third on the Work page: the valley, between the province and the site (second until the energy project went in after the tourism one, 8 Dec, his "publish all of it")
+order: 2
 year: '2026'
 location: Vallée de la Matapédia, Québec
 
@@ -128,27 +128,8 @@ images:
       fr: 'Données : MRNF, Données Québec, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr)'
       en: 'Data: MRNF, Données Québec, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)'
       de: 'Daten: MRNF, Données Québec, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)'
-  # Since 8 Dec (his "Publish" in the website session): Québec's electricity through a year, week by week. 52 bars,
-  # each the week's average demand in Québec, split by that week's share of each source in
-  # Québec's generation (hydro in stipple 92.7 %, wind 4.7 %, other renewables 2.6 %: biomass,
-  # biogas, small hydro, solar); the line is supply, the average generation in Québec that week.
-  # 2023, shown from 1 July so the winter sits in the middle. Thermal (one plant, under 0.01 %),
-  # imports and exports not drawn. Laid out like the two diagrams above (250 × 144 mm on the
-  # A5 spread, same frame, ticks, dashes, 6 pt type, 0.09 lines). Sent by the subsidy session
-  # (his words there: "Send to website session, under matapedia project"), placed after the
-  # spruce diagram at its suggestion. Drawings/Energy_Supply/Diagram_EnergySupply_A5spread_600dpi_
-  # 2026-12-08.png, a Python preview at 600 dpi (no Rhino print yet; a later print gets a new
-  # name), exported whole by export_web.py (Diagram_EnergySupply), not upscaled.
-  # Caption: the first clause of the subsidy session's draft (not his words yet); FR/DE from
-  # DeepL. Credit as CC BY-NC 4.0 asks (source and a link to the licence), like the spruce
-  # one; data: Hydro-Québec open data, "Historique de la demande d'électricité au Québec" and
-  # "Historique des sources d'électricité au Québec", 2023, hourly. NC = non-commercial only.
-  - src: ./images/diagram-energy-supply.jpg
-    src2x: ./images/diagram-energy-supply@2x.jpg
-    size: full
-    caption: { fr: 'L’électricité au Québec au fil de l’année, semaine après semaine', en: 'Québec’s electricity through a year, week by week', de: 'Québecs Stromversorgung im Jahresverlauf, Woche für Woche' }
-    credit:
-      fr: 'Données : Hydro-Québec, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.fr)'
-      en: 'Data: Hydro-Québec, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)'
-      de: 'Daten: Hydro-Québec, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.de)'
+  # The energy diagram (Energy supply and demand in Québec) was here on 8 Dec (commit 5de8bd6,
+  # his "Publish"), until 8 Dec (his "publish all of it"): moved to the new project Infrastructure
+  # énergétique au Québec (his words in the Brand's layers session: "The energy diagram should be
+  # removed from the Valley Dilemmatpedia page", a voice message meaning this page). Its notes went with it.
 ---

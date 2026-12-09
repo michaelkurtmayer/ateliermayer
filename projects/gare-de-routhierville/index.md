@@ -7,7 +7,7 @@
 
 # No article before the name since 21 Nov (his ask: "remove the le, la and l' from the project names"); it was "La Gare de Routhierville".
 title: Gare de Routhierville
-order: 3
+order: 4
 year: '2026'
 location: Routhierville, Québec
 

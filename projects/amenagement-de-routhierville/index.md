@@ -7,7 +7,7 @@
 # add an entry under "images:".
 
 title: Aménagement de Routhierville
-order: 2
+order: 3
 year: '2026'
 location: Routhierville, Québec
 

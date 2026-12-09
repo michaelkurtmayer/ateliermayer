@@ -7,7 +7,7 @@
 
 # No article before the name since 21 Nov (his ask: "remove the le, la and l' from the project names"); it was "L’Auberge de la Matapédia".
 title: Auberge de la Matapédia
-order: 4
+order: 5
 year: '2026'
 location: Routhierville, Québec
 
