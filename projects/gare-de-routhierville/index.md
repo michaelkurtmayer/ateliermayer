@@ -265,6 +265,13 @@ images:
   # in the core, the door frames part of the wall; the render's railings (the ramp's rail one
   # straight sloped bar, the platform guard straight). Replaces the 18 Nov export, so it also
   # carries the 20 Nov changes.
+  # Both sections reprinted 9 Dec 08:13-08:14 in the station sections centring session (on his
+  # "Yes" there) and exported here 9 Dec: each drawing raised 35 mm on the sheet, so it sits
+  # nearer the middle of the frame instead of low, and the long section's background trees
+  # redrawn like the inn section's (taller). Same crop frame; the tree tips stay well inside it.
+  # After seeing them he wrote there "send to website session" (9 Dec): these are the sheets for the site.
+  # Live since 9 Dec (his "Publish" in the website session). The previous exports are in
+  # Drawings/Archive/Web exports (before station raised 35 mm and inn-style trees, Dec 9)/.
   - src: ./images/section-long.jpg
     src2x: ./images/section-long@2x.jpg
     size: full
