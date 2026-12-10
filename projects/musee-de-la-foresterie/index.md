@@ -213,4 +213,21 @@ images:
     size: half
     caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
     scale: '1:50'
+  # Since 10 Dec (his "Publish" in the website session): the bay section, A1 portrait 1:10, last after the tower's
+  # sections, the tower's counterpart of the inn wall section: two floors of one bay of the frame with
+  # the floor beams, the paired columns, the diagonal braces and the cable bracing. Round 9 of 10 Dec
+  # (the figures between the beams off, the 100 between the two column axes under the upper floor; no
+  # mesh, vertical bolts or bracket bolts, by his word). A Python preview with vector lines only, not a
+  # Rhino print; still being worked on, a newer round would come under a new file name. Sent by the
+  # tower detail session (his words there: "send this one to the website session"). In /originals as
+  # Detail_TowerBay_A1_1-10_preview_2026-12-10_round9.pdf (the frozen copy made for the website);
+  # exported by export_web.py (Tower_Bay_Section, rendered at 600 dpi, the A1 template's portrait frame,
+  # title strips off), served exactly as exported. Caption from DeepL: "Bay section" came back as a bay
+  # of water in both languages, so FR is from "Structural bay section, 1:10" and DE from "Section
+  # through a structural bay, 1:10" (DeepL's other DE tries named no bay or were ungrammatical).
+  - src: ./images/bay-section.jpg
+    src2x: ./images/bay-section@2x.jpg
+    size: full
+    caption: { fr: 'Coupe transversale de la travée', en: 'Bay section', de: 'Querschnitt durch ein Bauwerkfeld' }
+    scale: '1:10'
 ---
