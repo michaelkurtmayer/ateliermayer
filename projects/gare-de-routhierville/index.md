@@ -172,15 +172,19 @@ images:
   - src: ./images/render-west-end.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
-  # Since 9 Dec (his "Publish" in the website session): the two interior views with a person in each, by FLUX 3.1
+  # Since 9 Dec (his "Publish" in the website session): back to the two interior views without people, the pictures
+  # below (view 197: station197_flash_sleeve_1209; view 18: station18_flash_1208, in the 8 Dec note
+  # further down), at his word "revert to the renderings without people in them" (9 Dec); the web
+  # copies are the previous files byte for byte. On the site before that, 9 Dec only (commit 0700541,
+  # his "Publish" in the website session): the two interior views with a person in each, by FLUX 3.1
   # inpainting on the live pictures, every pixel outside the person bit-identical: view 18, the waiting
   # room, a man sitting on the far bench (station18_person_1209, 46,231 pixels changed); view 197, the
   # kitchen upstairs, a woman at the sink, on the cloth-sleeve picture below (station197_person_1209,
   # 126,116 pixels changed). Sent by the station and tower re-render session (his words there, 9 Dec:
   # "send to website session"). In /originals, each 2436 x 1720, cropped centred at its own size to 2436
   # x 1644 (38 px off the top and bottom) as before (JPEG quality 90, 4:4:4), not upscaled, no grading
-  # here. Same file names and captions. The pictures before them (view 18: station18_flash_1208, in the
-  # 8 Dec note further down):
+  # here. Same file names and captions. The pictures before them, live again (view 18:
+  # station18_flash_1208, in the 8 Dec note further down):
   # Since 9 Dec (his "Publish" in the website session): view 197, the kitchen upstairs, the
   # regraded picture below with only the curtain tops changed (station197_flash_sleeve_1209, 9 Dec): FLUX had
   # turned the cloth sleeve round the curtain rod into a brown bar; it is cloth now, like the inn bedroom's

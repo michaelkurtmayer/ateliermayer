@@ -145,13 +145,17 @@ images:
   - src: ./images/render-shore.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
-  # Since 9 Dec (his "Publish" in the website session): view 54 with a woman lying on the far bed, by FLUX 3.1
+  # Since 9 Dec (his "Publish" in the website session): back to view 54 without people, the picture below
+  # (inn54_flash_1208), at his word "revert to the renderings without people in them" (9 Dec); the web
+  # copy is the previous file byte for byte. On the site before that, 9 Dec only (commit 0700541, his
+  # "Publish" in the website session): view 54 with a woman lying on the far bed, by FLUX 3.1
   # inpainting on the live picture below, every pixel outside the person bit-identical
   # (inn54_person_1209, 73,286 pixels changed). Sent by the station and tower re-render session (his
   # words there, 9 Dec: "send to website session"). In /originals, 2436 x 1720, cropped centred at its
   # own size to 2436 x 1644 (38 px off the top and bottom) as before (JPEG quality 90, 4:4:4), not
-  # upscaled, no grading here. Same file name and caption. The espresso machine is unchanged, so the
-  # credit question is too. The picture before it:
+  # upscaled, no grading here. Same file name and caption. The espresso machine is unchanged; he does
+  # not want its licence raised again (9 Dec: "stop asking me about the dan espresso machine license.
+  # i dont care"). The picture before it, live again:
   # Since 8 Dec (his "Publish" in the website session): view 54, Bedroom 2 inside, the frosted glass behind the beds,
   # as a night flash photograph through FLUX 3, evened out in Photoshop to match the station's
   # waiting room; framed square down the room, dark outside the glass. Sent by the splice session
