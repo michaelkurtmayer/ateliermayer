@@ -258,4 +258,18 @@ images:
     size: full
     caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
     scale: '1:50'
+  # Since 10 Dec (his "Publish" in the website session): the wall section, A1 portrait 1:10, last after the cross
+  # section: the stacked plank wall held in compression by M16 rods and coil springs, the glazing with
+  # its settling C channel, the roof and floor packages, the log on its steel fin (the fin bolts spread)
+  # and the cable bracing, down to the ground. A Python preview of 10 Dec, not a Rhino print. Sent by
+  # the wood shrinkage detail session (his words there: "great now send to website session", after a
+  # first send he had held back with "wait before sending"). In /originals as
+  # Detail_InnWallSection_A1_1-10_preview_2026-12-10.pdf; exported by export_web.py (Inn_Wall_Section,
+  # rendered at 600 dpi, the A1 template's portrait frame, title strips off), served exactly as
+  # exported. FR/DE caption from DeepL, asked as "Wall section, 1:10".
+  - src: ./images/wall-section.jpg
+    src2x: ./images/wall-section@2x.jpg
+    size: full
+    caption: { fr: 'Coupe transversale du mur', en: 'Wall section', de: 'Wandquerschnitt' }
+    scale: '1:10'
 ---
