@@ -223,16 +223,15 @@ images:
   # site section B.").
   # Printed from the drawing set's own layouts by Drawings/scripts/pipeline/runner_sitesec_focus_dec11.py
   # (Drawings/Website_PerBuilding/Section_SiteA_tower_A1_1-1000.pdf, Section_SiteB_tower_A1_1-1000.pdf), exported by export_web.py (Site_Section_A_Tower, Site_Section_B_Tower), copied unchanged;
-  # also in /originals. Captions as the combined site sections had (DeepL), after the site plan.
-  - src: ./images/site-section-a.jpg
-    src2x: ./images/site-section-a@2x.jpg
-    size: full
-    caption: { fr: 'Coupe A à travers le site', en: 'Site section A', de: 'Querschnitt A durch das Gelände' }
-    scale: '1:1000'
+  # also in /originals. Captions as the combined site sections had (DeepL), after the site plan. Section A taken off
+  # on 11 Dec (below).
+  # Since 11 Dec (his "Publish" in the website session): one site section per page, captioned without a letter (his words, website
+  # session: "Only include site section B on the tower page. And when we only have one section now per project, we
+  # don't have to call it A and B, just call it site section."); FR/DE from DeepL ("Section through the site").
   - src: ./images/site-section-b.jpg
     src2x: ./images/site-section-b@2x.jpg
     size: full
-    caption: { fr: 'Coupe B à travers le site', en: 'Site section B', de: 'Querschnitt B durch das Gelände' }
+    caption: { fr: 'Coupe transversale du site', en: 'Site section', de: 'Schnitt durch das Gelände' }
     scale: '1:1000'
   - src: ./images/plan-lookout.jpg
     src2x: ./images/plan-lookout@2x.jpg

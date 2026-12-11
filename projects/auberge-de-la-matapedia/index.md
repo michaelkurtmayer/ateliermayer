@@ -215,10 +215,13 @@ images:
   # Printed from the drawing set's own layouts by Drawings/scripts/pipeline/runner_sitesec_focus_dec11.py
   # (Drawings/Website_PerBuilding/Section_SiteB_inn_A1_1-1000.pdf), exported by export_web.py (Site_Section_B_Inn), copied unchanged;
   # also in /originals. Captions as the combined site sections had (DeepL), after the site plan.
+  # Since 11 Dec (his "Publish" in the website session): one site section per page, captioned without a letter (his words, website
+  # session: "Only include site section B on the tower page. And when we only have one section now per project, we
+  # don't have to call it A and B, just call it site section."); FR/DE from DeepL ("Section through the site").
   - src: ./images/site-section-b.jpg
     src2x: ./images/site-section-b@2x.jpg
     size: full
-    caption: { fr: 'Coupe B à travers le site', en: 'Site section B', de: 'Querschnitt B durch das Gelände' }
+    caption: { fr: 'Coupe transversale du site', en: 'Site section', de: 'Schnitt durch das Gelände' }
     scale: '1:1000'
   # The ground floor plan since 1 Dec: Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-12-01.pdf,
   # the same A0 sheet and frame, still a Python preview. Sent with the 1 Dec section by the inn
