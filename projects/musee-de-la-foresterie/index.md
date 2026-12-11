@@ -213,7 +213,18 @@ images:
     size: half
     caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
     scale: '1:50'
-  # Since 10 Dec (his "Publish" in the website session): round 10 of the bay section, the mesh back: the north face's
+  # Since 10 Dec (his "Publish both" in the website session): round 11 of the bay section, no white masks round the
+  # dimension strings (his words of round 10 in the tower bay session: "do not add a white mask around
+  # dimension strings"): the white boxes cleared in the mesh round the four "10" strings and behind the
+  # "100" under the upper floor are gone, the mesh's wires run on behind the ticks and figures. Nothing
+  # else changed (checked against the round 10 export: those five places only). Sent by the tower
+  # detail session (his words there, 10 Dec night: "send to website session", to "Should round 11
+  # replace round 10 on the website?"). In /originals as
+  # Detail_TowerBay_A1_1-10_preview_2026-12-10_round11.pdf (the frozen copy, md5 930115e8…; rounds 9
+  # and 10 kept beside it); exported the same way, the round 10 exports in Drawings/Archive/Web exports
+  # (before tower bay section round 11 no masks, Dec 10)/. Same file names, place and caption. Round 10
+  # before it:
+  # Since 10 Dec (his "Publish" in the website session) until round 11: round 10 of the bay section, the mesh back: the north face's
   # mesh sheet cut beside the column, drawn wire by wire (the cut wires and rods as black dots, the two
   # crimped upright wires behind, its hooks); the west face's mesh seen behind the bay as a woven field,
   # two bays by three storeys; the inner beam's "10" beside the cut mesh off. Nothing else changed

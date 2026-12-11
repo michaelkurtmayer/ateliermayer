@@ -294,6 +294,14 @@ images:
   # in the core, the door frames part of the wall; the render's railings (the ramp's rail one
   # straight sloped bar, the platform guard straight). Replaces the 18 Nov export, so it also
   # carries the 20 Nov changes.
+  # Since 10 Dec (his "Publish both" in the website session): both sections reprinted 10 Dec 19:56-19:58 without the
+  # structural member tags (100×250 / 100×150 spruce SS, Ø300 spruce log C24, taper 5 mm/m), at his
+  # word in the structural labels session ("make sure there are no structural labels on any of our
+  # drawings. i still see some on the station section. verify on all the website drawings and correct
+  # them if they have"). Grid, levels, dimensions and slope figures unchanged (checked against the live
+  # exports: only the tags differ). The 9 Dec PDFs are in /originals renamed "... (before member tags
+  # removed, Dec 10).pdf"; the 9 Dec exports in Drawings/Archive/Web exports (before station member
+  # tags removed, Dec 10)/. Same file names, places and captions. The 9 Dec reprints before them:
   # Both sections reprinted 9 Dec 08:13-08:14 in the station sections centring session (on his
   # "Yes" there) and exported here 9 Dec: each drawing raised 35 mm on the sheet, so it sits
   # nearer the middle of the frame instead of low, and the long section's background trees
