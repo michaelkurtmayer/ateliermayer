@@ -1,8 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
-import Slideshow from '../../components/Slideshow.astro';
+import Assemblage from '../../components/Assemblage.astro';
 import { getPublishedProjects, slidesOf } from '../../lib/projects';
-import { langPaths, type Lang } from '../../i18n/ui';
+import { langPaths, localize, type Lang } from '../../i18n/ui';
 import { site } from '../../site';
 
 export const getStaticPaths = langPaths;
@@ -10,23 +10,35 @@ export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
 const projects = await getPublishedProjects();
 
-// For now the home page shows a single image: the station's cover (a close
-// view along its road face, with the leaning log braces). Set SHOW_ALL to true to show every project's
-// images again, interleaved project by project.
-const SHOW_ALL = false;
+// The home page since 11 Dec: every rendering, assembled as on pelletierdefontenay.com. Michael's words:
+// "Can we make the homepage a sort of random-looking assemblage of all of our renderings?" and
+// "reference: https://pelletierdefontenay.com". Until then it showed one photo, the station's cover,
+// full width. x, y and w are counted in columns of a 40-column grid; the heights follow from each
+// render's proportions. The placements are Claude's.
+const LAYOUT: [project: string, file: string, x: number, y: number, w: number][] = [
+  ['gare-de-routhierville', 'render-road', 21, 1, 19],
+  ['musee-de-la-foresterie', 'render-tower-hillside', 3, 5, 11],
+  ['auberge-de-la-matapedia', 'render-water', 17, 19, 15],
+  ['gare-de-routhierville', 'render-interior-upper', 0, 27, 12],
+  ['auberge-de-la-matapedia', 'render-bedroom', 29, 33, 11],
+  ['gare-de-routhierville', 'render-west-end', 14, 36, 9],
+  ['musee-de-la-foresterie', 'render-interior', 26, 46, 14],
+  ['auberge-de-la-matapedia', 'render-shore', 1, 53, 18],
+  ['gare-de-routhierville', 'render-interior-ground', 24, 61, 10],
+];
 
-const perProject = projects.map((p) => slidesOf(p, lang));
-const all = [];
-const longest = Math.max(...perProject.map((list) => list.length));
-for (let i = 0; i < longest; i++) {
-  for (const list of perProject) if (list[i]) all.push(list[i]);
-}
-
-const station = projects.find((p) => p.id === 'gare-de-routhierville');
-const items = SHOW_ALL || !station ? all : [{ src: station.data.cover!, alt: station.data.title }];
+// Each rendering links to its own slide in its project (#slide-N opens image N there)
+const items = LAYOUT.flatMap(([id, file, x, y, w]) => {
+  const p = projects.find((q) => q.id === id);
+  if (!p) return [];
+  const slides = slidesOf(p, lang);
+  const i = slides.findIndex((s) => s.src.src.split('/').pop()!.startsWith(`${file}.`));
+  if (i < 0) return [];
+  return [{ src: slides[i].src, alt: p.data.title, href: `${localize(lang, `/work/${id}/`)}#slide-${i}`, x, y, w }];
+});
 ---
 
 <Base lang={lang}>
   <h1 class="visually-hidden">{site.name}</h1>
-  <Slideshow lang={lang} items={items} fullBleed={!SHOW_ALL} />
+  <Assemblage items={items} />
 </Base>

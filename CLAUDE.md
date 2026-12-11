@@ -39,9 +39,11 @@ Michael's rules for this site. They hold in every session; see README.md for how
 - Renderings have the drawing sheets' proportions, 1.48 : 1 (2371 × 1600, A1 with the title strip
   cropped off), horizontal or vertical, so drawings and renders line up (on phones every image is
   the same size). The web copies are cropped from the full renders, centred (e.g. 2436 × 1644);
-  the full files stay in the thesis folder. Shown whole. Images always fit the screen. The one
-  exception to both is the home page photo: full width and scrolling on computers, cropped to
-  fill the screen on phones.
+  the full files stay in the thesis folder. Shown whole. Images always fit the screen.
+- The home page (his ask, 11 Dec, reference pelletierdefontenay.com) is a random-looking
+  assemblage of all the renderings, each linking to its slide in its project. On computers they
+  sit on a 40-column grid at different heights and sides, with plenty of white space; on phones
+  they are stacked, all the same width. Until 11 Dec it was the station's cover photo, full width.
 - Simplicity first (reference: Pelletier de Fontenay; layout after the Zumthor Ferienhäuser site).
 
 ## Project names

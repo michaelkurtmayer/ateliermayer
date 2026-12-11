@@ -1,0 +1,40 @@
+---
+// The home page since 11 Dec. Michael asked for "a sort of random-looking assemblage of all of our
+// renderings", with pelletierdefontenay.com as the reference. Every rendering is shown whole and
+// links to its own slide in its project. No captions. On computers each image is placed on a
+// 40-column grid of squares (x, y and width counted in columns), at a different height on
+// alternating sides, as on the reference. On phones they are stacked one under the other, all the
+// same width, as the reference does on phones.
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+interface Props {
+  items: { src: ImageMetadata; alt: string; href: string; x: number; y: number; w: number }[];
+}
+
+const { items } = Astro.props;
+const COLS = 40;
+
+// the grid's height in columns: down to the bottom of the lowest image
+const rows = Math.max(...items.map((it) => it.y + (it.w * it.src.height) / it.src.width));
+
+// copies up to the render's own width, at quality 90, as on the project pages
+const widths = (img: ImageMetadata) => [...[600, 900, 1200, 1600, 2000].filter((w) => w < img.width), img.width];
+---
+
+<div class="assemblage" style={`--cols: ${COLS}; --rows: ${rows.toFixed(3)}`}>
+  {
+    items.map((it, i) => (
+      <a class="assemblage-item" href={it.href} style={`--x: ${it.x}; --y: ${it.y}; --w: ${it.w}`}>
+        <Image
+          src={it.src}
+          alt={it.alt}
+          widths={widths(it.src)}
+          sizes={`(max-width: 720px) 100vw, ${((it.w / COLS) * 100).toFixed(1)}vw`}
+          quality={90}
+          loading={i < 2 ? 'eager' : 'lazy'}
+        />
+      </a>
+    ))
+  }
+</div>

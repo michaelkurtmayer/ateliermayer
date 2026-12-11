@@ -287,6 +287,29 @@ main {
   margin-top: calc(-1 * var(--cap));
 }
 
+/* Home page since 11 Dec: every rendering assembled as on pelletierdefontenay.com. On computers
+   each one is placed on a 40-column grid of squares (x, y and width in columns; see
+   Assemblage.astro). The grid is as tall as it needs to be, and the page scrolls. */
+.assemblage {
+  position: relative;
+  margin: 0 var(--margin);
+  aspect-ratio: var(--cols) / var(--rows);
+}
+
+.assemblage-item {
+  position: absolute;
+  left: calc(var(--x) / var(--cols) * 100%);
+  top: calc(var(--y) / var(--rows) * 100%);
+  width: calc(var(--w) / var(--cols) * 100%);
+}
+
+.assemblage-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* The one-photo home page (until 11 Dec; no longer used, kept to go back to it): */
 /* Home page: the photo runs edge to edge at the full window width, whole,
    and the page scrolls when it is taller than the window (the one image
    allowed to). Where it would be shorter (phones), it is cropped, centred,
@@ -585,6 +608,18 @@ main:has(.slideshow-bleed) {
   .slide {
     display: block;
     padding-left: 0;
+  }
+
+  /* Home: the renderings stacked one under the other, all the same width (as the reference on phones) */
+  .assemblage {
+    aspect-ratio: auto;
+  }
+
+  .assemblage-item {
+    position: static;
+    display: block;
+    width: 100%;
+    margin-bottom: var(--margin);
   }
 
   .slideshow-bleed .slide img {
