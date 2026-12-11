@@ -145,6 +145,13 @@ coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 # the outriggers' splices on all 7 storeys with the bolt heads face-on, the lookout plan the
 # outriggers' slots open outward. The previous exports are in Drawings/Archive/Web exports
 # (before leaning splices in the lean plane, Dec 1)/.
+# The lookout plan reprinted 11 Dec 16:43 in the inn wall section session (his words there: "Yes, send it"; then
+# "Publish" in the website session), the same frame and size: the dashed existing contours end where the
+# solid ones end, at the walls, the paving and the building (his rule of 11 Dec, RULES.md under 135), 75.6 m of
+# dashed line down to 5.9 m; three solid contours run 6-7 cm further, up to the walls. Not asked for (told to
+# him there): the stair's 14 tread lines stop at both rails, hairline differences at a few posts. PDF md5
+# 526998db…; in /originals, the 1 Dec print beside it. The 1 Dec exports are in Drawings/Archive/Web exports
+# (before dashed contours end at the walls, Dec 11)/.
 images:
   # View 5 (the tower's base) was taken off on 2 Dec with D3, when option 14 became the cover
   # (his words here: "publish 14, take the other two off"); since then option 14 is the tower's

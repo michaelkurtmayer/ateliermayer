@@ -232,7 +232,16 @@ images:
     size: full
     caption: { fr: 'Coupe transversale du site', en: 'Site section', de: 'Schnitt durch das Gelände' }
     scale: '1:1000'
-  # The ground floor plan since 1 Dec: Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-12-01.pdf,
+  # The ground floor plan since 11 Dec (his "where is the new inn plan" in the website session, then "Publish"
+  # there): Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-12-11_dashed_end_at_walls.pdf
+  # (14:53, md5 10f47e8a…), made in the inn wall section session, same A0 sheet and frame, still a Python
+  # preview. New against 1 Dec: the glazing 10 cm inside the floor plate's edge (rooms 3.30 m clear), the
+  # plate's edge and the inner planks' bolt heads drawn on the strip; the access ramps run 10 cm on to the
+  # doors; the dashed existing contours stop at the buildings, the retaining walls, the stairs and the ramps,
+  # as the solid ones do. Exported the same way (export_web.py Inn_Plan_Ground), same file names; the 1 Dec
+  # exports are in Drawings/Archive/Web exports (before inn plan of 11 Dec, dashed contours end at the
+  # walls, Dec 11)/; the PDF is also in /originals.
+  # The ground floor plan 1-11 Dec: Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-12-01.pdf,
   # the same A0 sheet and frame, still a Python preview. Sent with the 1 Dec section by the inn
   # drawings session (his words there: "send the updated drawings to the website session"). New
   # against 30 Nov: the retaining walls in front of Bedrooms 2 and 4 only along their entrance
