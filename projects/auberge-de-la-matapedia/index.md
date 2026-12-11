@@ -225,7 +225,17 @@ images:
     size: full
     caption: { fr: 'Plan du rez-de-chaussée', en: 'Ground floor plan', de: 'Grundriss des Erdgeschosses' }
     scale: '1:50'
-  # The cross section since 2 Dec: Drawings/Inn_Plan/work/Section_Inn_v4_D_preview_2026-12-02_beams_whole.pdf,
+  # Since 10 Dec (his "Publish" in the website session): the cross section of 10 Dec,
+  # Drawings/Inn_Plan/work/Section_Inn_v4_D_preview_2026-12-10_walls_hide.pdf (md5 e888aec2…), the same
+  # A1 sheet, title, frame and export (RENDER_DPI 600). Sent by the stipple band session (his words
+  # there: "send to website session"). New against 2 Dec: the stipple band of far ground behind the
+  # cut is gone, the same trees lowered to the drawn ground; the dimensions cut down to "400" column
+  # centre to column centre and the floor-to-ceiling height (300 / 400 / 240) beside each volume, the
+  # grid bubbles just over each roof, the level marks shorter; the cut stone walls hide the
+  # Reception's lines behind them; rebuilt from the inn 3D of 10 Dec, so anything the model gained
+  # since 2 Dec is in it too. Also in /originals; the 2 Dec exports in Drawings/Archive/Web exports
+  # (before inn section walls hide, Dec 10)/. Same file names, place and caption.
+  # The cross section 2-10 Dec: Drawings/Inn_Plan/work/Section_Inn_v4_D_preview_2026-12-02_beams_whole.pdf,
   # the same A1 sheet, frame and export (RENDER_DPI 600), only the file name changed. Sent by the
   # inn plan and section session (his words there: "Draw them all whole", then "Send it"); it
   # replaced, before either went live, that session's earlier 2 Dec section
