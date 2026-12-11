@@ -14,12 +14,13 @@ export const site = {
       email: 'emplois@ateliermayer.ca',
       title: { fr: 'Emplois', en: 'Jobs', de: 'Stellenangebote' },
       // Optional line under the address, after a blank line, set as a narrow column (DeepL); delete `note` to hide it.
-      note: {
-        fr: 'Nous recherchons actuellement des stagiaires pour des stages de trois mois.',
-        // a no-break space after "for" keeps "for interns" together, so "for" starts line 2
-        en: 'We are currently looking for\u00a0interns for 3-month internships.',
-        de: 'Wir suchen derzeit Praktikanten für ein dreimonatiges Praktikum.',
-      },
+      // The internship call was taken off on 11 Dec (his words: "Remove looking for interns."). To bring it back:
+      // note: {
+      //   fr: 'Nous recherchons actuellement des stagiaires pour des stages de trois mois.',
+      //   // a no-break space after "for" keeps "for interns" together, so "for" starts line 2
+      //   en: 'We are currently looking for\u00a0interns for 3-month internships.',
+      //   de: 'Wir suchen derzeit Praktikanten für ein dreimonatiges Praktikum.',
+      // },
     },
   ] as { email: string; title: Record<'fr' | 'en' | 'de', string>; note?: Record<'fr' | 'en' | 'de', string> }[],
   // Cloudflare Web Analytics (cookie-free visitor counts): the token from the snippet that

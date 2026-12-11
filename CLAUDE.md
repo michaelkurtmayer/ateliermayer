@@ -44,6 +44,12 @@ Michael's rules for this site. They hold in every session; see README.md for how
   fill the screen on phones.
 - Simplicity first (reference: Pelletier de Fontenay; layout after the Zumthor Ferienhäuser site).
 
+## Project names
+
+- In French in every language, never translated, and with no article in front (le, la, l').
+- Capitalized by French rules (his word, 11 Dec): a capital on the first word and on proper nouns
+  only, e.g. "Musée de la foresterie", "Auberge de la Matapédia", "Infrastructure au Québec".
+
 ## Publishing
 
 - Never publish (push to `main` while `PUBLISH` is true, or switch `SITE_MODE`) without his
