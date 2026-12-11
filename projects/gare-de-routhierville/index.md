@@ -275,6 +275,20 @@ images:
     size: full
     caption: { fr: 'Coupe transversale du site', en: 'Site section', de: 'Schnitt durch das Gelände' }
     scale: '1:1000'
+  # Since 11 Dec (his "Publish" in the website session): the spruce availability diagram with only this building's wood (518 pieces),
+  # his words in the website session: "Where are the timber use diagrams?" / "Yes, make them" (RULES 150-151, round 31
+  # of Drawings/Wood_Supply_Demand/README.md). Drawings/Wood_Supply_Demand/Diagram_WoodAvailability_station_A5spread.pdf (Rhino,
+  # A5 spread, run_build_wood_buildings.py), exported whole by export_web.py (Diagram_WoodAvailability_Station); also in /originals.
+  # Caption and credit as the combined diagram had them (his caption, his "épinette"); placed after the site section
+  # (Claude's pick).
+  - src: ./images/diagram-wood-availability.jpg
+    src2x: ./images/diagram-wood-availability@2x.jpg
+    size: full
+    caption: { fr: 'Disponibilité d’épinette dans un rayon de 20 km de Routhierville', en: 'Spruce availability within 20 km of Routhierville', de: 'Verfügbarkeit von Fichtenholz im Umkreis von 20 km um Routhierville' }
+    credit:
+      fr: 'Données : MRNF, Données Québec, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr)'
+      en: 'Data: MRNF, Données Québec, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)'
+      de: 'Daten: MRNF, Données Québec, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)'
   # Front 3 (the head-on view of the track facade, from between the tracks) was taken
   # off on 20 Nov, his call; it is still in the thesis folder.
   # The two plans: Sections_v6g/Plan_StationV1Ground / First (A1, 1:50), exported by
