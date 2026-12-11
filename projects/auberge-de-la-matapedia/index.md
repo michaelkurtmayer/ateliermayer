@@ -205,6 +205,21 @@ images:
     size: full
     caption: { fr: 'Plan d’ensemble', en: 'Site plan', de: 'Lageplan' }
     scale: '1:1000'
+  # Since 11 Dec (his "Publish both" in the website session): the site section with only this building in black, the other
+  # buildings white with a 0.18 outline, no numbered circles or legend (his words, website session: "Where are the
+  # site sections?" / "Fucking started in Rhino."); the key plan with only this building black and the inn's current
+  # volumes ("The inn in the key needs to be updated as well with the most recent volume." / "In the key, also make sure
+  # that we're only putting in black the building that we're referencing."); the dashed sightline only on the tower's
+  # section B ("The dashed line that connects the road to the tower top should only be visible in Musée de la Foresterie
+  # site section B.").
+  # Printed from the drawing set's own layouts by Drawings/scripts/pipeline/runner_sitesec_focus_dec11.py
+  # (Drawings/Website_PerBuilding/Section_SiteB_inn_A1_1-1000.pdf), exported by export_web.py (Site_Section_B_Inn), copied unchanged;
+  # also in /originals. Captions as the combined site sections had (DeepL), after the site plan.
+  - src: ./images/site-section-b.jpg
+    src2x: ./images/site-section-b@2x.jpg
+    size: full
+    caption: { fr: 'Coupe B à travers le site', en: 'Site section B', de: 'Querschnitt B durch das Gelände' }
+    scale: '1:1000'
   # The ground floor plan since 1 Dec: Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-12-01.pdf,
   # the same A0 sheet and frame, still a Python preview. Sent with the 1 Dec section by the inn
   # drawings session (his words there: "send the updated drawings to the website session"). New

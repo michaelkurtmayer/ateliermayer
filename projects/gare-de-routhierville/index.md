@@ -257,6 +257,21 @@ images:
     size: full
     caption: { fr: 'Plan d’ensemble', en: 'Site plan', de: 'Lageplan' }
     scale: '1:1000'
+  # Since 11 Dec (his "Publish both" in the website session): the site section with only this building in black, the other
+  # buildings white with a 0.18 outline, no numbered circles or legend (his words, website session: "Where are the
+  # site sections?" / "Fucking started in Rhino."); the key plan with only this building black and the inn's current
+  # volumes ("The inn in the key needs to be updated as well with the most recent volume." / "In the key, also make sure
+  # that we're only putting in black the building that we're referencing."); the dashed sightline only on the tower's
+  # section B ("The dashed line that connects the road to the tower top should only be visible in Musée de la Foresterie
+  # site section B.").
+  # Printed from the drawing set's own layouts by Drawings/scripts/pipeline/runner_sitesec_focus_dec11.py
+  # (Drawings/Website_PerBuilding/Section_SiteA_station_A1_1-1000.pdf), exported by export_web.py (Site_Section_A_Station), copied unchanged;
+  # also in /originals. Captions as the combined site sections had (DeepL), after the site plan.
+  - src: ./images/site-section-a.jpg
+    src2x: ./images/site-section-a@2x.jpg
+    size: full
+    caption: { fr: 'Coupe A à travers le site', en: 'Site section A', de: 'Querschnitt A durch das Gelände' }
+    scale: '1:1000'
   # Front 3 (the head-on view of the track facade, from between the tracks) was taken
   # off on 20 Nov, his call; it is still in the thesis folder.
   # The two plans: Sections_v6g/Plan_StationV1Ground / First (A1, 1:50), exported by

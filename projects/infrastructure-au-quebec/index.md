@@ -79,7 +79,10 @@ images:
   # made 10 Dec (Writing/Abstract/abstract_round29_FR.md and _DE.md, their notes at the top of
   # each file), without the advisor line, like the English. French: "bateau de Thésée", "Construit
   # en 1931 selon le type Town élaboré" and "chevilles" are his or that session's changes. German:
-  # three wordings flagged to him there, not confirmed yet. abstract.png stays English.
+  # three wordings flagged to him there, not confirmed yet. 11 Dec, his change (website session:
+  # "Remove \"der Les\" in the German version of the abstract and replace with der"): "entlang der
+  # Routes touristiques du Québec" in the title and the last paragraph, in place of DeepL's "der Les
+  # Routes". abstract.png stays English.
   - src: ./images/abstract.png
     size: full
     caption: { fr: 'Résumé', en: 'Abstract', de: 'Zusammenfassung' }
@@ -101,13 +104,13 @@ images:
 
         This thesis looks at Routhierville as one of many stops that could be developed along *Les Routes touristiques du Québec* to promote regional economic development. Drawing on the success of Norway’s National Tourist Routes, this thesis proposes developing tourism infrastructure along existing passenger railways to simultaneously increase ridership and support regional economies. In Routhierville, a new train station, inn, and forestry museum are proposed to support comfortable tourism by rail within the Gaspésie touristic region, which already hosts over 700,000 car-dependent tourists each summer.
       de: |
-        Das Schiff des Theseus entwerfen: Robustheit durch Redundanz entlang der *Les Routes touristiques du Québec*
+        Das Schiff des Theseus entwerfen: Robustheit durch Redundanz entlang der *Routes touristiques du Québec*
 
         Diese Arbeit schlägt vor, Gebäude nach dem Vorbild der Tourismuswirtschaft zu entwerfen, indem durch Redundanz der Bauteile und der touristischen Infrastruktur Robustheit gewährleistet wird.
 
         Im Jahr 2009 wurde die überdachte Brücke von Routhierville zum historischen Denkmal erklärt und in den folgenden Jahren restauriert. Die Brücke, ein Fachwerkbau nach dem „Québec Town“-Prinzip aus dem Jahr 1931, war so konzipiert, dass sie aus lokalem Holz von örtlichen Zimmerleuten errichtet und zu einem Fachwerk zusammengefügt wurde, um beeindruckende Spannweiten zu überbrücken. Aufgrund der vielfältigen Lastwege ist kein einzelnes Bauteil kritisch, und die Bauteile konnten im Rahmen von Instandhaltungsmaßnahmen leicht entfernt und ersetzt werden. Im Rahmen des „Design for Maintenance“ wendet diese Arbeit die Konstruktionslogik der Brücke auf drei neue Gebäude als Prototypen für das „Schiff des Theseus“ an: redundante Leichtbau-Holzkonstruktionen, die so konzipiert sind, dass Bauteile bei Verfall fortlaufend ausgetauscht werden können, um eine strukturelle Veralterung zu verhindern. Die Austauscharbeiten könnten von lokalen Handwerkern durchgeführt werden, wobei das lokale Holz so dimensioniert wäre, dass es in angemessener Menge aus den nahegelegenen Wäldern bezogen werden könnte.
 
-        Diese Arbeit betrachtet Routhierville als eine von vielen Stationen, die entlang der *Les Routes touristiques du Québec* ausgebaut werden könnten, um die regionale Wirtschaftsentwicklung zu fördern. Ausgehend vom Erfolg der norwegischen „National Tourist Routes“ schlägt diese Arbeit vor, die touristische Infrastruktur entlang bestehender Personenzugstrecken auszubauen, um gleichzeitig die Fahrgastzahlen zu steigern und die regionale Wirtschaft zu stärken. In Routhierville werden ein neuer Bahnhof, ein Gasthaus und ein Forstmuseum vorgeschlagen, um einen komfortablen Schienentourismus in der Tourismusregion Gaspésie zu ermöglichen, die bereits jeden Sommer über 700.000 auf das Auto angewiesene Touristen empfängt.
+        Diese Arbeit betrachtet Routhierville als eine von vielen Stationen, die entlang der *Routes touristiques du Québec* ausgebaut werden könnten, um die regionale Wirtschaftsentwicklung zu fördern. Ausgehend vom Erfolg der norwegischen „National Tourist Routes“ schlägt diese Arbeit vor, die touristische Infrastruktur entlang bestehender Personenzugstrecken auszubauen, um gleichzeitig die Fahrgastzahlen zu steigern und die regionale Wirtschaft zu stärken. In Routhierville werden ein neuer Bahnhof, ein Gasthaus und ein Forstmuseum vorgeschlagen, um einen komfortablen Schienentourismus in der Tourismusregion Gaspésie zu ermöglichen, die bereits jeden Sommer über 700.000 auf das Auto angewiesene Touristen empfängt.
   # From Infrastructure touristique au Québec:
   # Map 14c, VIA Rail's three federally mandated routes in Québec (Montréal–Senneterre,
   # Montréal–Jonquière, Montréal–Gaspé; Matapédia–Gaspé, being rebuilt, dashed), every
