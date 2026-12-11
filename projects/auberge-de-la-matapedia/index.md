@@ -258,11 +258,22 @@ images:
     size: full
     caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
     scale: '1:50'
-  # Since 10 Dec (his "Publish" in the website session): the newer wall section of 10 Dec, the same sheet with the
+  # Since 10 Dec (his "Publish" in the website session): the M12 ends version of the wall section, the same sheet with
+  # three changes: at the log, the cable straps, eyes, ferrule, turnbuckle and strap bolts redrawn as on
+  # the tower bay section (strap face on with square corners, one line at its fold, the hole with both
+  # rims, a 56 mm washer under each strap bolt); two small M12 bolt ends at the outer long planks (a nut
+  # under the roof's plank, a hex head on the floor's); the wall's "240" moved right, just left of the
+  # "270". Nothing else changed (checked against the live export). Sent by the "Inn wall section 1:10"
+  # session (his words there, 10 Dec: "Yes, send it"). In /originals as
+  # Detail_InnWallSection_A1_1-10_preview_2026-12-10_M12ends.pdf, the frozen copy made for the website
+  # (md5 c0f1ddd4…); the open-sash PDF renamed "... (before M12 ends, Dec 10).pdf"; exported the same
+  # way, the open-sash exports in Drawings/Archive/Web exports (before inn wall section M12 ends, Dec
+  # 10)/. Same file names, place and caption. The wall section before it:
+  # Since 10 Dec (his "Publish" in the website session) until the M12 ends: the newer wall section of 10 Dec, the same sheet with the
   # top-hung sash also drawn open, dashed, 30 degrees out with its dashed arc (as on the 1:50 inn
   # section); nothing else changed. Sent by the wood shrinkage detail session (his words there: "send
   # the new inn section to the website session"). In /originals as
-  # Detail_InnWallSection_A1_1-10_preview_2026-12-10.pdf (the previous one renamed "... (before sash
+  # Detail_InnWallSection_A1_1-10_preview_2026-12-10 (before M12 ends, Dec 10).pdf (the one before it renamed "... (before sash
   # drawn open, Dec 10).pdf"); exported the same way; the previous exports are in Drawings/Archive/Web
   # exports (before inn wall section sash drawn open, Dec 10)/. Same file names, place and caption.
   # The wall section before it:
