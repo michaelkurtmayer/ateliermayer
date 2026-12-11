@@ -274,7 +274,14 @@ images:
     size: full
     caption: { fr: 'Plan du rez-de-chaussée', en: 'Ground floor plan', de: 'Grundriss des Erdgeschosses' }
     scale: '1:50'
-  # Since 10 Dec (his "Publish" in the website session): the cross section of 10 Dec,
+  # Since 11 Dec (sent by the inn wall section session, his words there: "Yes, send both"; then "Publish" in
+  # the website session): Drawings/Inn_Plan/work/Section_Inn_v4_D_preview_2026-12-11_glazing_inset.pdf (01:49,
+  # md5 9694b94a…), the same A1 sheet, title, frame, dimensions and export (RENDER_DPI 600). New against 10 Dec: the
+  # cut frames of the Mudroom, the Lounge and Bedroom 4 stand 10 cm inside the floor plate's edge, the walls behind
+  # end there, the furniture near the glazing moved with it, Bedroom 3's corners seen behind redrawn. Trees, ground,
+  # walls and dimensions the same. Also in /originals; the 10 Dec exports in Drawings/Archive/Web exports (before
+  # inn section D and wall section with the glazing 10 cm in, Dec 11)/. Same file names, place and caption.
+  # The cross section 10-11 Dec (his "Publish" in the website session), the cross section of 10 Dec,
   # Drawings/Inn_Plan/work/Section_Inn_v4_D_preview_2026-12-10_walls_hide.pdf (md5 e888aec2…), the same
   # A1 sheet, title, frame and export (RENDER_DPI 600). Sent by the stipple band session (his words
   # there: "send to website session"). New against 2 Dec: the stipple band of far ground behind the
@@ -317,7 +324,13 @@ images:
     size: full
     caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
     scale: '1:50'
-  # Since 10 Dec (his "Publish" in the website session): the M12 ends version of the wall section, the same sheet with
+  # Since 11 Dec (same session and words: "Yes, send both"; then "Publish" in the website session): the frozen
+  # copy Detail_InnWallSection_A1_1-10_preview_2026-12-11_glazing_inset.pdf (of the 11 Dec 00:04 sheet, md5
+  # 67f04ab1…), the same frame and margins. New against the M12 ends version: sill, glazing, sash, head and channel
+  # 10 cm toward the axis, the stacked wall ending on the frame's inner face, two M12 bolt ends that came into view
+  # drawn, the "240" moved in with the open sash. Also in /originals; the M12 ends exports in the same archive folder
+  # as section D's. Same file names, place and caption.
+  # The wall section 10-11 Dec (his "Publish" in the website session): the M12 ends version of the wall section, the same sheet with
   # three changes: at the log, the cable straps, eyes, ferrule, turnbuckle and strap bolts redrawn as on
   # the tower bay section (strap face on with square corners, one line at its fold, the hole with both
   # rims, a 56 mm washer under each strap bolt); two small M12 bolt ends at the outer long planks (a nut
