@@ -9,7 +9,7 @@ interface Props {
   lang: Lang;
   /* the home page: one image filling the window below the header, edge to edge */
   fullBleed?: boolean;
-  items: { src: ImageMetadata; src2x?: ImageMetadata; text?: string; caption?: string; scale?: string; credit?: string; alt: string }[];
+  items: { src: ImageMetadata; src2x?: ImageMetadata; text?: string; textLang?: string; caption?: string; scale?: string; credit?: string; alt: string }[];
   /* project pages: an X at the top right that goes back to the Work page, with the
      projects that were open there open again (and this one) */
   close?: { href: string; project: string };
@@ -75,7 +75,7 @@ const bleedSizes = (img: ImageMetadata) =>
       items.map((item, i) => (
         <figure class="slide">
           {item.text ? (
-            <div class="slide-text" lang="en">
+            <div class="slide-text" lang={item.textLang ?? 'en'}>
               <div class="slide-text-column" set:html={textHtml(item.text)} />
             </div>
           ) : item.src2x ? (
