@@ -1,12 +1,15 @@
 ---
-# Musée de la Foresterie
+# Musée de la foresterie
 # FR/DE text translated from the English with DeepL.
 # Web images live in ./images/ next to this file (full-resolution
 # originals are in /originals). To add one, drop it in ./images/ and add
 # an entry under "images:".
 
 # No article before the name since 21 Nov (his ask: "remove the le, la and l' from the project names"); it was "Le Musée de la Foresterie".
-title: Musée de la Foresterie
+# Capitals by French rules since 11 Dec (his words: "Make sure we are capitalizing project name according
+# to French title grammar rules"): a capital on the first word and on proper nouns only, so "foresterie"
+# (was "Musée de la Foresterie"). The address (musee-de-la-foresterie) is unchanged.
+title: Musée de la foresterie
 order: 6
 year: '2026'
 location: Routhierville, Québec

@@ -1,5 +1,8 @@
 ---
-# Recherche: the thesis research, everything on the site that is not one of the three buildings
+# Infrastructure au Québec: the thesis research, everything on the site that is not one of the three
+# buildings. Named Recherche when set up; renamed 11 Dec (his words in the website session: "Change the
+# project name to Infrastructure au Québec. Make sure we are capitalizing project name according to
+# French title grammar rules"): a capital on the first word and on proper nouns only.
 # (set up 11 Dec, not live; his words in the website projects restructure session, 10 Dec: "I want
 # us really to have just 4 projects, the 3 buildings, and then like a research project. ... I want
 # you to cluster all of the other drawings and diagrams and stuff into a new project called
@@ -14,7 +17,7 @@
 # black). Each image's notes below come from its old project file, unchanged.
 # FR/DE text translated from the English with DeepL.
 
-title: Recherche
+title: Infrastructure au Québec
 order: 7
 year: '2026'
 location: Québec
@@ -22,8 +25,7 @@ location: Québec
 # Type, one of: Cultural, Hospitality, Infrastructure, Research, Residential, Transportation
 #   FR: Culturel, Hôtellerie, Infrastructure, Recherche, Résidentiel, Transport
 #   DE: Kultur, Hotellerie, Infrastruktur, Forschung, Wohnen, Verkehr
-# Research, as the three research projects it takes in (to settle with him: in French the
-# Work page row then reads "Recherche  Recherche  2026").
+# Research, as the three research projects it takes in.
 type:
   fr: Recherche
   en: Research
