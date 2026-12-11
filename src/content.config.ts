@@ -34,8 +34,9 @@ const projects = defineCollection({
             src2x: image().optional(),
             // A slide of text instead of the image (e.g. the thesis abstract), set like
             // the bio. `src` is then only the Work page thumbnail. Paragraphs are
-            // separated by a blank line; *asterisks* for italics; English.
-            textSlide: z.string().optional(),
+            // separated by a blank line; *asterisks* for italics. One string (English, shown in
+            // every language) or one per language, shown in the page's language (the abstract, 11 Dec).
+            textSlide: z.union([z.string(), t]).optional(),
             size: z.enum(['full', 'half', 'half-right']).default('full'),
             // A simple name (never the sheet title), shown in the left column of the
             // project page and used as alt text; the scale goes on the line below it.

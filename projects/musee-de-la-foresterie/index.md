@@ -1,12 +1,15 @@
 ---
-# Musée de la Foresterie
+# Musée de la foresterie
 # FR/DE text translated from the English with DeepL.
 # Web images live in ./images/ next to this file (full-resolution
 # originals are in /originals). To add one, drop it in ./images/ and add
 # an entry under "images:".
 
 # No article before the name since 21 Nov (his ask: "remove the le, la and l' from the project names"); it was "Le Musée de la Foresterie".
-title: Musée de la Foresterie
+# Capitals by French rules since 11 Dec (his words: "Make sure we are capitalizing project name according
+# to French title grammar rules"): a capital on the first word and on proper nouns only, so "foresterie"
+# (was "Musée de la Foresterie"). The address (musee-de-la-foresterie) is unchanged.
+title: Musée de la foresterie
 order: 6
 year: '2026'
 location: Routhierville, Québec
@@ -198,6 +201,19 @@ images:
   - src: ./images/render-interior.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Waiting for his word (set up 11 Dec, with the four-project restructure): the site plan with only this
+  # building in black, the other two drawn as the existing houses, no numbered circles, no legend (his words
+  # in the website projects restructure session, 10 Dec: "we're going to take the site plan and site sections
+  # and we're going to distribute them to the 3 buildings"). Drawings/Website_PerBuilding/
+  # Plan_RouthiervilleSite_tower_A1_1-1000.pdf (QGIS, A1, 600 dpi, round 2 of 10 Dec 23:59: the station's and
+  # tower's outlines from the current 3D), exported by export_web.py (Site_Plan_Tower) to the QGIS map
+  # frame like the site plan, copied unchanged; also in /originals. Caption and scale as the site plan on
+  # the old Aménagement page (to confirm with him). Placed first among the drawings (his call to make).
+  - src: ./images/site-plan.jpg
+    src2x: ./images/site-plan@2x.jpg
+    size: full
+    caption: { fr: 'Plan d’ensemble', en: 'Site plan', de: 'Lageplan' }
+    scale: '1:1000'
   - src: ./images/plan-lookout.jpg
     src2x: ./images/plan-lookout@2x.jpg
     size: full

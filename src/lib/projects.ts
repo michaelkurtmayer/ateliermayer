@@ -24,7 +24,9 @@ export function slidesOf(p: CollectionEntry<'projects'>, lang: Lang) {
       return {
         src: img.src,
         src2x: img.src2x,
-        text: img.textSlide,
+        text: typeof img.textSlide === 'string' ? img.textSlide : img.textSlide?.[lang],
+        // the language the text slide is written in: the page's, or English for a single string
+        textLang: typeof img.textSlide === 'string' ? 'en' : lang,
         caption: img.caption?.[lang],
         scale,
         credit: img.credit?.[lang],
