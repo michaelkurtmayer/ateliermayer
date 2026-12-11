@@ -145,6 +145,15 @@ images:
   - src: ./images/render-shore.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Since 11 Dec (his "Publish" in the website session): view 54, Bedroom 2 inside, as a daytime photograph
+  # with a fill flash, a FLUX 3 run (flux_film.py) on the 8 Dec Blender render, the haze outside kept, no
+  # people, not graded, made to match the station's two interiors: film_inn54_flashday19i …b7b883_v2 (his
+  # "lets use number 2"). Sent by the interior renderings daytime flash session (his words there, 11 Dec:
+  # "send all three to the website and presentation sessions"); pick in Renderings/FLUX/out/
+  # current_picks.json, "daytime_flash_2026-12-11". In /originals as inn54_flashday_1211.png, 2436 x
+  # 1720, cropped centred at its own size to 2436 x 1644 (38 px off the top and bottom) as before (JPEG
+  # quality 90, 4:4:4), not upscaled, no grading here. Same file name and caption; the home page shows
+  # it too. The night flash picture before it:
   # Since 9 Dec (his "Publish" in the website session): back to view 54 without people, the picture below
   # (inn54_flash_1208), at his word "revert to the renderings without people in them" (9 Dec); the web
   # copy is the previous file byte for byte. On the site before that, 9 Dec only (commit 0700541, his

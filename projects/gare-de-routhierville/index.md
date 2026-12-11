@@ -172,6 +172,17 @@ images:
   - src: ./images/render-west-end.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Since 11 Dec (his "Publish" in the website session): the two interior views as daytime photographs
+  # with a fill flash, FLUX 3 runs (flux_film.py) on the 8 Dec Blender renders, the haze outside kept, no
+  # people, not graded; his answer to "they look too scary at night with the flash". View 18, the waiting
+  # room: film_station18_flashday7 …f472bf_v1 (his "good, now get the inn interior to match"); view 197,
+  # the kitchen upstairs: film_station197_flashday4s …214344_v3 (his "number 3 is good"). Sent by the
+  # interior renderings daytime flash session (his words there, 11 Dec: "send all three to the website
+  # and presentation sessions"); picks in Renderings/FLUX/out/current_picks.json, "daytime_flash_2026-12-11".
+  # In /originals as station18_flashday_1211.png and station197_flashday_1211.png, each 2436 x 1720,
+  # cropped centred at its own size to 2436 x 1644 (38 px off the top and bottom) as before (JPEG quality
+  # 90, 4:4:4), not upscaled, no grading here. Same file names and captions; the home page shows them too.
+  # The night flash pictures before them:
   # Since 9 Dec (his "Publish" in the website session): back to the two interior views without people, the pictures
   # below (view 197: station197_flash_sleeve_1209; view 18: station18_flash_1208, in the 8 Dec note
   # further down), at his word "revert to the renderings without people in them" (9 Dec); the web
