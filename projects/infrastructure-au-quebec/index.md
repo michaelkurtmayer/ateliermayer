@@ -14,7 +14,8 @@
 # order after the abstract. Not brought over: the spruce availability diagram (his words: "the wood
 # diagram stays off of recherche"; each building gets its own version instead) and Aménagement's
 # site plan and site sections A and B (given out to the three buildings, each with only itself in
-# black). Each image's notes below come from its old project file, unchanged.
+# black; his words in the website session, 11 Dec: "Yes, the combined site plans and section should
+# come off when the 4 projects go live."). Each image's notes below come from its old project file, unchanged.
 # FR/DE text translated from the English with DeepL.
 
 title: Infrastructure au Québec
