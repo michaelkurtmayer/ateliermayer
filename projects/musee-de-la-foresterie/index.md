@@ -213,7 +213,18 @@ images:
     size: half
     caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
     scale: '1:50'
-  # Since 10 Dec (his "Publish" in the website session): the bay section, A1 portrait 1:10, last after the tower's
+  # Since 10 Dec (his "Publish" in the website session): round 10 of the bay section, the mesh back: the north face's
+  # mesh sheet cut beside the column, drawn wire by wire (the cut wires and rods as black dots, the two
+  # crimped upright wires behind, its hooks); the west face's mesh seen behind the bay as a woven field,
+  # two bays by three storeys; the inner beam's "10" beside the cut mesh off. Nothing else changed
+  # (checked against the round 9 export: only the mesh areas differ). Sent by the tower detail session
+  # (his words there, 10 Dec evening: "yes send to website session", to "Should this mesh version
+  # replace the standing sheet?"). In /originals as Detail_TowerBay_A1_1-10_preview_2026-12-10_round10.pdf
+  # (the frozen copy, md5 ab63f215…; round 9 kept beside it); exported the same way, the round 9
+  # exports in Drawings/Archive/Web exports (before tower bay section round 10 mesh, Dec 10)/. The mesh
+  # (2.4 mm wire spacing, 0.09 mm lines) reads as an even fine grid at the page's sizes, a faint plaid
+  # at most when the browser reduces it further. Same file names, place and caption. Round 9 before it:
+  # Since 10 Dec (his "Publish" in the website session) until round 10: the bay section, A1 portrait 1:10, last after the tower's
   # sections, the tower's counterpart of the inn wall section: two floors of one bay of the frame with
   # the floor beams, the paired columns, the diagonal braces and the cable bracing. Round 9 of 10 Dec
   # (the figures between the beams off, the 100 between the two column axes under the upper floor; no
