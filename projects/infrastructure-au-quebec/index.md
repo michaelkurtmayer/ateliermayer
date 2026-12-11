@@ -3,7 +3,7 @@
 # buildings. Named Recherche when set up; renamed 11 Dec (his words in the website session: "Change the
 # project name to Infrastructure au Québec. Make sure we are capitalizing project name according to
 # French title grammar rules"): a capital on the first word and on proper nouns only.
-# (set up 11 Dec, not live; his words in the website projects restructure session, 10 Dec: "I want
+# (since 11 Dec, his "Publish everything" in the website session; his words in the website projects restructure session, 10 Dec: "I want
 # us really to have just 4 projects, the 3 buildings, and then like a research project. ... I want
 # you to cluster all of the other drawings and diagrams and stuff into a new project called
 # Recherche. Which will house everything else that's on the website." / "Recherche will go at the
@@ -74,7 +74,7 @@ images:
   # Writing/Abstract/abstract_round29.html (14 Nov), word for word, in English,
   # without the name and advisor lines (his call, 17 Nov).
   # abstract.png is only its Work page thumbnail (tools/abstract-sheet/render.mjs).
-  # Since 11 Dec (set up, not live) in all three languages, shown in the page's language: the
+  # Since 11 Dec (his "Publish everything") in all three languages, shown in the page's language: the
   # English as before; French and German from the DeepL translations of abstract_round29.html
   # made 10 Dec (Writing/Abstract/abstract_round29_FR.md and _DE.md, their notes at the top of
   # each file), without the advisor line, like the English. French: "bateau de Thésée", "Construit

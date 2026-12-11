@@ -201,7 +201,7 @@ images:
   - src: ./images/render-interior.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
-  # Waiting for his word (set up 11 Dec, with the four-project restructure): the site plan with only this
+  # Since 11 Dec (his "Publish everything" in the website session, with the four projects): the site plan with only this
   # building in black, the other two drawn as the existing houses, no numbered circles, no legend (his words
   # in the website projects restructure session, 10 Dec: "we're going to take the site plan and site sections
   # and we're going to distribute them to the 3 buildings"). Drawings/Website_PerBuilding/
