@@ -311,4 +311,19 @@ images:
     size: full
     caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
     scale: '1:50'
+  # Since 10 Dec (his "Publish" in the website session): the frame section, A1 portrait 1:10, last after the station's
+  # sections, the station's counterpart of the inn wall section and the tower bay section: the road-side
+  # frame with its prop, brace and post, down to the footings. Round 5 of 10 Dec, a vector PDF with
+  # lines only, not a Rhino print; a later round would come under a new dated file name. Sent by the
+  # station detail section session (his words there, 10 Dec: "put it on the website"); an addition,
+  # it replaces nothing. In /originals as Section_StationRoadFrame_A1_1-10_2026-12-10_round5.pdf (the
+  # frozen copy, md5 b062c4fa…); exported by export_web.py (Station_Frame_Section, rendered at 600 dpi,
+  # the A1 template's portrait frame, title strips off), served exactly as exported. Caption from
+  # DeepL: "Frame section" came back as a window frame in French ("châssis"), so FR/DE are from
+  # "Section through the timber frame, 1:10".
+  - src: ./images/frame-section.jpg
+    src2x: ./images/frame-section@2x.jpg
+    size: full
+    caption: { fr: 'Coupe transversale de l’ossature en bois', en: 'Frame section', de: 'Querschnitt durch den Holzrahmen' }
+    scale: '1:10'
 ---
