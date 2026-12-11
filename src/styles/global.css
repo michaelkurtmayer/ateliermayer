@@ -610,16 +610,21 @@ main:has(.slideshow-bleed) {
     padding-left: 0;
   }
 
-  /* Home: the renderings stacked one under the other, all the same width (as the reference on phones) */
+  /* Home: the renderings stacked one under the other, as the reference on phones; edge to edge with
+     the project pages' thin gaps (his word, 11 Dec: "On phones, it should take up the entire page, no margin") */
   .assemblage {
     aspect-ratio: auto;
+    margin: 0;
   }
 
   .assemblage-item {
     position: static;
     display: block;
     width: 100%;
-    margin-bottom: var(--margin);
+  }
+
+  .assemblage-item + .assemblage-item {
+    margin-top: 6px;
   }
 
   .slideshow-bleed .slide img {

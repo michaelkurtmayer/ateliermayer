@@ -4,6 +4,7 @@ import Assemblage from '../../components/Assemblage.astro';
 import { getPublishedProjects, slidesOf } from '../../lib/projects';
 import { langPaths, localize, type Lang } from '../../i18n/ui';
 import { site } from '../../site';
+import poster from '../../assets/home/final-review-poster.jpg';
 
 export const getStaticPaths = langPaths;
 
@@ -15,9 +16,20 @@ const projects = await getPublishedProjects();
 // "reference: https://pelletierdefontenay.com". Until then it showed one photo, the station's cover,
 // full width. x, y and w are counted in columns of a 40-column grid; the heights follow from each
 // render's proportions. The placements are Claude's.
+//
+// Since 11 Dec the final review poster takes the tower photo's place and links to the review's Zoom
+// meeting. His words: "change the tower photo with the poster and make it link to the Zoom link". The
+// poster is Presentations/Final_Review_Poster/final_review_poster_A2.jpg (10 Dec; this copy is half its
+// size, the full file is in /originals/home). Its alt text is the poster's own English text, as printed.
+const ZOOM = 'https://harvard.zoom.us/j/98735337549?pwd=nj262mowm4Bdcyaz4H7cEhimvJxMF9.1';
+const POSTER_ALT =
+  'Designing the Ship of Theseus: Robustness through Redundancy along Les Routes touristiques du Québec. ' +
+  'Michael Kurt Mayer, Master of Architecture Thesis Presentation, December 17th, 5:00 PM EST, Gund Hall, Portico 123';
+// The list's order is the order on phones, where the images are stacked: the poster first (his word, 11 Dec:
+// "make the poster go first on the list on phones"); on computers each sits at its own x and y.
 const LAYOUT: [project: string, file: string, x: number, y: number, w: number][] = [
+  ['poster', '', 3, 5, 11],
   ['gare-de-routhierville', 'render-road', 21, 1, 19],
-  ['musee-de-la-foresterie', 'render-tower-hillside', 3, 5, 11],
   ['auberge-de-la-matapedia', 'render-water', 17, 19, 15],
   ['gare-de-routhierville', 'render-interior-upper', 0, 27, 12],
   ['auberge-de-la-matapedia', 'render-bedroom', 29, 33, 11],
@@ -29,6 +41,7 @@ const LAYOUT: [project: string, file: string, x: number, y: number, w: number][]
 
 // Each rendering links to its own slide in its project (#slide-N opens image N there)
 const items = LAYOUT.flatMap(([id, file, x, y, w]) => {
+  if (id === 'poster') return [{ src: poster, alt: POSTER_ALT, altLang: 'en', href: ZOOM, x, y, w }];
   const p = projects.find((q) => q.id === id);
   if (!p) return [];
   const slides = slidesOf(p, lang);

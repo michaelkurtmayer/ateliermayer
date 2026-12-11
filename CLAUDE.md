@@ -41,9 +41,11 @@ Michael's rules for this site. They hold in every session; see README.md for how
   the same size). The web copies are cropped from the full renders, centred (e.g. 2436 × 1644);
   the full files stay in the thesis folder. Shown whole. Images always fit the screen.
 - The home page (his ask, 11 Dec, reference pelletierdefontenay.com) is a random-looking
-  assemblage of all the renderings, each linking to its slide in its project. On computers they
+  assemblage of all the renderings, each linking to its slide in its project; the final review
+  poster takes the tower photo's place and links to the review's Zoom meeting. On computers they
   sit on a 40-column grid at different heights and sides, with plenty of white space; on phones
-  they are stacked, all the same width. Until 11 Dec it was the station's cover photo, full width.
+  they are stacked edge to edge (no margin), the poster first. Until 11 Dec it was the station's
+  cover photo, full width.
 - Simplicity first (reference: Pelletier de Fontenay; layout after the Zumthor Ferienhäuser site).
 
 ## Project names
