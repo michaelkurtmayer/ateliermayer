@@ -145,6 +145,12 @@ images:
   - src: ./images/render-shore.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Since 11 Dec, evening (his "Yes, both" in the interiors session, then "Publish" in the website session):
+  # view 54 again with a wood board floor and ceiling, plain white linen and the basin centred on the bathroom window,
+  # the same daytime fill flash: film_inn54f_flashday22i …45fa28_v3_demag (md5 82c2f938…). Sent by the interior
+  # renderings daytime flash session. In /originals as inn54f_flashday_1211_v3.png, 2436 x 1720, cropped centred to
+  # 2436 x 1644 the same way (JPEG quality 90, 4:4:4), no grading here. Same file name and caption; the home page
+  # shows it too. The picture before it, on the site 11 Dec (commit 4b40d11):
   # Since 11 Dec (his "Publish" in the website session): view 54, Bedroom 2 inside, as a daytime photograph
   # with a fill flash, a FLUX 3 run (flux_film.py) on the 8 Dec Blender render, the haze outside kept, no
   # people, not graded, made to match the station's two interiors: film_inn54_flashday19i …b7b883_v2 (his
