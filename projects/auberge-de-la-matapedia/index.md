@@ -145,6 +145,11 @@ images:
   - src: ./images/render-shore.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Since 11 Dec, night (his words in the interiors session: "but can we use the one with the white bedding"; then
+  # "Publish" in the website session): view 54 as below with the bedding whiter and a small orange speck on
+  # the near duvet gone: film_inn54bed_whitebed …6012b0_v1_demag (md5 3f20bf82…). Sent by the interior renderings
+  # daytime flash session. In /originals as inn54bed_whitebed_1211_v1.png, cropped and saved the same way. Same file
+  # name and caption; the home page shows it too. The picture before it (commit 747c24e):
   # Since 11 Dec, evening (his "Yes, both" in the interiors session, then "Publish" in the website session):
   # view 54 again with a wood board floor and ceiling, plain white linen and the basin centred on the bathroom window,
   # the same daytime fill flash: film_inn54f_flashday22i …45fa28_v3_demag (md5 82c2f938…). Sent by the interior
