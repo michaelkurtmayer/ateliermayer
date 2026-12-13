@@ -361,23 +361,11 @@ images:
     size: full
     caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
     scale: '1:50'
-  # Since 10 Dec (his "Publish" in the website session): the frame section, A1 portrait 1:10, last after the station's
-  # sections, the station's counterpart of the inn wall section and the tower bay section: the road-side
-  # frame with its prop, brace and post, down to the footings. A vector PDF with lines only, not a Rhino
-  # print; each later round comes under a new dated file name. Sent by the station detail section session
-  # (his words there, 10 Dec: "put it on the website"); an addition, it replaced nothing. Since 11 Dec
-  # round 6 (his words in that session: "Yes, replace it", then "Publish" in the website session): the glazing back at the 10 cm inset from the
-  # floor plate's edge; in /originals as Section_StationRoadFrame_A1_1-10_2026-12-11_round6.pdf (the
-  # frozen copy, md5 c4586ff7…), round 5 of 10 Dec (md5 b062c4fa…) beside it. Exported by export_web.py
-  # (Station_Frame_Section, rendered at 600 dpi, the A1 template's portrait frame, title strips off),
-  # served exactly as exported. Caption from
-  # DeepL: "Frame section" came back as a window frame in French ("châssis"), so FR/DE are from
-  # "Section through the timber frame, 1:10".
-  - src: ./images/frame-section.jpg
-    src2x: ./images/frame-section@2x.jpg
-    size: full
-    caption: { fr: 'Coupe transversale de l’ossature en bois', en: 'Frame section', de: 'Querschnitt durch den Holzrahmen' }
-    scale: '1:10'
+  # The 1:10 frame section (10-13 Dec, last version round 6 of 11 Dec) came off on 13 Dec.
+  # His words in the inn drawings session ("Inn: wider wall cap, 1:10 section across the walls"), 13 Dec: "send it to the
+  # presentation session and website session to replace the current 1:10. remove the 1:10 drawings of the tower and station on
+  # both the website and the presentation" (then "Publish" in the website session).
+  # It is in git up to a962f8b (frame-section.jpg, its notes and captions), its PDFs in /originals.
   # Since 11 Dec (his "Publish" in the website session): the spruce availability diagram with only this building's wood (518 pieces),
   # his words in the website session: "Where are the timber use diagrams?" / "Yes, make them" (RULES 150-151, round 31
   # of Drawings/Wood_Supply_Demand/README.md). Drawings/Wood_Supply_Demand/Diagram_WoodAvailability_station_A5spread.pdf (Rhino,

@@ -335,44 +335,20 @@ images:
     size: full
     caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
     scale: '1:50'
-  # Since 11 Dec (same session and words: "Yes, send both"; then "Publish" in the website session): the frozen
-  # copy Detail_InnWallSection_A1_1-10_preview_2026-12-11_glazing_inset.pdf (of the 11 Dec 00:04 sheet, md5
-  # 67f04ab1…), the same frame and margins. New against the M12 ends version: sill, glazing, sash, head and channel
-  # 10 cm toward the axis, the stacked wall ending on the frame's inner face, two M12 bolt ends that came into view
-  # drawn, the "240" moved in with the open sash. Also in /originals; the M12 ends exports in the same archive folder
-  # as section D's. Same file names, place and caption.
-  # The wall section 10-11 Dec (his "Publish" in the website session): the M12 ends version of the wall section, the same sheet with
-  # three changes: at the log, the cable straps, eyes, ferrule, turnbuckle and strap bolts redrawn as on
-  # the tower bay section (strap face on with square corners, one line at its fold, the hole with both
-  # rims, a 56 mm washer under each strap bolt); two small M12 bolt ends at the outer long planks (a nut
-  # under the roof's plank, a hex head on the floor's); the wall's "240" moved right, just left of the
-  # "270". Nothing else changed (checked against the live export). Sent by the "Inn wall section 1:10"
-  # session (his words there, 10 Dec: "Yes, send it"). In /originals as
-  # Detail_InnWallSection_A1_1-10_preview_2026-12-10_M12ends.pdf, the frozen copy made for the website
-  # (md5 c0f1ddd4…); the open-sash PDF renamed "... (before M12 ends, Dec 10).pdf"; exported the same
-  # way, the open-sash exports in Drawings/Archive/Web exports (before inn wall section M12 ends, Dec
-  # 10)/. Same file names, place and caption. The wall section before it:
-  # Since 10 Dec (his "Publish" in the website session) until the M12 ends: the newer wall section of 10 Dec, the same sheet with the
-  # top-hung sash also drawn open, dashed, 30 degrees out with its dashed arc (as on the 1:50 inn
-  # section); nothing else changed. Sent by the wood shrinkage detail session (his words there: "send
-  # the new inn section to the website session"). In /originals as
-  # Detail_InnWallSection_A1_1-10_preview_2026-12-10 (before M12 ends, Dec 10).pdf (the one before it renamed "... (before sash
-  # drawn open, Dec 10).pdf"); exported the same way; the previous exports are in Drawings/Archive/Web
-  # exports (before inn wall section sash drawn open, Dec 10)/. Same file names, place and caption.
-  # The wall section before it:
-  # Since 10 Dec (his "Publish" in the website session): the wall section, A1 portrait 1:10, last after the cross
-  # section: the stacked plank wall held in compression by M16 rods and coil springs, the glazing with
-  # its settling C channel, the roof and floor packages, the log on its steel fin (the fin bolts spread)
-  # and the cable bracing, down to the ground. A Python preview of 10 Dec, not a Rhino print. Sent by
-  # the wood shrinkage detail session (his words there: "great now send to website session", after a
-  # first send he had held back with "wait before sending"). In /originals as
-  # Detail_InnWallSection_A1_1-10_preview_2026-12-10.pdf; exported by export_web.py (Inn_Wall_Section,
-  # rendered at 600 dpi, the A1 template's portrait frame, title strips off), served exactly as
-  # exported. FR/DE caption from DeepL, asked as "Wall section, 1:10".
-  - src: ./images/wall-section.jpg
-    src2x: ./images/wall-section@2x.jpg
+  # Since 13 Dec: the bedroom's longitudinal section, A1 landscape 1:10, in the wall section's place.
+  # His words in the inn drawings session ("Inn: wider wall cap, 1:10 section across the walls"), 13 Dec: "send it to the
+  # presentation session and website session to replace the current 1:10. remove the 1:10 drawings of the tower and station on
+  # both the website and the presentation" (then "Publish" in the website session).
+  # One bedroom volume cut along its length: the end walls and the partition as stacked planks with their steel caps, the
+  # spring rods outside the end walls, the insulated floor and roof, the room behind. In /originals as
+  # Detail_InnBedroomLongSection_A1_1-10_2026-12-13_issued.pdf (md5 d6d7ff25…), a Python preview with vector lines only, not
+  # a Rhino print. Exported by export_web.py (Inn_Bedroom_Section, rendered at 600 dpi, the A1 landscape frame, title strips
+  # off), served exactly as exported. FR/DE from DeepL, asked as "Longitudinal section of the bedroom".
+  # The wall section (10-13 Dec; its last version 11 Dec, the glazing 10 cm in) is in git up to a962f8b, its PDFs in /originals.
+  - src: ./images/bedroom-section.jpg
+    src2x: ./images/bedroom-section@2x.jpg
     size: full
-    caption: { fr: 'Coupe transversale du mur', en: 'Wall section', de: 'Wandquerschnitt' }
+    caption: { fr: 'Coupe longitudinale de la chambre à coucher', en: 'Longitudinal section of the bedroom', de: 'Längsschnitt des Schlafzimmers' }
     scale: '1:10'
   # Since 11 Dec (his "Publish" in the website session): the spruce availability diagram with only this building's wood (2,371 (recounted 11 Dec from inn3d_boxes.json of 5 Dec; 2,281 before) pieces),
   # his words in the website session: "Where are the timber use diagrams?" / "Yes, make them" (RULES 150-151, round 31

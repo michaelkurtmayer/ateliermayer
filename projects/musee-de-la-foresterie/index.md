@@ -255,45 +255,11 @@ images:
     size: half
     caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
     scale: '1:50'
-  # Since 10 Dec (his "Publish both" in the website session): round 11 of the bay section, no white masks round the
-  # dimension strings (his words of round 10 in the tower bay session: "do not add a white mask around
-  # dimension strings"): the white boxes cleared in the mesh round the four "10" strings and behind the
-  # "100" under the upper floor are gone, the mesh's wires run on behind the ticks and figures. Nothing
-  # else changed (checked against the round 10 export: those five places only). Sent by the tower
-  # detail session (his words there, 10 Dec night: "send to website session", to "Should round 11
-  # replace round 10 on the website?"). In /originals as
-  # Detail_TowerBay_A1_1-10_preview_2026-12-10_round11.pdf (the frozen copy, md5 930115e8…; rounds 9
-  # and 10 kept beside it); exported the same way, the round 10 exports in Drawings/Archive/Web exports
-  # (before tower bay section round 11 no masks, Dec 10)/. Same file names, place and caption. Round 10
-  # before it:
-  # Since 10 Dec (his "Publish" in the website session) until round 11: round 10 of the bay section, the mesh back: the north face's
-  # mesh sheet cut beside the column, drawn wire by wire (the cut wires and rods as black dots, the two
-  # crimped upright wires behind, its hooks); the west face's mesh seen behind the bay as a woven field,
-  # two bays by three storeys; the inner beam's "10" beside the cut mesh off. Nothing else changed
-  # (checked against the round 9 export: only the mesh areas differ). Sent by the tower detail session
-  # (his words there, 10 Dec evening: "yes send to website session", to "Should this mesh version
-  # replace the standing sheet?"). In /originals as Detail_TowerBay_A1_1-10_preview_2026-12-10_round10.pdf
-  # (the frozen copy, md5 ab63f215…; round 9 kept beside it); exported the same way, the round 9
-  # exports in Drawings/Archive/Web exports (before tower bay section round 10 mesh, Dec 10)/. The mesh
-  # (2.4 mm wire spacing, 0.09 mm lines) reads as an even fine grid at the page's sizes, a faint plaid
-  # at most when the browser reduces it further. Same file names, place and caption. Round 9 before it:
-  # Since 10 Dec (his "Publish" in the website session) until round 10: the bay section, A1 portrait 1:10, last after the tower's
-  # sections, the tower's counterpart of the inn wall section: two floors of one bay of the frame with
-  # the floor beams, the paired columns, the diagonal braces and the cable bracing. Round 9 of 10 Dec
-  # (the figures between the beams off, the 100 between the two column axes under the upper floor; no
-  # mesh, vertical bolts or bracket bolts, by his word). A Python preview with vector lines only, not a
-  # Rhino print; still being worked on, a newer round would come under a new file name. Sent by the
-  # tower detail session (his words there: "send this one to the website session"). In /originals as
-  # Detail_TowerBay_A1_1-10_preview_2026-12-10_round9.pdf (the frozen copy made for the website);
-  # exported by export_web.py (Tower_Bay_Section, rendered at 600 dpi, the A1 template's portrait frame,
-  # title strips off), served exactly as exported. Caption from DeepL: "Bay section" came back as a bay
-  # of water in both languages, so FR is from "Structural bay section, 1:10" and DE from "Section
-  # through a structural bay, 1:10" (DeepL's other DE tries named no bay or were ungrammatical).
-  - src: ./images/bay-section.jpg
-    src2x: ./images/bay-section@2x.jpg
-    size: full
-    caption: { fr: 'Coupe transversale de la travée', en: 'Bay section', de: 'Querschnitt durch ein Bauwerkfeld' }
-    scale: '1:10'
+  # The 1:10 bay section (10-13 Dec, last version round 11 of 10 Dec) came off on 13 Dec.
+  # His words in the inn drawings session ("Inn: wider wall cap, 1:10 section across the walls"), 13 Dec: "send it to the
+  # presentation session and website session to replace the current 1:10. remove the 1:10 drawings of the tower and station on
+  # both the website and the presentation" (then "Publish" in the website session).
+  # It is in git up to a962f8b (bay-section.jpg, its notes and captions), its PDFs in /originals.
   # Since 11 Dec (his "Publish" in the website session): the spruce availability diagram with only this building's wood (1,628 pieces),
   # his words in the website session: "Where are the timber use diagrams?" / "Yes, make them" (RULES 150-151, round 31
   # of Drawings/Wood_Supply_Demand/README.md). Drawings/Wood_Supply_Demand/Diagram_WoodAvailability_tower_A5spread.pdf (Rhino,
