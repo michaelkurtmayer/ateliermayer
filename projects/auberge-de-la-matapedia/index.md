@@ -243,7 +243,13 @@ images:
     size: full
     caption: { fr: 'Coupe transversale du site', en: 'Site section', de: 'Schnitt durch das Gelände' }
     scale: '1:1000'
-  # The ground floor plan since 11 Dec (his "where is the new inn plan" in the website session, then "Publish"
+  # The ground floor plan since 13 Dec (his "Publish" in the website session): Drawings/Inn_Plan/work/
+  # Plan_Inn_v4_ground_full_400dpi_2026-12-13_issued.pdf (md5 4aac66a6…), the same A0 sheet, frame and export. Sent with the
+  # cross section and the 1:10 below by the inn drawings session ("Inn: wider wall cap, 1:10 section across the walls"; his words
+  # there: "Yes, send them"). New against 11 Dec: no spring rods in the walls, wider steel caps on the stacked walls, longer floor
+  # plates, the splices of the long beams in other bays, the 12 Dec levels and plates. Also in /originals; the 11 Dec exports in
+  # Drawings/Archive/Web exports (before inn sheets without spring rods, Dec 13)/. Same file names, place and caption.
+  # The ground floor plan 11-13 Dec (his "where is the new inn plan" in the website session, then "Publish"
   # there): Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-12-11_dashed_end_at_walls.pdf
   # (14:53, md5 10f47e8a…), made in the inn wall section session, same A0 sheet and frame, still a Python
   # preview. New against 1 Dec: the glazing 10 cm inside the floor plate's edge (rooms 3.30 m clear), the
@@ -285,7 +291,12 @@ images:
     size: full
     caption: { fr: 'Plan du rez-de-chaussée', en: 'Ground floor plan', de: 'Grundriss des Erdgeschosses' }
     scale: '1:50'
-  # Since 11 Dec (sent by the inn wall section session, his words there: "Yes, send both"; then "Publish" in
+  # Since 13 Dec (his "Publish" in the website session): Drawings/Inn_Plan/work/Section_Inn_v4_D_2026-12-13_issued.pdf
+  # (md5 207e6d4c…), the same A1 sheet, frame and export (RENDER_DPI 600), sent with the plan above (same words). New against
+  # 11 Dec: no spring rods, the caps, plates and levels as the plan (ceilings 2 cm lower: +87.91, +83.89), the beams'
+  # splices with their bolts in one row; the trees' stipple re-laid. Also in /originals; the 11 Dec exports in the same Archive folder as the
+  # plan's. Same file names, place and caption.
+  # 11-13 Dec (sent by the inn wall section session, his words there: "Yes, send both"; then "Publish" in
   # the website session): Drawings/Inn_Plan/work/Section_Inn_v4_D_preview_2026-12-11_glazing_inset.pdf (01:49,
   # md5 9694b94a…), the same A1 sheet, title, frame, dimensions and export (RENDER_DPI 600). New against 10 Dec: the
   # cut frames of the Mudroom, the Lounge and Bedroom 4 stand 10 cm inside the floor plate's edge, the walls behind
@@ -340,8 +351,10 @@ images:
   # presentation session and website session to replace the current 1:10. remove the 1:10 drawings of the tower and station on
   # both the website and the presentation" (then "Publish" in the website session).
   # One bedroom volume cut along its length: the end walls and the partition as stacked planks with their steel caps, the
-  # spring rods outside the end walls, the insulated floor and roof, the room behind. In /originals as
-  # Detail_InnBedroomLongSection_A1_1-10_2026-12-13_issued.pdf (md5 d6d7ff25…), a Python preview with vector lines only, not
+  # insulated floor and roof, the room behind. Its second issue, his "Publish" in the website session, sent with the plan
+  # and cross section above (same words): no spring rods outside the end walls, the cross beams' splices with one row of bolts. In
+  # /originals as Detail_InnBedroomLongSection_A1_1-10_2026-12-13_issued_one_row.pdf (md5 9a3a0a50…); the first issue, live
+  # from 13 Dec afternoon, is ..._2026-12-13_issued.pdf (d6d7ff25…). A Python preview with vector lines only, not
   # a Rhino print. Exported by export_web.py (Inn_Bedroom_Section, rendered at 600 dpi, the A1 landscape frame, title strips
   # off), served exactly as exported. FR/DE from DeepL, asked as "Longitudinal section of the bedroom".
   # The wall section (10-13 Dec; its last version 11 Dec, the glazing 10 cm in) is in git up to a962f8b, its PDFs in /originals.
