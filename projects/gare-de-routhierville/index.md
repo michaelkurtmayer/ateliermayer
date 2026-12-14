@@ -288,6 +288,17 @@ images:
     scale: '1:1000'
   # Front 3 (the head-on view of the track facade, from between the tracks) was taken
   # off on 20 Nov, his call; it is still in the thesis folder.
+  # Since 13 Dec (his "Publish" in the website session): all four station sheets, the two plans and the two sections,
+  # with the floor and ceiling plates 15 mm instead of 25 (his words in the "FEA on recent inn model" session, to "Should these
+  # four station sheets go on the website and the slides?": "Yes, both"). Floors 1 cm lower (+85.79 / +89.03 / +92.27),
+  # ceilings 1 cm higher, the beams where they were, the long ramp 13 cm shorter at its foot. The two plans reprinted at 18:51
+  # and 18:56: the living room's two armchairs 10 cm farther from the glazing and the rug one clean circle (his ask here,
+  # 11 Dec), the room list 10 mm left and 10 mm up on both (his "Yes, and move the legend" there), a stray bit of
+  # line beside the list gone. Plan_StationV1Ground (md5 b062cb79…), Plan_StationV1First (939f85cb…),
+  # Section_StationV1LongLabelled (e740bd79…), Section_StationV1CrossLabelled (b48937ee…), also in /originals; the ones before
+  # renamed "... (before station plates 15 mm, Dec 13).pdf" there (the plans' first print of 13 Dec, never on the site, is
+  # "... (before room list moved, Dec 13).pdf"), their exports in Drawings/Archive/Web exports (before station plates 15 mm,
+  # Dec 13)/. Same file names, places and captions.
   # The two plans: Sections_v6g/Plan_StationV1Ground / First (A1, 1:50), exported by
   # export_web.py (Station_Plan_Ground / First). Reprinted 23 Nov 00:56 in the tower
   # Rhino session, at Michael's ask there to update the site: steel-hatched core walls,
