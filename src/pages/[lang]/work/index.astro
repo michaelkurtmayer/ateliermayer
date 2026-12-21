@@ -35,11 +35,11 @@ const projects = await getPublishedProjects();
 const imagesOf = (p: (typeof projects)[number]) => slidesOf(p, lang).filter((s) => !s.text);
 
 // The browser is told how wide each image is shown: every image is
-// --reel-h tall (see global.css), at most 45 % of the window height; on phones, where they run edge
-// to edge, the screen's width / 1.4818
+// --reel-h tall (see global.css), as tall as the About photo, at most 60 % of the window height; on
+// phones, where they run edge to edge, the screen's width / 1.4818
 const sizes = (img: ImageMetadata) => {
   const r = img.width / img.height;
-  return `(max-width: 720px) calc(100vw * ${Math.min(1, r / 1.4818).toFixed(3)}), ${(45 * r).toFixed(1)}vh`;
+  return `(max-width: 720px) calc(100vw * ${Math.min(1, r / 1.4818).toFixed(3)}), ${(60 * r).toFixed(1)}vh`;
 };
 const renderWidths = (img: ImageMetadata) => [
   ...[600, 900, 1200, 1600, 2000].filter((w) => w < img.width),

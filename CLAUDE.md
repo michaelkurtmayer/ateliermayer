@@ -48,8 +48,8 @@ Michael's rules for this site. They hold in every session; see README.md for how
   was an assemblage of all the renderings (reference pelletierdefontenay.com), each linking to its
   project page; 11-18 Dec with the final review poster in the tower render's place.
 - The Work page (his ask, 21 Dec, reference wojr.org, "all fonts and stuff stay the same"): the
-  projects one under the other, 72 px apart, one image at a time, every image the same height,
-  starting under "Work"/"Projets" in the header; a click on the image or the right arrow shows the
+  projects one under the other, 72 px apart, one image at a time, every image the same height, as
+  tall as the About photo (his ask, 21 Dec), starting under "Work"/"Projets" in the header; a click on the image or the right arrow shows the
   next, the left arrow the one before. The arrows sit level with the middle of the image, about
   35 px from its edges (none on phones). In the left column under "Atelier Mayer", level with the
   top of the image: the project's name (plain text), its type and year, then the image's caption,

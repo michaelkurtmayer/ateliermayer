@@ -386,13 +386,15 @@ main:has(.slideshow-bleed) {
 
 /* ---------- Project list (Work), after wojr.org ---------- */
 
-/* The projects one under the other. Every image is --reel-h tall (45 % of the window height,
-   less if the window is narrow) at its own width, starting under "Work" in the header (the
-   second column). The name, type and year and the image's caption sit in the left column, under "Atelier Mayer", their letters level with the top of
+/* The projects one under the other. Every image is --reel-h tall at its own width, starting
+   under "Work" in the header (the second column): as tall as the About photo (his ask, 21 Dec:
+   "can we make the images on the projects page as big as the one on the about page"; it was 45 %
+   of the window height), i.e. that photo's width (.page-column) over its proportions, 1.321.
+   Less if the window is narrow, to leave room for the right arrow. The name, type and year and the image's caption sit in the left column, under "Atelier Mayer", their letters level with the top of
    the image. */
 .work-reels {
-  /* on a narrow window the image is narrower, leaving room for the right arrow after it */
-  --reel-h: min(45vh, ((100vw - 2 * var(--margin)) * 2 / 3 - 80px) / 1.4818);
+  --reel-h: min(min(44vw, 662px, min(var(--img-h), 100svh - var(--header) - 20px) * 1.321) / 1.321,
+    ((100vw - 2 * var(--margin)) * 2 / 3 - 80px) / 1.4818);
   list-style: none;
   margin: 0;
   /* the first image right under the header, as on the project pages */
