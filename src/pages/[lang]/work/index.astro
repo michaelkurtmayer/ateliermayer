@@ -9,7 +9,8 @@
 // arrow shows the next (instantly, as on wojr.org), the left arrow the one before; after the last
 // comes the first. The arrows sit level with the middle of the image, beside it (none on phones,
 // where a tap shows the next image). In the left column, level with the top of the image: the
-// project's name, its type and year, then the image's caption, scale and source (the counter,
+// project's name, its type (the year after it was taken off on his ask, 21 Dec: "remove the years
+// from the projects"), then the image's caption, scale and source (the counter,
 // "1 of 11", that stood above the name was taken off on his ask, 21 Dec: "you can remove the
 // "1 of ...""); on phones all this sits under the image, with room for the project's longest caption and
 // source whichever image is shown (his ask, 21 Dec: "always leave enough white space to absorb
@@ -104,7 +105,7 @@ const renderWidths = (img: ImageMetadata) => [
               <p>
                 {p.data.title}
                 <br />
-                {p.data.type[lang]}, {p.data.year}
+                {p.data.type[lang]}
               </p>
               {/* All the captions in one place, only the one of the image shown visible: the space they
                   take is the longest one's, so nothing below moves as the images change */}

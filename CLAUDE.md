@@ -57,8 +57,9 @@ Michael's rules for this site. They hold in every session; see README.md for how
   tall as the About photo (his ask, 21 Dec), starting under "Work"/"Projets" in the header; a click on the image or the right arrow shows the
   next, the left arrow the one before. The arrows sit level with the middle of the image, about
   35 px from its edges (none on phones). In the left column under "Atelier Mayer", level with the
-  top of the image: the project's name (plain text), its type and year, then the image's caption,
-  scale and source; no counter ("1 of 11" taken off on his ask, 21 Dec). On phones the images run edge to edge, right under
+  top of the image: the project's name (plain text), its type, then the image's caption,
+  scale and source; no year ("remove the years from the projects", 21 Dec), no counter ("1 of 11"
+  taken off on his ask, 21 Dec). On phones the images run edge to edge, right under
   the header, as the About photo (his ask, 21 Dec), and all this sits under the image, at the
   margin.
 - No project pages (taken off on his "Remove them", 21 Dec): the Work page shows each project
