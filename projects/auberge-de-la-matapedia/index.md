@@ -243,6 +243,16 @@ images:
     size: full
     caption: { fr: 'Coupe transversale du site', en: 'Site section', de: 'Schnitt durch das Gelände' }
     scale: '1:1000'
+  # The ground floor plan since 21 Dec: the 13 Dec drawing with its frame cut 12.245 mm at the bottom (only contour
+  # lines in that strip) and the legend, the north arrow and the bottom titles raised by as much, so the sheet has the
+  # other drawings' 1.48 : 1 and fills the site's image box, edge to edge on phones (his words in the website session:
+  # "I want you to crop the in plan from the bottom and raise the legend by an appropriate amount. You can do this by
+  # sending it to the original session that made the in plan", then "raise the north arrow too"). Made by the inn
+  # drawings session (Drawings/Inn_Plan/scripts/plan_web_crop.py): Drawings/Inn_Plan/work/
+  # Plan_Inn_v4_ground_full_400dpi_2026-12-21_web_crop.pdf (md5 3ab3cbe4…, also in /originals), exported by
+  # export_web.py (frame 'a0_land_web') to 2371 x 1600 and 4743 x 3200, copied as exported. Everything above the cut
+  # is pixel for pixel the 13 Dec drawing; its exports are in Drawings/Archive/Web exports (before inn plan cut at
+  # the bottom for the website, Dec 21)/. Same file names, place and caption. The 13 Dec plan:
   # The ground floor plan since 13 Dec (his "Publish" in the website session): Drawings/Inn_Plan/work/
   # Plan_Inn_v4_ground_full_400dpi_2026-12-13_issued.pdf (md5 4aac66a6…), the same A0 sheet, frame and export. Sent with the
   # cross section and the 1:10 below by the inn drawings session ("Inn: wider wall cap, 1:10 section across the walls"; his words
