@@ -388,8 +388,7 @@ main:has(.slideshow-bleed) {
 
 /* The projects one under the other. Every image is --reel-h tall (45 % of the window height,
    less if the window is narrow) at its own width, starting under "Work" in the header (the
-   second column, as on the project pages). The counter, name, type and year and the image's
-   caption sit in the left column, under "Atelier Mayer", their letters level with the top of
+   second column). The name, type and year and the image's caption sit in the left column, under "Atelier Mayer", their letters level with the top of
    the image. */
 .work-reels {
   /* on a narrow window the image is narrower, leaving room for the right arrow after it */
