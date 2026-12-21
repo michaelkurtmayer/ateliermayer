@@ -46,6 +46,16 @@ text:
   de: |
     [Projektbeschreibung folgt: Standort, Programm, Konzept und Bauausführung. Zwei bis vier kurze Absätze.]
 
+# Since 21 Dec: the cover, option 14, in landscape format (tower_14_landscape_reala_1221): the same
+# camera, eye and frame height as the upright one below, the frame extended out to the sides (his
+# words in the renderings session, 21 Dec: "can we do the exact same tower aerial perspective
+# rendering again, but extending the extents of the frame out to the sides to make it landscape
+# format"), then the FLUX Reala pass (v2) and evened out in Photoshop; the upright frame is its
+# middle. Sent by that session on his "Replace portrait 14". In /originals as
+# tower_14_landscape_reala_1221.png, 2436 x 1720 (the FLUX output limit), cropped centred at its
+# own size to 2436 x 1644 (38 px off the top and bottom: sky and treetops only, the tower whole),
+# not upscaled, no grading, JPEG q90 4:4:4. Same file name, place and caption. The upright one
+# before it:
 # Since 8 Dec (his "Publish" in the website session): the cover, option 14, as a colour-film photograph
 # (tower_14_reala_1208, 8 Dec): the new-wood render given a Fujicolor Reala 100 look through FLUX 3,
 # then evened out in Photoshop. Sent by the splice session (his words there, 8 Dec: "send all of
