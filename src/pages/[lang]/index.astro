@@ -1,8 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
-import Assemblage from '../../components/Assemblage.astro';
-import { getPublishedProjects, slidesOf } from '../../lib/projects';
-import { langPaths, localize, type Lang } from '../../i18n/ui';
+import Slideshow from '../../components/Slideshow.astro';
+import { getPublishedProjects } from '../../lib/projects';
+import { langPaths, type Lang } from '../../i18n/ui';
 import { site } from '../../site';
 
 export const getStaticPaths = langPaths;
@@ -10,44 +10,19 @@ export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
 const projects = await getPublishedProjects();
 
-// The home page since 11 Dec: every rendering, assembled as on pelletierdefontenay.com. Michael's words:
-// "Can we make the homepage a sort of random-looking assemblage of all of our renderings?" and
-// "reference: https://pelletierdefontenay.com". Until then it showed one photo, the station's cover,
-// full width. x, y and w are counted in columns of a 40-column grid; the heights follow from each
-// render's proportions. The placements are Claude's.
-//
-// 11-18 Dec the final review poster took the tower photo's place and linked to the review's Zoom meeting
-// (his words, 11 Dec: "change the tower photo with the poster and make it link to the Zoom link"); the
-// poster is in /originals/home and in git up to 05590d1. Since 18 Dec the tower render the poster was made
-// from (the tower's cover, tower_14_reala_1208) is back in its place, linking to its slide like the others.
-// His words: "can you replace the poster on the website with the aerial tower image without the text".
-// The list's order is the order on phones, where the images are stacked: the tower first, where the poster
-// was (his word, 11 Dec: "make the poster go first on the list on phones"); on computers each sits at its
-// own x and y.
-const LAYOUT: [project: string, file: string, x: number, y: number, w: number][] = [
-  ['musee-de-la-foresterie', 'render-tower-hillside', 3, 5, 11],
-  ['gare-de-routhierville', 'render-road', 21, 1, 19],
-  ['auberge-de-la-matapedia', 'render-water', 17, 19, 15],
-  ['gare-de-routhierville', 'render-interior-upper', 0, 27, 12],
-  ['auberge-de-la-matapedia', 'render-bedroom', 29, 33, 11],
-  ['gare-de-routhierville', 'render-west-end', 14, 36, 9],
-  ['musee-de-la-foresterie', 'render-interior', 26, 46, 14],
-  ['auberge-de-la-matapedia', 'render-shore', 1, 53, 18],
-  ['gare-de-routhierville', 'render-interior-ground', 24, 61, 10],
-];
-
-// Each rendering links to its own slide in its project (#slide-N opens image N there)
-const items = LAYOUT.flatMap(([id, file, x, y, w]) => {
-  const p = projects.find((q) => q.id === id);
-  if (!p) return [];
-  const slides = slidesOf(p, lang);
-  const i = slides.findIndex((s) => s.src.src.split('/').pop()!.startsWith(`${file}.`));
-  if (i < 0) return [];
-  return [{ src: slides[i].src, alt: p.data.title, href: `${localize(lang, `/work/${id}/`)}#slide-${i}`, x, y, w }];
-});
+// The home page since 21 Dec: one photo again, the station's cover (the road render, a close view
+// along its road face with the leaning log braces), filling the window edge to edge, as until
+// 11 Dec. It links nowhere. His words: "i want the homepage now to be just the train station road
+// render as we once had it. clicking on the images on the homepage right now leads to a view of the
+// projects we should no longer have".
+// 11-21 Dec it was an assemblage of all the renderings after pelletierdefontenay.com, each linking
+// to its slide in its project (with the final review poster in the tower's place 11-18 Dec); that
+// page and its component (Assemblage.astro) are in git up to 444ef4c.
+const station = projects.find((p) => p.id === 'gare-de-routhierville')!;
+const items = [{ src: station.data.cover!, alt: station.data.title }];
 ---
 
 <Base lang={lang}>
   <h1 class="visually-hidden">{site.name}</h1>
-  <Assemblage items={items} />
+  <Slideshow lang={lang} items={items} fullBleed />
 </Base>

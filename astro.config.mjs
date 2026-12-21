@@ -14,7 +14,18 @@ export default defineConfig({
   // Matapédia on 11 Dec) was taken off on 18 Dec, his words: "remove the research project and just keep
   // the three buildings". Its page and images are in git up to 05590d1. Its address and the four older
   // ones forward to the list of projects.
+  // The project pages were taken off on 21 Dec (his "Remove them": the Work page shows each
+  // project whole); their addresses open the Work page at the project.
   redirects: {
+    '/fr/work/gare-de-routhierville/': '/fr/work/#gare-de-routhierville',
+    '/fr/work/auberge-de-la-matapedia/': '/fr/work/#auberge-de-la-matapedia',
+    '/fr/work/musee-de-la-foresterie/': '/fr/work/#musee-de-la-foresterie',
+    '/en/work/gare-de-routhierville/': '/en/work/#gare-de-routhierville',
+    '/en/work/auberge-de-la-matapedia/': '/en/work/#auberge-de-la-matapedia',
+    '/en/work/musee-de-la-foresterie/': '/en/work/#musee-de-la-foresterie',
+    '/de/work/gare-de-routhierville/': '/de/work/#gare-de-routhierville',
+    '/de/work/auberge-de-la-matapedia/': '/de/work/#auberge-de-la-matapedia',
+    '/de/work/musee-de-la-foresterie/': '/de/work/#musee-de-la-foresterie',
     '/fr/work/amenagement-de-routhierville/': '/fr/work/',
     '/fr/work/infrastructure-touristique-au-quebec/': '/fr/work/',
     '/fr/work/infrastructure-energetique-au-quebec/': '/fr/work/',

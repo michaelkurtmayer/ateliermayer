@@ -30,9 +30,12 @@ Michael's rules for this site. They hold in every session; see README.md for how
 - No dividing lines anywhere (no rules, borders or underlines as separators).
 - Text is left-aligned (ragged right): never justified, never hyphenated. A column of text
   under an image ends exactly where the image ends (the About bio under the photo).
-- Captions only on project pages, in the left column under "Atelier Mayer" (under each image on
-  phones): a simple name (Site plan, Ground floor plan, Cross section, Perspective…), the scale on
-  the line below. Never the titles on the drawing sheets. None on the home page.
+- Captions only on the Work page, in the left column under "Atelier Mayer" (under the image on
+  phones and wherever the text falls below the image): a simple name (Site plan, Ground floor plan, Cross section,
+  Perspective…), the scale on the line below, then the source if any. Never the titles on the
+  drawing sheets. None on the home page. Where the text sits under the image, always leave room
+  for the project's longest caption and source (his ask, 21 Dec), so nothing below moves as the
+  images change.
 - Text beside an image starts level with the top of the image or sheet (its edge), never with
   the drawing inside the sheet; captions stay put as the images change.
 - Drawings with a `src2x` are served exactly as exported; never recompress them.
@@ -40,12 +43,21 @@ Michael's rules for this site. They hold in every session; see README.md for how
   cropped off), horizontal or vertical, so drawings and renders line up (on phones every image is
   the same size). The web copies are cropped from the full renders, centred (e.g. 2436 × 1644);
   the full files stay in the thesis folder. Shown whole. Images always fit the screen.
-- The home page (his ask, 11 Dec, reference pelletierdefontenay.com) is a random-looking
-  assemblage of all the renderings, each linking to its slide in its project. On computers they
-  sit on a 40-column grid at different heights and sides, with plenty of white space; on phones
-  they are stacked edge to edge (no margin), the tower render first. Until 11 Dec it was the
-  station's cover photo, full width; 11-18 Dec the final review poster stood in the tower render's
-  place, linking to the review's Zoom meeting (taken off on his ask, 18 Dec).
+- The home page (his ask, 21 Dec: "just the train station road render as we once had it") is the
+  station's cover, the road render, filling the window edge to edge, linking nowhere. 11-21 Dec it
+  was an assemblage of all the renderings (reference pelletierdefontenay.com), each linking to its
+  project page; 11-18 Dec with the final review poster in the tower render's place.
+- The Work page (his ask, 21 Dec, reference wojr.org, "all fonts and stuff stay the same"): the
+  projects one under the other, 72 px apart, one image at a time, every image the same height,
+  starting under "Work"/"Projets" in the header; a click on the image or the right arrow shows the
+  next, the left arrow the one before. The arrows sit level with the middle of the image, about
+  35 px from its edges (none on phones). In the left column under "Atelier Mayer", level with the
+  top of the image: the counter ("1 of 11"), the project's name (plain text), its type and year,
+  then the image's caption, scale and source. On phones the images run edge to edge, right under
+  the header, as the About photo (his ask, 21 Dec), and all this sits under the image, at the
+  margin.
+- No project pages (taken off on his "Remove them", 21 Dec): the Work page shows each project
+  whole. Their old addresses open the Work page at the project.
 - Simplicity first (reference: Pelletier de Fontenay; layout after the Zumthor Ferienhäuser site).
 
 ## Project names

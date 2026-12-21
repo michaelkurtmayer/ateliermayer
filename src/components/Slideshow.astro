@@ -4,14 +4,14 @@
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { useTranslations, type Lang } from '../i18n/ui';
+import { creditHtml } from '../lib/credit';
 
 interface Props {
   lang: Lang;
   /* the home page: one image filling the window below the header, edge to edge */
   fullBleed?: boolean;
   items: { src: ImageMetadata; src2x?: ImageMetadata; text?: string; textLang?: string; caption?: string; scale?: string; credit?: string; alt: string }[];
-  /* project pages: an X at the top right that goes back to the Work page, with the
-     projects that were open there open again (and this one) */
+  /* project pages (taken off on 21 Dec): an X at the top right that went back to the Work page */
   close?: { href: string; project: string };
 }
 
@@ -31,18 +31,6 @@ const textHtml = (text: string) =>
       return `<p>${safe.replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\n/g, '<br />')}</p>`;
     })
     .join('');
-
-// A credit under a caption: line breaks kept, *titles* in italics,
-// [text](https://…) a link (e.g. to a data licence, which CC BY asks for)
-const creditHtml = (text: string) =>
-  text
-    .trim()
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/\*([^*]+)\*/g, '<em>$1</em>')
-    .replace(/\[([^\]]+)\]\((https:\/\/[^)\s"]+)\)/g, '<a href="$2">$1</a>')
-    .replace(/\n/g, '<br />');
 
 const drawingSizes = (img: ImageMetadata) => {
   const vw = Math.min(68, (68 * (img.width / img.height)) / 1.5);
@@ -266,8 +254,8 @@ const bleedSizes = (img: ImageMetadata) =>
     mark();
   });
 
-  // The X: tells the Work page which project we came from, so it opens the
-  // projects that were open before (see work/index.astro). Escape does the same.
+  // The X of the project pages (taken off on 21 Dec; the home page has none): told the Work page
+  // which project we came from. Escape did the same.
   const close = document.querySelector<HTMLAnchorElement>('.slide-close');
   if (close) {
     const leave = () => {

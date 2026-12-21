@@ -1,53 +1,134 @@
 ---
-// The project list, as on karamukkuo.com: clicking a project opens a band of
-// thumbnails of all its images underneath; each thumbnail opens the project
-// page at that image. Several projects can be open at once.
+// The Work page since 21 Dec, after wojr.org. His words: "set up the website work page like
+// https://wojr.org/. all fonts and stuff stay the same, but the images cycle in one column", then
+// "left align the images with Projects on top and put the caption and source and stuff in the
+// first column under atelier mayer", "bring in the arrows", "i want the arrows closer to the
+// image" and "arrows a little more to the sides".
+// The projects one under the other, each shown as one image at a time, every image the same
+// height, starting under "Work" in the header (the second column). Clicking the image or the right
+// arrow shows the next (instantly, as on wojr.org), the left arrow the one before; after the last
+// comes the first. The arrows sit level with the middle of the image, beside it (none on phones,
+// where a tap shows the next image). In the left column, level with the top of the image: the
+// counter ("1 of 11"), the project's name, its type and year, then the image's caption, scale and
+// source; on phones all this sits under the image, with room for the project's longest caption and
+// source whichever image is shown (his ask, 21 Dec: "always leave enough white space to absorb
+// differences in caption/source length"), so the next project never moves.
+// Since 21 Dec (his "Remove them") there are no project pages: this page shows each project whole,
+// and the old project addresses open it at the project (astro.config.mjs). The project pages, and
+// this page until 21 Dec (a list of the projects' names, each opening a band of thumbnails, after
+// karamukkuo.com), are in git up to 444ef4c.
 import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
 import Base from '../../../layouts/Base.astro';
-import { getProjects, slidesOf } from '../../../lib/projects';
-import { langPaths, localize, useTranslations, type Lang } from '../../../i18n/ui';
+import { getPublishedProjects, slidesOf } from '../../../lib/projects';
+import { creditHtml } from '../../../lib/credit';
+import { langPaths, useTranslations, type Lang } from '../../../i18n/ui';
 
 export const getStaticPaths = langPaths;
 
 const lang = Astro.params.lang as Lang;
 const t = useTranslations(lang);
-const projects = await getProjects();
+const projects = await getPublishedProjects();
 
-// The same images, in the same order, as the project page's slideshow
-const imagesOf = (p: (typeof projects)[number]) => slidesOf(p, lang);
+// Each project's images in its order (the cover, then the images; slides of text left out)
+const imagesOf = (p: (typeof projects)[number]) => slidesOf(p, lang).filter((s) => !s.text);
+
+// The browser is told how wide each image is shown: every image is
+// --reel-h tall (see global.css), at most 45 % of the window height; on phones, where they run edge
+// to edge, the screen's width / 1.4818
+const sizes = (img: ImageMetadata) => {
+  const r = img.width / img.height;
+  return `(max-width: 720px) calc(100vw * ${Math.min(1, r / 1.4818).toFixed(3)}), ${(45 * r).toFixed(1)}vh`;
+};
+const renderWidths = (img: ImageMetadata) => [
+  ...[600, 900, 1200, 1600, 2000].filter((w) => w < img.width),
+  img.width,
+];
 ---
 
 <Base lang={lang} title={t('work.title')}>
   <h1 class="visually-hidden">{t('work.title')}</h1>
-  <ul class="work-list">
+  <ul class="work-reels">
     {
       projects.map((p) => {
         const images = imagesOf(p);
-        const page = localize(lang, `/work/${p.id}/`);
         return (
-          <li>
-            {images.length > 0 ? (
-              <details class="work-item" data-project={p.id}>
-                <summary class="work-row">
-                  <span class="work-title">{p.data.title}</span>
-                  <span>{p.data.type[lang]}</span>
-                  <span>{p.data.year}</span>
-                </summary>
-                <div class="work-thumbs">
-                  {images.map((img, i) => (
-                    <a href={`${page}#slide-${i}`}>
-                      <Image src={img.src} alt={img.alt} height={150} densities={[1, 2]} quality={90} loading="lazy" />
-                    </a>
-                  ))}
-                </div>
-              </details>
-            ) : (
-              <div class="work-row">
-                <span>{p.data.title}</span>
-                <span>{p.data.type[lang]}</span>
-                <span>{p.data.year}</span>
-              </div>
+          <li class="reel" id={p.id} data-reel={p.id}>
+            <button class="reel-images" type="button" aria-label={t('slides.next')}>
+              {images.map((img, i) => (
+                <span class="reel-slide" hidden={i > 0}>
+                  {/* Drawings (with a 2x file) are served exactly as exported, never recompressed */}
+                  {img.src2x ? (
+                    <img
+                      src={img.src.src}
+                      srcset={`${img.src.src} ${img.src.width}w, ${img.src2x.src} ${img.src2x.width}w`}
+                      sizes={sizes(img.src)}
+                      width={img.src.width}
+                      height={img.src.height}
+                      alt={img.alt}
+                      loading={i < 2 ? 'eager' : 'lazy'}
+                      decoding="async"
+                    />
+                  ) : (
+                    <Image
+                      src={img.src}
+                      alt={img.alt}
+                      widths={renderWidths(img.src)}
+                      sizes={sizes(img.src)}
+                      quality={90}
+                      loading={i < 2 ? 'eager' : 'lazy'}
+                    />
+                  )}
+                </span>
+              ))}
+            </button>
+            {images.length > 1 && (
+              <>
+                <button class="slide-arrow reel-prev" type="button" aria-label={t('slides.previous')}>
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M13.5 3L6.5 10l7 7" />
+                  </svg>
+                </button>
+                <button class="slide-arrow reel-next" type="button" aria-label={t('slides.next')}>
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="M6.5 3l7 7-7 7" />
+                  </svg>
+                </button>
+              </>
             )}
+            <div class="reel-text">
+              <p>
+                <span data-count>1</span> {t('work.of')} {images.length}
+                <br />
+                {p.data.title}
+                <br />
+                {p.data.type[lang]}, {p.data.year}
+              </p>
+              {/* All the captions in one place, only the one of the image shown visible: the space they
+                  take is the longest one's, so nothing below moves as the images change */}
+              <div class="reel-captions">
+                {images.map(
+                  (img, i) =>
+                    img.caption && (
+                      <p class="reel-caption" data-i={i} data-shown={i === 0 ? '' : undefined} aria-hidden={i === 0 ? undefined : 'true'}>
+                        {img.caption}
+                        {img.scale && (
+                          <>
+                            <br />
+                            {img.scale}
+                          </>
+                        )}
+                        {img.credit && (
+                          <>
+                            <br />
+                            <span set:html={creditHtml(img.credit)} />
+                          </>
+                        )}
+                      </p>
+                    ),
+                )}
+              </div>
+            </div>
           </li>
         );
       })
@@ -56,10 +137,12 @@ const imagesOf = (p: (typeof projects)[number]) => slidesOf(p, lang);
 </Base>
 
 <script>
-  // Remembers which projects are open (for this tab only). Coming back from a
-  // project page by its X (or the browser's back button), the same projects are
-  // open again, the one just seen among them, at the same scroll position.
-  // Arriving any other way (the Work link), every project starts closed.
+  // Clicking an image or the right arrow shows the next one, the left arrow the one before; the
+  // counter and the caption follow it. The image after the one shown is loaded ahead, so the next
+  // click is instant.
+  //
+  // Coming back with the browser's back button (from About, say), each project shows the image it
+  // showed before (for this tab only); arriving any other way, every project starts at its first.
   const store = {
     get: (k: string) => {
       try {
@@ -73,36 +156,49 @@ const imagesOf = (p: (typeof projects)[number]) => slidesOf(p, lang);
         sessionStorage.setItem(k, v);
       } catch {}
     },
-    remove: (k: string) => {
-      try {
-        sessionStorage.removeItem(k);
-      } catch {}
-    },
   };
-  const items = [...document.querySelectorAll<HTMLDetailsElement>('details.work-item')];
-  const save = () =>
-    store.set('work-open', JSON.stringify(items.filter((d) => d.open).map((d) => d.dataset.project)));
-  items.forEach((d) => d.addEventListener('toggle', save));
-  document.querySelectorAll('.work-thumbs a').forEach((a) =>
-    a.addEventListener('click', () => {
-      save();
-      store.set('work-scroll', String(window.scrollY));
-    }),
-  );
 
-  const from = store.get('work-return');
-  const nav = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
-  if (from !== null || nav?.type === 'back_forward') {
-    store.remove('work-return');
-    let open: string[] = [];
-    try {
-      open = JSON.parse(store.get('work-open') ?? '[]');
-    } catch {}
-    if (from) open.push(from);
-    items.forEach((d) => {
-      if (open.includes(d.dataset.project ?? '')) d.open = true;
+  const reels = [...document.querySelectorAll<HTMLElement>('[data-reel]')];
+  const shown: Record<string, number> = {};
+  const save = () => store.set('work-reels', JSON.stringify(shown));
+
+  const show = (reel: HTMLElement, i: number) => {
+    const slides = [...reel.querySelectorAll<HTMLElement>('.reel-slide')];
+    i = ((i % slides.length) + slides.length) % slides.length;
+    slides.forEach((s, j) => (s.hidden = j !== i));
+    const ahead = slides[(i + 1) % slides.length].querySelector('img');
+    if (ahead) ahead.loading = 'eager';
+    reel.querySelectorAll<HTMLElement>('.reel-caption').forEach((c) => {
+      const on = Number(c.dataset.i) === i;
+      c.toggleAttribute('data-shown', on);
+      if (on) c.removeAttribute('aria-hidden');
+      else c.setAttribute('aria-hidden', 'true');
     });
-    const y = Number(store.get('work-scroll') ?? 0);
-    if (y > 0) window.scrollTo(0, y);
+    reel.querySelector('[data-count]')!.textContent = String(i + 1);
+    shown[reel.dataset.reel!] = i;
+  };
+
+  reels.forEach((reel) => {
+    shown[reel.dataset.reel!] = 0;
+    const step = (by: number) => {
+      show(reel, shown[reel.dataset.reel!] + by);
+      save();
+    };
+    reel.querySelector('.reel-images')!.addEventListener('click', () => step(1));
+    reel.querySelector('.reel-next')?.addEventListener('click', () => step(1));
+    reel.querySelector('.reel-prev')?.addEventListener('click', () => step(-1));
+  });
+
+  const nav = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
+  if (nav?.type === 'back_forward') {
+    let before: Record<string, number> = {};
+    try {
+      before = JSON.parse(store.get('work-reels') ?? '{}');
+    } catch {}
+    reels.forEach((reel) => {
+      const i = before[reel.dataset.reel!];
+      if (typeof i === 'number' && i > 0) show(reel, i);
+    });
   }
+  save();
 </script>

@@ -287,29 +287,7 @@ main {
   margin-top: calc(-1 * var(--cap));
 }
 
-/* Home page since 11 Dec: every rendering assembled as on pelletierdefontenay.com. On computers
-   each one is placed on a 40-column grid of squares (x, y and width in columns; see
-   Assemblage.astro). The grid is as tall as it needs to be, and the page scrolls. */
-.assemblage {
-  position: relative;
-  margin: 0 var(--margin);
-  aspect-ratio: var(--cols) / var(--rows);
-}
-
-.assemblage-item {
-  position: absolute;
-  left: calc(var(--x) / var(--cols) * 100%);
-  top: calc(var(--y) / var(--rows) * 100%);
-  width: calc(var(--w) / var(--cols) * 100%);
-}
-
-.assemblage-item img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-/* The one-photo home page (until 11 Dec; no longer used, kept to go back to it): */
+/* The one-photo home page (until 11 Dec, and again since 21 Dec, his ask): */
 /* Home page: the photo runs edge to edge at the full window width, whole,
    and the page scrolls when it is taller than the window (the one image
    allowed to). Where it would be shorter (phones), it is cropped, centred,
@@ -406,50 +384,105 @@ main:has(.slideshow-bleed) {
   margin: 5px 0 0 calc(var(--margin) + (100% - 2 * var(--margin)) / 3);
 }
 
-/* ---------- Project list ---------- */
+/* ---------- Project list (Work), after wojr.org ---------- */
 
-.work-list {
-  padding: 0 var(--margin);
-  /* its rows are 21.4 px lines, so their letters sit 1.7 px lower than in an
-     18 px line: raised by that much more than --cap */
-  margin-top: calc(-1 * var(--cap) - 1.7px);
-}
-
-.work-row {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  line-height: 21.4286px;
-}
-
-/* A project with images: the row opens a band of thumbnails (as on
-   karamukkuo.com), 150 px tall at their own widths, 4 px apart */
-.work-item > summary {
-  cursor: pointer;
+/* The projects one under the other. Every image is --reel-h tall (45 % of the window height,
+   less if the window is narrow) at its own width, starting under "Work" in the header (the
+   second column, as on the project pages). The counter, name, type and year and the image's
+   caption sit in the left column, under "Atelier Mayer", their letters level with the top of
+   the image. */
+.work-reels {
+  /* on a narrow window the image is narrower, leaving room for the right arrow after it */
+  --reel-h: min(45vh, ((100vw - 2 * var(--margin)) * 2 / 3 - 80px) / 1.4818);
   list-style: none;
+  margin: 0;
+  /* the first image right under the header, as on the project pages */
+  padding: 0 var(--margin);
 }
 
-.work-item > summary::-webkit-details-marker {
+.reel {
+  position: relative;
+  /* opened at a project (#gare-de-routhierville, from an old project address), its image starts
+     right under the header */
+  scroll-margin-top: var(--header);
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: start;
+  /* four lines of text between one project and the next (22 % of the window height until his
+     "too much white space between the projects", 21 Dec) */
+  margin-bottom: 72px;
+}
+
+.reel-images {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: start;
+  display: block;
+  max-width: 100%;
+  height: var(--reel-h);
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.reel-slide[hidden] {
   display: none;
 }
 
-.work-item > summary:hover {
-  opacity: 0.6;
-}
-
-.work-title {
-  color: var(--link);
-}
-
-.work-thumbs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
-  padding: 8px 0 18px;
-}
-
-.work-thumbs img {
+.reel-slide img {
+  display: block;
   width: auto;
-  height: 150px;
+  max-width: 100%;
+  height: var(--reel-h);
+  object-fit: contain;
+  object-position: left top;
+}
+
+.reel-text {
+  grid-column: 1;
+  grid-row: 1;
+  margin-top: calc(-1 * var(--cap));
+  padding-right: var(--margin);
+}
+
+.reel-text p {
+  margin: 0;
+}
+
+/* The captions of one project share one place, only the one of the image shown visible, so the
+   space below the name is always the longest caption's (with its scale and source): on phones,
+   where the text is under the image, nothing below moves as the images change */
+.reel-captions {
+  display: grid;
+  margin-top: 18px;
+}
+
+.reel-caption {
+  grid-area: 1 / 1;
+  visibility: hidden;
+}
+
+.reel-caption[data-shown] {
+  visibility: visible;
+}
+
+/* The project pages' arrows, level with the middle of the image, beside it: about 35 px from
+   its edges (his "i want the arrows closer to the image", then "arrows a little more to the
+   sides", 21 Dec; at first they were at the window's edges, then 15 px from the image). The
+   right one is measured from a landscape image's right edge, where it stays when an upright
+   image is shown, so it can be clicked again without moving. */
+.reel .slide-arrow {
+  top: calc(var(--reel-h) / 2 - 19px);
+}
+
+.reel-prev {
+  left: calc(100% / 3 - 70px);
+}
+
+.reel-next {
+  left: calc(100% / 3 + var(--reel-h) * 1.4818 + 20px);
 }
 
 /* ---------- Text pages (About): side column + middle column ---------- */
@@ -610,23 +643,6 @@ main:has(.slideshow-bleed) {
     padding-left: 0;
   }
 
-  /* Home: the renderings stacked one under the other, as the reference on phones; edge to edge with
-     the project pages' thin gaps (his word, 11 Dec: "On phones, it should take up the entire page, no margin") */
-  .assemblage {
-    aspect-ratio: auto;
-    margin: 0;
-  }
-
-  .assemblage-item {
-    position: static;
-    display: block;
-    width: 100%;
-  }
-
-  .assemblage-item + .assemblage-item {
-    margin-top: 6px;
-  }
-
   .slideshow-bleed .slide img {
     min-height: calc(100svh - var(--phone-header));
     /* the home photo (station's road face, r0189) cropped right of centre, so
@@ -676,32 +692,28 @@ main:has(.slideshow-bleed) {
     margin: 16px var(--margin) 0;
   }
 
-  .work-list {
-    padding-top: 0;
-    /* letters level with the top of an image: 16/20 px rows */
-    margin-top: -3px;
+  /* Phones: the images as wide as the screen less its margins, the text under each */
+  /* the images edge to edge, right under the header, as the About photo (his ask, 21 Dec: "on
+     mobile, can the images go from border to border like on the about page"); the text keeps the
+     margin */
+  .work-reels {
+    --reel-h: min(45vh, 100vw / 1.4818);
+    padding: 0;
   }
 
-  .work-row {
-    grid-template-columns: 1fr auto;
-    line-height: 20px;
+  .reel {
+    display: block;
+    margin-bottom: 48px;
+    scroll-margin-top: 0;
   }
 
-  .work-list li + li {
-    margin-top: 14px;
+  .reel-text {
+    margin-top: 10px;
+    padding: 0 var(--margin);
   }
 
-  .work-thumbs img {
-    height: 96px;
-  }
-
-  .work-row > :nth-child(2) {
-    grid-row: 2;
-  }
-
-  .work-row > :nth-child(3) {
-    grid-row: 1;
-    grid-column: 2;
+  .reel-captions {
+    margin-top: 10px;
   }
 
   /* About: photo edge to edge, then contact, then the bio */
