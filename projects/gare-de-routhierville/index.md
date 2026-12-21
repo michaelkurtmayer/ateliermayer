@@ -110,6 +110,11 @@ images:
   # the tracks, the station on the right; on the site 20-25 Nov), was taken off on 25 Nov
   # at his ask ("Take out the previous track render of the station"); P8 below is the
   # track view now. n48 stays in /originals and the thesis folder.
+  # The west end P8 (upright) was taken off on 21 Dec at his ask ("remove the portrait image of
+  # the train station"), so that every image shares one landscape box ("I want all of the
+  # representation to fit in the same bounding box, have the same aspect ratio"). Its web file
+  # render-west-end.jpg is in git history; the PNGs stay in /originals and the thesis folder. Its
+  # history while it was on the site:
   # Since 9 Dec (his "Publish" in the website session): the west end P8 from a new FLUX
   # Reala run on the original 8 Dec render (p8_reala_v2_1209, 9 Dec, job 84862a), evened locally to the
   # previous P8's tone, the magenta taken out of the greys; the same geometry and framing (0 px drift).
@@ -169,9 +174,6 @@ images:
   # shade down, the valley sides and layered trees behind in fog. Sent with the new r0189 (his
   # words: "Send all 4 to website session"); not in Final_Renders or the book. Cropped centred
   # from the 3532 x 5000 PNG to 3374 x 5000.
-  - src: ./images/render-west-end.jpg
-    size: full
-    caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
   # Since 11 Dec (his "Publish" in the website session): the two interior views as daytime photographs
   # with a fill flash, FLUX 3 runs (flux_film.py) on the 8 Dec Blender renders, the haze outside kept, no
   # people, not graded; his answer to "they look too scary at night with the flash". View 18, the waiting

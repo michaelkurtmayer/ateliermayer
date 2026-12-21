@@ -61,13 +61,13 @@ const social = [
         )
       }
     </aside>
-    <div class="page-column" style={`--photo-ratio: ${(studio.width / studio.height).toFixed(4)}`}>
+    <div class="page-column">
       <figure class="page-image">
         <Image
           src={studio}
           alt={photoAlt[lang]}
           widths={[600, 900, 1200, 1600]}
-          sizes="(max-width: 720px) 100vw, 44vw"
+          sizes="(max-width: 720px) 100vw, 49vw"
           loading="eager"
         />
       </figure>

@@ -38,6 +38,11 @@ const projects = defineCollection({
             // every language) or one per language, shown in the page's language (the abstract, 11 Dec).
             textSlide: z.union([z.string(), t]).optional(),
             size: z.enum(['full', 'half', 'half-right']).default('full'),
+            // Two upright drawings marked `half` one after the other share one slide on the Work
+            // page, side by side, filling the same box as a landscape image (his ask, 21 Dec). This,
+            // on the first of the two, is the pair's caption (FR/DE from DeepL); each image keeps
+            // its own caption as its alt text.
+            pairCaption: t.optional(),
             // A simple name (never the sheet title), shown in the left column of the
             // project page and used as alt text; the scale goes on the line below it.
             caption: t.optional(),

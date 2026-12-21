@@ -21,7 +21,7 @@
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import Base from '../../../layouts/Base.astro';
-import { getPublishedProjects, slidesOf } from '../../../lib/projects';
+import { getPublishedProjects, reelSlidesOf } from '../../../lib/projects';
 import { creditHtml } from '../../../lib/credit';
 import { langPaths, useTranslations, type Lang } from '../../../i18n/ui';
 
@@ -31,8 +31,9 @@ const lang = Astro.params.lang as Lang;
 const t = useTranslations(lang);
 const projects = await getPublishedProjects();
 
-// Each project's images in its order (the cover, then the images; slides of text left out)
-const imagesOf = (p: (typeof projects)[number]) => slidesOf(p, lang).filter((s) => !s.text);
+// Each project's slides in its order (the cover, then the images; slides of text left out): one
+// image each, or two upright drawings side by side (see reelSlidesOf)
+const slidesOfReel = (p: (typeof projects)[number]) => reelSlidesOf(p, lang);
 
 // The browser is told how wide each image is shown: every image is
 // --reel-h tall (see global.css), as tall as the About photo, at most 60 % of the window height; on
@@ -52,38 +53,40 @@ const renderWidths = (img: ImageMetadata) => [
   <ul class="work-reels">
     {
       projects.map((p) => {
-        const images = imagesOf(p);
+        const slides = slidesOfReel(p);
         return (
           <li class="reel" id={p.id} data-reel={p.id}>
             <button class="reel-images" type="button" aria-label={t('slides.next')}>
-              {images.map((img, i) => (
-                <span class="reel-slide" hidden={i > 0}>
-                  {/* Drawings (with a 2x file) are served exactly as exported, never recompressed */}
-                  {img.src2x ? (
-                    <img
-                      src={img.src.src}
-                      srcset={`${img.src.src} ${img.src.width}w, ${img.src2x.src} ${img.src2x.width}w`}
-                      sizes={sizes(img.src)}
-                      width={img.src.width}
-                      height={img.src.height}
-                      alt={img.alt}
-                      loading={i < 2 ? 'eager' : 'lazy'}
-                      decoding="async"
-                    />
-                  ) : (
-                    <Image
-                      src={img.src}
-                      alt={img.alt}
-                      widths={renderWidths(img.src)}
-                      sizes={sizes(img.src)}
-                      quality={90}
-                      loading={i < 2 ? 'eager' : 'lazy'}
-                    />
+              {slides.map((slide, i) => (
+                <span class={slide.imgs.length > 1 ? 'reel-slide reel-pair' : 'reel-slide'} hidden={i > 0}>
+                  {slide.imgs.map((img) =>
+                    /* Drawings (with a 2x file) are served exactly as exported, never recompressed */
+                    img.src2x ? (
+                      <img
+                        src={img.src.src}
+                        srcset={`${img.src.src} ${img.src.width}w, ${img.src2x.src} ${img.src2x.width}w`}
+                        sizes={sizes(img.src)}
+                        width={img.src.width}
+                        height={img.src.height}
+                        alt={img.alt}
+                        loading={i < 2 ? 'eager' : 'lazy'}
+                        decoding="async"
+                      />
+                    ) : (
+                      <Image
+                        src={img.src}
+                        alt={img.alt}
+                        widths={renderWidths(img.src)}
+                        sizes={sizes(img.src)}
+                        quality={90}
+                        loading={i < 2 ? 'eager' : 'lazy'}
+                      />
+                    ),
                   )}
                 </span>
               ))}
             </button>
-            {images.length > 1 && (
+            {slides.length > 1 && (
               <>
                 <button class="slide-arrow reel-prev" type="button" aria-label={t('slides.previous')}>
                   <svg viewBox="0 0 20 20" aria-hidden="true">
@@ -106,21 +109,21 @@ const renderWidths = (img: ImageMetadata) => [
               {/* All the captions in one place, only the one of the image shown visible: the space they
                   take is the longest one's, so nothing below moves as the images change */}
               <div class="reel-captions">
-                {images.map(
-                  (img, i) =>
-                    img.caption && (
+                {slides.map(
+                  (slide, i) =>
+                    slide.caption && (
                       <p class="reel-caption" data-i={i} data-shown={i === 0 ? '' : undefined} aria-hidden={i === 0 ? undefined : 'true'}>
-                        {img.caption}
-                        {img.scale && (
+                        {slide.caption}
+                        {slide.scale && (
                           <>
                             <br />
-                            {img.scale}
+                            {slide.scale}
                           </>
                         )}
-                        {img.credit && (
+                        {slide.credit && (
                           <>
                             <br />
-                            <span set:html={creditHtml(img.credit)} />
+                            <span set:html={creditHtml(slide.credit)} />
                           </>
                         )}
                       </p>
@@ -165,8 +168,8 @@ const renderWidths = (img: ImageMetadata) => [
     const slides = [...reel.querySelectorAll<HTMLElement>('.reel-slide')];
     i = ((i % slides.length) + slides.length) % slides.length;
     slides.forEach((s, j) => (s.hidden = j !== i));
-    const ahead = slides[(i + 1) % slides.length].querySelector('img');
-    if (ahead) ahead.loading = 'eager';
+    // the next slide's image (both, for a pair of drawings) loaded ahead
+    slides[(i + 1) % slides.length].querySelectorAll('img').forEach((img) => (img.loading = 'eager'));
     reel.querySelectorAll<HTMLElement>('.reel-caption').forEach((c) => {
       const on = Number(c.dataset.i) === i;
       c.toggleAttribute('data-shown', on);

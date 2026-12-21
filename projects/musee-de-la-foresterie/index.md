@@ -255,9 +255,15 @@ images:
     size: full
     caption: { fr: 'Plan d’étage du belvédère', en: 'Lookout plan', de: 'Grundriss der Aussichtsplattform' }
     scale: '1:50'
+  # The two sections share one slide on the Work page, side by side, filling the same box as the
+  # landscape images (his ask, 21 Dec: "Can you put the two tower sections side by side so they fill
+  # up the same sort of space as the landscape images"); each file is unchanged, served as exported.
+  # The pair's caption from DeepL (asked as "Longitudinal and cross sections, 1:50", 21 Dec); each
+  # section keeps its own caption as its alt text.
   - src: ./images/section-long.jpg
     src2x: ./images/section-long@2x.jpg
     size: half
+    pairCaption: { fr: 'Coupes longitudinales et transversales', en: 'Longitudinal and cross sections', de: 'Längs- und Querschnitte' }
     caption: { fr: 'Coupe longitudinale', en: 'Longitudinal section', de: 'Längsschnitt' }
     scale: '1:50'
   - src: ./images/section-cross.jpg

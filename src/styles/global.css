@@ -30,6 +30,15 @@
      for the right arrow */
   --slide-w: min(68vw, var(--slide-h) * 1.5, (100svh - var(--header) - 25px) * 1.5,
     (100vw - 2 * var(--margin)) * 2 / 3 - 40px);
+  /* One box for every image on the Work and About pages, 1.4818 : 1, the renders' and drawing
+     sheets' proportions (his ask, 21 Dec: "I want all of the representation to fit in the same
+     bounding box, have the same aspect ratio", then "crop the photo in the About section as well to
+     match this"). This is its height: as tall as the About photo was before it was cropped (its
+     width, 44 % of the window at most 662 px, over its proportions, 1.321, and fitting below the
+     header; "as big as the one on the about page", 21 Dec), less if the window is narrow, to leave
+     room for the Work page's right arrow. */
+  --box-h: min(min(44vw, 662px, min(var(--img-h), 100svh - var(--header) - 20px) * 1.321) / 1.321,
+    ((100vw - 2 * var(--margin)) * 2 / 3 - 80px) / 1.4818);
 }
 
 /* ---------- Base ---------- */
@@ -386,15 +395,14 @@ main:has(.slideshow-bleed) {
 
 /* ---------- Project list (Work), after wojr.org ---------- */
 
-/* The projects one under the other. Every image is --reel-h tall at its own width, starting
-   under "Work" in the header (the second column): as tall as the About photo (his ask, 21 Dec:
-   "can we make the images on the projects page as big as the one on the about page"; it was 45 %
-   of the window height), i.e. that photo's width (.page-column) over its proportions, 1.321.
-   Less if the window is narrow, to leave room for the right arrow. The name, type and year and the image's caption sit in the left column, under "Atelier Mayer", their letters level with the top of
-   the image. */
+/* The projects one under the other. Every image is --reel-h tall, the height of the box all the
+   images share (--box-h, the same as the About photo's: his ask, 21 Dec, "can we make the images on
+   the projects page as big as the one on the about page"; it was 45 % of the window height),
+   starting under "Work" in the header (the second column). The name, type and year and the
+   image's caption sit in the left column, under "Atelier Mayer", their letters level with the top
+   of the image. */
 .work-reels {
-  --reel-h: min(min(44vw, 662px, min(var(--img-h), 100svh - var(--header) - 20px) * 1.321) / 1.321,
-    ((100vw - 2 * var(--margin)) * 2 / 3 - 80px) / 1.4818);
+  --reel-h: var(--box-h);
   list-style: none;
   margin: 0;
   /* the first image right under the header, as on the project pages */
@@ -428,6 +436,21 @@ main:has(.slideshow-bleed) {
   cursor: pointer;
 }
 
+/* Every slide fits the same box, --reel-h tall and 1.4818 times as wide, the renders' and drawing
+   sheets' proportions (his ask, 21 Dec: "I want all of the representation to fit in the same
+   bounding box, have the same aspect ratio"): a drawing a little wider than that is shown a little
+   less tall, top-aligned. Two upright drawings (the tower's sections) share one slide, one at each
+   side of the box (.reel-pair). */
+.reel-slide {
+  display: flex;
+  justify-content: space-between;
+  max-width: calc(var(--reel-h) * 1.4818);
+}
+
+.reel-pair {
+  width: calc(var(--reel-h) * 1.4818);
+}
+
 .reel-slide[hidden] {
   display: none;
 }
@@ -435,10 +458,14 @@ main:has(.slideshow-bleed) {
 .reel-slide img {
   display: block;
   width: auto;
-  max-width: 100%;
+  max-width: min(100%, var(--reel-h) * 1.4818);
   height: var(--reel-h);
   object-fit: contain;
   object-position: left top;
+}
+
+.reel-pair img {
+  max-width: 50%;
 }
 
 .reel-text {
@@ -514,12 +541,12 @@ main:has(.slideshow-bleed) {
   max-width: 13em;
 }
 
-/* As wide as the photo is shown: in a short window the photo shrinks to fit
-   the height, and the column (so the bio's right edge) shrinks with it.
-   The bio stays left-aligned: never justified, never hyphenated. */
+/* As wide as the photo is shown, the Work page's image box (--box-h tall, 1.4818 times as wide):
+   in a short window the photo shrinks to fit the height, and the column (so the bio's right edge)
+   shrinks with it. The bio stays left-aligned: never justified, never hyphenated. */
 .page-column {
   grid-column: 2 / 4;
-  width: min(44vw, 662px, min(var(--img-h), 100svh - var(--header) - 20px) * var(--photo-ratio, 1.321));
+  width: calc(var(--box-h) * 1.4818);
 }
 
 /* Two lines of space between the About photo and the bio */
@@ -531,8 +558,12 @@ main:has(.slideshow-bleed) {
   width: 100%;
   /* never taller than what fits below the header */
   max-height: min(var(--img-h), 100svh - var(--header) - 20px);
-  object-fit: contain;
-  object-position: left top;
+  /* Cropped centred to the box's 1.4818 : 1 (a strip of the ceiling and of the binders' bottoms
+     off; his ask, 21 Dec: "crop the photo in the About section as well to match this"); the file
+     stays whole (2000 x 1514, 1.321 : 1) */
+  aspect-ratio: 1.4818;
+  object-fit: cover;
+  object-position: center;
 }
 
 /* ---------- 404 and the language chooser ---------- */
@@ -568,6 +599,8 @@ main:has(.slideshow-bleed) {
 
 @media (max-width: 720px) {
   :root {
+    /* every image edge to edge, as wide as the screen (at most 45 % of its height) */
+    --box-h: min(45vh, 100vw / 1.4818);
     --margin: 16px;
     /* the header: the name with the same white space above and below it
        (16 px, like the side margins), then the page right away */
@@ -671,6 +704,11 @@ main:has(.slideshow-bleed) {
     object-position: center;
   }
 
+  /* the About photo cropped to the image box here too (see .page-image img above) */
+  .page-image img {
+    object-fit: cover;
+  }
+
   .slide-arrow,
   .slide-close {
     display: none;
@@ -698,7 +736,6 @@ main:has(.slideshow-bleed) {
      mobile, can the images go from border to border like on the about page"); the text keeps the
      margin */
   .work-reels {
-    --reel-h: min(45vh, 100vw / 1.4818);
     padding: 0;
   }
 

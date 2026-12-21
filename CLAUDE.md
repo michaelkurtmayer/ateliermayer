@@ -40,15 +40,20 @@ Michael's rules for this site. They hold in every session; see README.md for how
   the drawing inside the sheet; captions stay put as the images change.
 - Drawings with a `src2x` are served exactly as exported; never recompress them.
 - Renderings have the drawing sheets' proportions, 1.48 : 1 (2371 × 1600, A1 with the title strip
-  cropped off), horizontal or vertical, so drawings and renders line up (on phones every image is
-  the same size). The web copies are cropped from the full renders, centred (e.g. 2436 × 1644);
+  cropped off), so drawings and renders line up. Horizontal only on the site since 21 Dec (his
+  ask: "I want all of the representation to fit in the same bounding box, have the same aspect
+  ratio"): every image on the Work and About pages fills one 1.48 : 1 box, the same size and place
+  on both pages (on phones edge to edge, his "I still want the images to go edge to edge on
+  mobile"); upright drawings go two side by side in one slide (the tower's two sections), upright
+  renders come off (the station's west end, 21 Dec); the About photo is cropped centred to it in
+  CSS (the file stays whole). The web copies are cropped from the full renders, centred (e.g. 2436 × 1644);
   the full files stay in the thesis folder. Shown whole. Images always fit the screen.
 - The home page (his ask, 21 Dec: "just the train station road render as we once had it") is the
   station's cover, the road render, filling the window edge to edge, linking nowhere. 11-21 Dec it
   was an assemblage of all the renderings (reference pelletierdefontenay.com), each linking to its
   project page; 11-18 Dec with the final review poster in the tower render's place.
 - The Work page (his ask, 21 Dec, reference wojr.org, "all fonts and stuff stay the same"): the
-  projects one under the other, 72 px apart, one image at a time, every image the same height, as
+  projects one under the other, 72 px apart, one image at a time, every image in the same box, as
   tall as the About photo (his ask, 21 Dec), starting under "Work"/"Projets" in the header; a click on the image or the right arrow shows the
   next, the left arrow the one before. The arrows sit level with the middle of the image, about
   35 px from its edges (none on phones). In the left column under "Atelier Mayer", level with the
