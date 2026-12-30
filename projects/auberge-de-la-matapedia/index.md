@@ -243,6 +243,12 @@ images:
     size: full
     caption: { fr: 'Coupe transversale du site', en: 'Site section', de: 'Schnitt durch das Gelände' }
     scale: '1:1000'
+  # Since 30 Dec: Drawings/Inn_Plan/work/Plan_Inn_v4_ground_full_400dpi_2026-12-30_web_crop_no_floor_bolts.pdf
+  # (md5 3084deb1…), the 21 Dec plan without the 321 floor bolt heads (his words in the drawings
+  # sessions: "I don't like seeing the floor bolt heads on the in floor plan. I think they need to
+  # be removed", and "Yes, website too"). Nothing else changed: same export, size, crop, file names,
+  # place and caption. Also in /originals; the 21 Dec exports are in Drawings/Archive/Web exports
+  # (before inn plan without floor bolt heads, Dec 30).
   # The ground floor plan since 21 Dec: the 13 Dec drawing with its frame cut 12.245 mm at the bottom (only contour
   # lines in that strip) and the legend, the north arrow and the bottom titles raised by as much, so the sheet has the
   # other drawings' 1.48 : 1 and fills the site's image box, edge to edge on phones (his words in the website session:
