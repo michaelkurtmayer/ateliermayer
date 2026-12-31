@@ -106,6 +106,155 @@ coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 #   the project page and used as alt text; scale: shown under it (drawings only).
 #   FR/DE from DeepL, asked as "<name>, <scale>" so it reads them as drawings.
 images:
+  # Order since 31 Dec, from zoomed out to zoomed in (his words in the website session: "from like the main cover photo, then
+  # the drawing of the site plan, then the image of the site model, and then go from there with the sections, other
+  # renderings, going all the way into the interior perspectives and like the 1 to 10 details"), with images and drawings
+  # interspersed ("so it's not so drawing heavy at the back and image heavy at the front"); each interior comes after its
+  # plan. Notes below on where an image was placed, or on one "above" another, are from before.
+  # Since 11 Dec (his "Publish everything" in the website session, with the four projects): the site plan with only this
+  # building in black, the other two drawn as the existing houses, no numbered circles, no legend (his words
+  # in the website projects restructure session, 10 Dec: "we're going to take the site plan and site sections
+  # and we're going to distribute them to the 3 buildings"). Drawings/Website_PerBuilding/
+  # Plan_RouthiervilleSite_station_A1_1-1000.pdf (QGIS, A1, 600 dpi, round 2 of 10 Dec 23:59: the station's and
+  # tower's outlines from the current 3D), exported by export_web.py (Site_Plan_Station) to the QGIS map
+  # frame like the site plan, copied unchanged; also in /originals. Caption and scale as the site plan on
+  # the old Aménagement page (to confirm with him). Placed first among the drawings (his call to make).
+  - src: ./images/site-plan.jpg
+    src2x: ./images/site-plan@2x.jpg
+    size: full
+    caption: { fr: 'Plan d’ensemble', en: 'Site plan', de: 'Lageplan' }
+    scale: '1:1000'
+  # Last on 31 Dec: colour matched to the exterior renderings, partway (his words in the model photo session: next to the
+  # renderings the model photos were "not the same vibe", then "Use partway instead"): the wood more muted, the
+  # background near neutral, deeper blacks, a fine grain. Same source name, size, crop and caption; md5 now f3cff87b…,
+  # in /originals with _matched_1231. The versions below were on the site earlier on 31 Dec.
+  # Again 31 Dec, the site model again (his words in the model photo session: "Looks good. Send to the website
+  # session and the PDF session."): the tower, the station and the inn's ten blocks in a soft gray oiled wood, so they
+  # stand out from the village and the bridge; the inn's blocks redrawn. The rest of the photo, the crop and the caption are
+  # unchanged. Same source name, md5 now d4e6f6bf…, in /originals as site/renders/..._photo_graywood_1231.png.
+  # The version below was on the site 31 Dec.
+  # Since 31 Dec: the 1:1000 site model, his photograph of the physical model (sand, nails, wood blocks), sent by the
+  # model photo session (his words there: "Can you also send the site model photo to the website and PDF session?").
+  # The inn's ten blocks were added digitally, at the river's edge as he asked there, not survey-accurate.
+  # Renderings/Final_Renders/Routhierville_SiteModel_1-1000.png (3968 x 5952, upright, md5 702384f2…), in /originals
+  # as site/renders/Routhierville_SiteModel_1-1000_photo_1231.png. Too tall for one horizontal crop with every
+  # building, so each project has its own, full width, 1.48 : 1, the station, the inn, the village and the bridge (rows 2731 to 5409), resized to
+  # 2436 x 1644, no grading. Caption: DeepL, FR from "Site model", DE from "Terrain model, 1:1000".
+  - src: ./images/site-model.jpg
+    size: full
+    caption: { fr: 'Maquette du site', en: 'Site model', de: 'Geländemodell' }
+    scale: '1:1000'
+  # Since 11 Dec (his "Publish both" in the website session): the site section with only this building in black, the other
+  # buildings white with a 0.18 outline, no numbered circles or legend (his words, website session: "Where are the
+  # site sections?" / "Fucking started in Rhino."); the key plan with only this building black and the inn's current
+  # volumes ("The inn in the key needs to be updated as well with the most recent volume." / "In the key, also make sure
+  # that we're only putting in black the building that we're referencing."); the dashed sightline only on the tower's
+  # section B ("The dashed line that connects the road to the tower top should only be visible in Musée de la Foresterie
+  # site section B.").
+  # Printed from the drawing set's own layouts by Drawings/scripts/pipeline/runner_sitesec_focus_dec11.py
+  # (Drawings/Website_PerBuilding/Section_SiteA_station_A1_1-1000.pdf), exported by export_web.py (Site_Section_A_Station), copied unchanged;
+  # also in /originals. Captions as the combined site sections had (DeepL), after the site plan.
+  # Since 11 Dec (his "Publish" in the website session): one site section per page, captioned without a letter (his words, website
+  # session: "Only include site section B on the tower page. And when we only have one section now per project, we
+  # don't have to call it A and B, just call it site section."); FR/DE from DeepL ("Section through the site").
+  - src: ./images/site-section-a.jpg
+    src2x: ./images/site-section-a@2x.jpg
+    size: full
+    caption: { fr: 'Coupe transversale du site', en: 'Site section', de: 'Schnitt durch das Gelände' }
+    scale: '1:1000'
+  # Last on 31 Dec: colour matched to the exterior renderings, partway (his words in the model photo session: next to the
+  # renderings the model photos were "not the same vibe", then "Use partway instead"): the wood more muted, the
+  # background near neutral, deeper blacks, a fine grain. Same source name, size, crop and caption; md5 now 8cee03ea…,
+  # in /originals with _matched_1231. The versions below were on the site earlier on 31 Dec.
+  # Again 31 Dec, the wood slightly less yellow, the same correction on the three models, nothing else changed (his words
+  # in the website session: "make the wood slightly less yellow in color correction"). Same source name, size, crop and
+  # caption; md5 now 0fe82ac4…, in /originals with _lessyellow_1231. The yellower one below was on the site 31 Dec.
+  # Since 31 Dec: the 1:50 model, the whole station. Sent by the model photo session (his words there: "render
+  # them all 3 in full and send all the 3 landscape ones to the website session"). His own photograph of the
+  # physical basswood and steel model, cut out and set on a rendered steel stand in front of a rendered wall:
+  # not an untouched photograph. Renderings/Final_Renders/Routhierville_Model_1-50_Station.png (6000 x 4000, md5
+  # 61da7e9d…), also in /originals; cropped centred to 1.48 : 1 (37 px off each side) and resized to 2436 x 1644,
+  # no grading. Caption: DeepL, FR from "Scale model", DE from "Architectural model".
+  - src: ./images/model.jpg
+    size: full
+    caption: { fr: 'Maquette', en: 'Model', de: 'Architekturmodell' }
+    scale: '1:50'
+  # The long section: Sections_v6g/Section_StationV1LongLabelled (A1, 1:50), exported by
+  # export_web.py (Station_Section_Long). Reprinted 23 Nov 12:52 in the tower Rhino session
+  # (his words there: "Send to website"): each cut core wall one outline with the steel hatch,
+  # as on the plans, the door heads merged into their walls; the pipes under the first floor
+  # removed; the railings from the renders. It also carries the 20 Nov changes (stools,
+  # vestibule doors, track glass into the cores).
+  # The cross section: Section_StationV1CrossLabelled (A1, 1:50), export_web.py
+  # Station_Section_Cross. Reprinted 23 Nov 13:23 in the same session (his words there:
+  # "Please update the short section as well. There are lines there from the old frame that
+  # should not be there anymore in the core, basically."): no seams between flush steel faces
+  # in the core, the door frames part of the wall; the render's railings (the ramp's rail one
+  # straight sloped bar, the platform guard straight). Replaces the 18 Nov export, so it also
+  # carries the 20 Nov changes.
+  # Since 10 Dec (his "Publish both" in the website session): both sections reprinted 10 Dec 19:56-19:58 without the
+  # structural member tags (100×250 / 100×150 spruce SS, Ø300 spruce log C24, taper 5 mm/m), at his
+  # word in the structural labels session ("make sure there are no structural labels on any of our
+  # drawings. i still see some on the station section. verify on all the website drawings and correct
+  # them if they have"). Grid, levels, dimensions and slope figures unchanged (checked against the live
+  # exports: only the tags differ). The 9 Dec PDFs are in /originals renamed "... (before member tags
+  # removed, Dec 10).pdf"; the 9 Dec exports in Drawings/Archive/Web exports (before station member
+  # tags removed, Dec 10)/. Same file names, places and captions. The 9 Dec reprints before them:
+  # Both sections reprinted 9 Dec 08:13-08:14 in the station sections centring session (on his
+  # "Yes" there) and exported here 9 Dec: each drawing raised 35 mm on the sheet, so it sits
+  # nearer the middle of the frame instead of low, and the long section's background trees
+  # redrawn like the inn section's (taller). Same crop frame; the tree tips stay well inside it.
+  # After seeing them he wrote there "send to website session" (9 Dec): these are the sheets for the site.
+  # Live since 9 Dec (his "Publish" in the website session). The previous exports are in
+  # Drawings/Archive/Web exports (before station raised 35 mm and inn-style trees, Dec 9)/.
+  - src: ./images/section-long.jpg
+    src2x: ./images/section-long@2x.jpg
+    size: full
+    caption: { fr: 'Coupe longitudinale', en: 'Longitudinal section', de: 'Längsschnitt' }
+    scale: '1:50'
+  # Front 3 (the head-on view of the track facade, from between the tracks) was taken
+  # off on 20 Nov, his call; it is still in the thesis folder.
+  # Since 13 Dec (his "Publish" in the website session): all four station sheets, the two plans and the two sections,
+  # with the floor and ceiling plates 15 mm instead of 25 (his words in the "FEA on recent inn model" session, to "Should these
+  # four station sheets go on the website and the slides?": "Yes, both"). Floors 1 cm lower (+85.79 / +89.03 / +92.27),
+  # ceilings 1 cm higher, the beams where they were, the long ramp 13 cm shorter at its foot. The two plans reprinted at 18:51
+  # and 18:56: the living room's two armchairs 10 cm farther from the glazing and the rug one clean circle (his ask here,
+  # 11 Dec), the room list 10 mm left and 10 mm up on both (his "Yes, and move the legend" there), a stray bit of
+  # line beside the list gone. Plan_StationV1Ground (md5 b062cb79…), Plan_StationV1First (939f85cb…),
+  # Section_StationV1LongLabelled (e740bd79…), Section_StationV1CrossLabelled (b48937ee…), also in /originals; the ones before
+  # renamed "... (before station plates 15 mm, Dec 13).pdf" there (the plans' first print of 13 Dec, never on the site, is
+  # "... (before room list moved, Dec 13).pdf"), their exports in Drawings/Archive/Web exports (before station plates 15 mm,
+  # Dec 13)/. Same file names, places and captions.
+  # The two plans: Sections_v6g/Plan_StationV1Ground / First (A1, 1:50), exported by
+  # export_web.py (Station_Plan_Ground / First). Reprinted 23 Nov 00:56 in the tower
+  # Rhino session, at Michael's ask there to update the site: steel-hatched core walls,
+  # the railings from the renders, downspouts at the end posts; on the first floor the
+  # closet lined up with the bathroom door, the desk chair under the desk, a round rug.
+  # Reprinted again 23 Nov 01:07 (same session, his ask): every door frame merged into its
+  # wall, one outline with the steel hatch running through.
+  # All four sheets (the two plans, the two sections) reprinted 23 Nov 18:36-18:41 in the
+  # station railings session and exported there 19:02 (his words there: "send these new
+  # station drawings to the website session"): the end and balcony railings inside the
+  # columns, on the inner beams (a post in each balcony corner, the rail turning the
+  # corner); Ø6 horizontal cables every 10 cm in both sections; in both plans the props
+  # drawn down to their feet and the foundation fins shown. The previous exports are in
+  # Drawings/Archive/Web exports (before station rails on the beams, cables, props and fins, Nov 23)/.
+  # The long section reprinted again 19:56 (same session, his words there: "i dont want to
+  # see the railing behind the glazing on the long section", then "Yes, send it"): the
+  # platform guard seen through the glazing between the cores is gone, nothing else changed.
+  # The two plans and the cross section reprinted 1 Dec 14:23-14:25 in the splice session (his
+  # words there: "send the new drawings to the website session"): the 14 props' log splices turned
+  # into their lean plane (RULES 46a), so with the bolts out each piece pulls out square to its
+  # face. The plans change at the props only; the cross section shows the prop's two splices
+  # with the bolt heads face-on, its label "Ø300 spruce log C24" moved to the lower prop. The
+  # long section was reprinted too but its export came out identical, so it was not replaced.
+  # The previous exports are in Drawings/Archive/Web exports (before leaning splices in the lean
+  # plane, Dec 1)/.
+  - src: ./images/plan-ground.jpg
+    src2x: ./images/plan-ground@2x.jpg
+    size: full
+    caption: { fr: 'Plan du rez-de-chaussée', en: 'Ground floor plan', de: 'Grundriss des Erdgeschosses' }
+    scale: '1:50'
   # The earlier view along the tracks, n48 (upright, 20 mm, on the near track looking down
   # the tracks, the station on the right; on the site 20-25 Nov), was taken off on 25 Nov
   # at his ask ("Take out the previous track render of the station"); P8 below is the
@@ -254,163 +403,19 @@ images:
   - src: ./images/render-interior-ground.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
-  - src: ./images/render-interior-upper.jpg
+  - src: ./images/section-cross.jpg
+    src2x: ./images/section-cross@2x.jpg
     size: full
-    caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
-  # Last on 31 Dec: colour matched to the exterior renderings, partway (his words in the model photo session: next to the
-  # renderings the model photos were "not the same vibe", then "Use partway instead"): the wood more muted, the
-  # background near neutral, deeper blacks, a fine grain. Same source name, size, crop and caption; md5 now 8cee03ea…,
-  # in /originals with _matched_1231. The versions below were on the site earlier on 31 Dec.
-  # Again 31 Dec, the wood slightly less yellow, the same correction on the three models, nothing else changed (his words
-  # in the website session: "make the wood slightly less yellow in color correction"). Same source name, size, crop and
-  # caption; md5 now 0fe82ac4…, in /originals with _lessyellow_1231. The yellower one below was on the site 31 Dec.
-  # Since 31 Dec: the 1:50 model, the whole station. Sent by the model photo session (his words there: "render
-  # them all 3 in full and send all the 3 landscape ones to the website session"). His own photograph of the
-  # physical basswood and steel model, cut out and set on a rendered steel stand in front of a rendered wall:
-  # not an untouched photograph. Renderings/Final_Renders/Routhierville_Model_1-50_Station.png (6000 x 4000, md5
-  # 61da7e9d…), also in /originals; cropped centred to 1.48 : 1 (37 px off each side) and resized to 2436 x 1644,
-  # no grading. Caption: DeepL, FR from "Scale model", DE from "Architectural model".
-  - src: ./images/model.jpg
-    size: full
-    caption: { fr: 'Maquette', en: 'Model', de: 'Architekturmodell' }
-    scale: '1:50'
-  # Last on 31 Dec: colour matched to the exterior renderings, partway (his words in the model photo session: next to the
-  # renderings the model photos were "not the same vibe", then "Use partway instead"): the wood more muted, the
-  # background near neutral, deeper blacks, a fine grain. Same source name, size, crop and caption; md5 now f3cff87b…,
-  # in /originals with _matched_1231. The versions below were on the site earlier on 31 Dec.
-  # Again 31 Dec, the site model again (his words in the model photo session: "Looks good. Send to the website
-  # session and the PDF session."): the tower, the station and the inn's ten blocks in a soft gray oiled wood, so they
-  # stand out from the village and the bridge; the inn's blocks redrawn. The rest of the photo, the crop and the caption are
-  # unchanged. Same source name, md5 now d4e6f6bf…, in /originals as site/renders/..._photo_graywood_1231.png.
-  # The version below was on the site 31 Dec.
-  # Since 31 Dec: the 1:1000 site model, his photograph of the physical model (sand, nails, wood blocks), sent by the
-  # model photo session (his words there: "Can you also send the site model photo to the website and PDF session?").
-  # The inn's ten blocks were added digitally, at the river's edge as he asked there, not survey-accurate.
-  # Renderings/Final_Renders/Routhierville_SiteModel_1-1000.png (3968 x 5952, upright, md5 702384f2…), in /originals
-  # as site/renders/Routhierville_SiteModel_1-1000_photo_1231.png. Too tall for one horizontal crop with every
-  # building, so each project has its own, full width, 1.48 : 1, the station, the inn, the village and the bridge (rows 2731 to 5409), resized to
-  # 2436 x 1644, no grading. Caption: DeepL, FR from "Site model", DE from "Terrain model, 1:1000".
-  - src: ./images/site-model.jpg
-    size: full
-    caption: { fr: 'Maquette du site', en: 'Site model', de: 'Geländemodell' }
-    scale: '1:1000'
-  # Since 11 Dec (his "Publish everything" in the website session, with the four projects): the site plan with only this
-  # building in black, the other two drawn as the existing houses, no numbered circles, no legend (his words
-  # in the website projects restructure session, 10 Dec: "we're going to take the site plan and site sections
-  # and we're going to distribute them to the 3 buildings"). Drawings/Website_PerBuilding/
-  # Plan_RouthiervilleSite_station_A1_1-1000.pdf (QGIS, A1, 600 dpi, round 2 of 10 Dec 23:59: the station's and
-  # tower's outlines from the current 3D), exported by export_web.py (Site_Plan_Station) to the QGIS map
-  # frame like the site plan, copied unchanged; also in /originals. Caption and scale as the site plan on
-  # the old Aménagement page (to confirm with him). Placed first among the drawings (his call to make).
-  - src: ./images/site-plan.jpg
-    src2x: ./images/site-plan@2x.jpg
-    size: full
-    caption: { fr: 'Plan d’ensemble', en: 'Site plan', de: 'Lageplan' }
-    scale: '1:1000'
-  # Since 11 Dec (his "Publish both" in the website session): the site section with only this building in black, the other
-  # buildings white with a 0.18 outline, no numbered circles or legend (his words, website session: "Where are the
-  # site sections?" / "Fucking started in Rhino."); the key plan with only this building black and the inn's current
-  # volumes ("The inn in the key needs to be updated as well with the most recent volume." / "In the key, also make sure
-  # that we're only putting in black the building that we're referencing."); the dashed sightline only on the tower's
-  # section B ("The dashed line that connects the road to the tower top should only be visible in Musée de la Foresterie
-  # site section B.").
-  # Printed from the drawing set's own layouts by Drawings/scripts/pipeline/runner_sitesec_focus_dec11.py
-  # (Drawings/Website_PerBuilding/Section_SiteA_station_A1_1-1000.pdf), exported by export_web.py (Site_Section_A_Station), copied unchanged;
-  # also in /originals. Captions as the combined site sections had (DeepL), after the site plan.
-  # Since 11 Dec (his "Publish" in the website session): one site section per page, captioned without a letter (his words, website
-  # session: "Only include site section B on the tower page. And when we only have one section now per project, we
-  # don't have to call it A and B, just call it site section."); FR/DE from DeepL ("Section through the site").
-  - src: ./images/site-section-a.jpg
-    src2x: ./images/site-section-a@2x.jpg
-    size: full
-    caption: { fr: 'Coupe transversale du site', en: 'Site section', de: 'Schnitt durch das Gelände' }
-    scale: '1:1000'
-  # Front 3 (the head-on view of the track facade, from between the tracks) was taken
-  # off on 20 Nov, his call; it is still in the thesis folder.
-  # Since 13 Dec (his "Publish" in the website session): all four station sheets, the two plans and the two sections,
-  # with the floor and ceiling plates 15 mm instead of 25 (his words in the "FEA on recent inn model" session, to "Should these
-  # four station sheets go on the website and the slides?": "Yes, both"). Floors 1 cm lower (+85.79 / +89.03 / +92.27),
-  # ceilings 1 cm higher, the beams where they were, the long ramp 13 cm shorter at its foot. The two plans reprinted at 18:51
-  # and 18:56: the living room's two armchairs 10 cm farther from the glazing and the rug one clean circle (his ask here,
-  # 11 Dec), the room list 10 mm left and 10 mm up on both (his "Yes, and move the legend" there), a stray bit of
-  # line beside the list gone. Plan_StationV1Ground (md5 b062cb79…), Plan_StationV1First (939f85cb…),
-  # Section_StationV1LongLabelled (e740bd79…), Section_StationV1CrossLabelled (b48937ee…), also in /originals; the ones before
-  # renamed "... (before station plates 15 mm, Dec 13).pdf" there (the plans' first print of 13 Dec, never on the site, is
-  # "... (before room list moved, Dec 13).pdf"), their exports in Drawings/Archive/Web exports (before station plates 15 mm,
-  # Dec 13)/. Same file names, places and captions.
-  # The two plans: Sections_v6g/Plan_StationV1Ground / First (A1, 1:50), exported by
-  # export_web.py (Station_Plan_Ground / First). Reprinted 23 Nov 00:56 in the tower
-  # Rhino session, at Michael's ask there to update the site: steel-hatched core walls,
-  # the railings from the renders, downspouts at the end posts; on the first floor the
-  # closet lined up with the bathroom door, the desk chair under the desk, a round rug.
-  # Reprinted again 23 Nov 01:07 (same session, his ask): every door frame merged into its
-  # wall, one outline with the steel hatch running through.
-  # All four sheets (the two plans, the two sections) reprinted 23 Nov 18:36-18:41 in the
-  # station railings session and exported there 19:02 (his words there: "send these new
-  # station drawings to the website session"): the end and balcony railings inside the
-  # columns, on the inner beams (a post in each balcony corner, the rail turning the
-  # corner); Ø6 horizontal cables every 10 cm in both sections; in both plans the props
-  # drawn down to their feet and the foundation fins shown. The previous exports are in
-  # Drawings/Archive/Web exports (before station rails on the beams, cables, props and fins, Nov 23)/.
-  # The long section reprinted again 19:56 (same session, his words there: "i dont want to
-  # see the railing behind the glazing on the long section", then "Yes, send it"): the
-  # platform guard seen through the glazing between the cores is gone, nothing else changed.
-  # The two plans and the cross section reprinted 1 Dec 14:23-14:25 in the splice session (his
-  # words there: "send the new drawings to the website session"): the 14 props' log splices turned
-  # into their lean plane (RULES 46a), so with the bolts out each piece pulls out square to its
-  # face. The plans change at the props only; the cross section shows the prop's two splices
-  # with the bolt heads face-on, its label "Ø300 spruce log C24" moved to the lower prop. The
-  # long section was reprinted too but its export came out identical, so it was not replaced.
-  # The previous exports are in Drawings/Archive/Web exports (before leaning splices in the lean
-  # plane, Dec 1)/.
-  - src: ./images/plan-ground.jpg
-    src2x: ./images/plan-ground@2x.jpg
-    size: full
-    caption: { fr: 'Plan du rez-de-chaussée', en: 'Ground floor plan', de: 'Grundriss des Erdgeschosses' }
+    caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
     scale: '1:50'
   - src: ./images/plan-upper.jpg
     src2x: ./images/plan-upper@2x.jpg
     size: full
     caption: { fr: 'Plan de l’étage supérieur', en: 'Upper floor plan', de: 'Grundriss des Obergeschosses' }
     scale: '1:50'
-  # The long section: Sections_v6g/Section_StationV1LongLabelled (A1, 1:50), exported by
-  # export_web.py (Station_Section_Long). Reprinted 23 Nov 12:52 in the tower Rhino session
-  # (his words there: "Send to website"): each cut core wall one outline with the steel hatch,
-  # as on the plans, the door heads merged into their walls; the pipes under the first floor
-  # removed; the railings from the renders. It also carries the 20 Nov changes (stools,
-  # vestibule doors, track glass into the cores).
-  # The cross section: Section_StationV1CrossLabelled (A1, 1:50), export_web.py
-  # Station_Section_Cross. Reprinted 23 Nov 13:23 in the same session (his words there:
-  # "Please update the short section as well. There are lines there from the old frame that
-  # should not be there anymore in the core, basically."): no seams between flush steel faces
-  # in the core, the door frames part of the wall; the render's railings (the ramp's rail one
-  # straight sloped bar, the platform guard straight). Replaces the 18 Nov export, so it also
-  # carries the 20 Nov changes.
-  # Since 10 Dec (his "Publish both" in the website session): both sections reprinted 10 Dec 19:56-19:58 without the
-  # structural member tags (100×250 / 100×150 spruce SS, Ø300 spruce log C24, taper 5 mm/m), at his
-  # word in the structural labels session ("make sure there are no structural labels on any of our
-  # drawings. i still see some on the station section. verify on all the website drawings and correct
-  # them if they have"). Grid, levels, dimensions and slope figures unchanged (checked against the live
-  # exports: only the tags differ). The 9 Dec PDFs are in /originals renamed "... (before member tags
-  # removed, Dec 10).pdf"; the 9 Dec exports in Drawings/Archive/Web exports (before station member
-  # tags removed, Dec 10)/. Same file names, places and captions. The 9 Dec reprints before them:
-  # Both sections reprinted 9 Dec 08:13-08:14 in the station sections centring session (on his
-  # "Yes" there) and exported here 9 Dec: each drawing raised 35 mm on the sheet, so it sits
-  # nearer the middle of the frame instead of low, and the long section's background trees
-  # redrawn like the inn section's (taller). Same crop frame; the tree tips stay well inside it.
-  # After seeing them he wrote there "send to website session" (9 Dec): these are the sheets for the site.
-  # Live since 9 Dec (his "Publish" in the website session). The previous exports are in
-  # Drawings/Archive/Web exports (before station raised 35 mm and inn-style trees, Dec 9)/.
-  - src: ./images/section-long.jpg
-    src2x: ./images/section-long@2x.jpg
+  - src: ./images/render-interior-upper.jpg
     size: full
-    caption: { fr: 'Coupe longitudinale', en: 'Longitudinal section', de: 'Längsschnitt' }
-    scale: '1:50'
-  - src: ./images/section-cross.jpg
-    src2x: ./images/section-cross@2x.jpg
-    size: full
-    caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
-    scale: '1:50'
+    caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
   # The 1:10 frame section (10-13 Dec, last version round 6 of 11 Dec) came off on 13 Dec.
   # His words in the inn drawings session ("Inn: wider wall cap, 1:10 section across the walls"), 13 Dec: "send it to the
   # presentation session and website session to replace the current 1:10. remove the 1:10 drawings of the tower and station on

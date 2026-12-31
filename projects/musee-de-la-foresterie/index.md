@@ -163,6 +163,102 @@ coverCaption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
 # 526998db…; in /originals, the 1 Dec print beside it. The 1 Dec exports are in Drawings/Archive/Web exports
 # (before dashed contours end at the walls, Dec 11)/.
 images:
+  # Order since 31 Dec, from zoomed out to zoomed in (his words in the website session: "from like the main cover photo, then
+  # the drawing of the site plan, then the image of the site model, and then go from there with the sections, other
+  # renderings, going all the way into the interior perspectives and like the 1 to 10 details"), with images and drawings
+  # interspersed ("so it's not so drawing heavy at the back and image heavy at the front"); each interior comes after its
+  # plan. Notes below on where an image was placed, or on one "above" another, are from before.
+  # Since 11 Dec (his "Publish everything" in the website session, with the four projects): the site plan with only this
+  # building in black, the other two drawn as the existing houses, no numbered circles, no legend (his words
+  # in the website projects restructure session, 10 Dec: "we're going to take the site plan and site sections
+  # and we're going to distribute them to the 3 buildings"). Drawings/Website_PerBuilding/
+  # Plan_RouthiervilleSite_tower_A1_1-1000.pdf (QGIS, A1, 600 dpi, round 2 of 10 Dec 23:59: the station's and
+  # tower's outlines from the current 3D), exported by export_web.py (Site_Plan_Tower) to the QGIS map
+  # frame like the site plan, copied unchanged; also in /originals. Caption and scale as the site plan on
+  # the old Aménagement page (to confirm with him). Placed first among the drawings (his call to make).
+  - src: ./images/site-plan.jpg
+    src2x: ./images/site-plan@2x.jpg
+    size: full
+    caption: { fr: 'Plan d’ensemble', en: 'Site plan', de: 'Lageplan' }
+    scale: '1:1000'
+  # Last on 31 Dec: colour matched to the exterior renderings, partway (his words in the model photo session: next to the
+  # renderings the model photos were "not the same vibe", then "Use partway instead"): the wood more muted, the
+  # background near neutral, deeper blacks, a fine grain. Same source name, size, crop and caption; md5 now f3cff87b…,
+  # in /originals with _matched_1231. The versions below were on the site earlier on 31 Dec.
+  # Again 31 Dec, the site model again (his words in the model photo session: "Looks good. Send to the website
+  # session and the PDF session."): the tower, the station and the inn's ten blocks in a soft gray oiled wood, so they
+  # stand out from the village and the bridge; the inn's blocks redrawn. The rest of the photo, the crop and the caption are
+  # unchanged. Same source name, md5 now d4e6f6bf…, in /originals as site/renders/..._photo_graywood_1231.png.
+  # The version below was on the site 31 Dec.
+  # Since 31 Dec: the 1:1000 site model, his photograph of the physical model (sand, nails, wood blocks), sent by the
+  # model photo session (his words there: "Can you also send the site model photo to the website and PDF session?").
+  # The inn's ten blocks were added digitally, at the river's edge as he asked there, not survey-accurate.
+  # Renderings/Final_Renders/Routhierville_SiteModel_1-1000.png (3968 x 5952, upright, md5 702384f2…), in /originals
+  # as site/renders/Routhierville_SiteModel_1-1000_photo_1231.png. Too tall for one horizontal crop with every
+  # building, so each project has its own, full width, 1.48 : 1, the tower in its forest (rows 141 to 2819), resized to
+  # 2436 x 1644, no grading. Caption: DeepL, FR from "Site model", DE from "Terrain model, 1:1000".
+  - src: ./images/site-model.jpg
+    size: full
+    caption: { fr: 'Maquette du site', en: 'Site model', de: 'Geländemodell' }
+    scale: '1:1000'
+  # Since 11 Dec (his "Publish both" in the website session): the site sections with only this building in black, the other
+  # buildings white with a 0.18 outline, no numbered circles or legend (his words, website session: "Where are the
+  # site sections?" / "Fucking started in Rhino."); the key plan with only this building black and the inn's current
+  # volumes ("The inn in the key needs to be updated as well with the most recent volume." / "In the key, also make sure
+  # that we're only putting in black the building that we're referencing."); the dashed sightline only on the tower's
+  # section B ("The dashed line that connects the road to the tower top should only be visible in Musée de la Foresterie
+  # site section B.").
+  # Printed from the drawing set's own layouts by Drawings/scripts/pipeline/runner_sitesec_focus_dec11.py
+  # (Drawings/Website_PerBuilding/Section_SiteA_tower_A1_1-1000.pdf, Section_SiteB_tower_A1_1-1000.pdf), exported by export_web.py (Site_Section_A_Tower, Site_Section_B_Tower), copied unchanged;
+  # also in /originals. Captions as the combined site sections had (DeepL), after the site plan. Section A taken off
+  # on 11 Dec (below).
+  # Since 11 Dec (his "Publish" in the website session): one site section per page, captioned without a letter (his words, website
+  # session: "Only include site section B on the tower page. And when we only have one section now per project, we
+  # don't have to call it A and B, just call it site section."); FR/DE from DeepL ("Section through the site").
+  - src: ./images/site-section-b.jpg
+    src2x: ./images/site-section-b@2x.jpg
+    size: full
+    caption: { fr: 'Coupe transversale du site', en: 'Site section', de: 'Schnitt durch das Gelände' }
+    scale: '1:1000'
+  # Last on 31 Dec: colour matched to the exterior renderings, partway (his words in the model photo session: next to the
+  # renderings the model photos were "not the same vibe", then "Use partway instead"): the wood more muted, the
+  # background near neutral, deeper blacks, a fine grain. Same source name, size, crop and caption; md5 now 4ef98e25…,
+  # in /originals with _matched_1231. The versions below were on the site earlier on 31 Dec.
+  # Again 31 Dec, the wood slightly less yellow, the same correction on the three models, nothing else changed (his words
+  # in the website session: "make the wood slightly less yellow in color correction"). Same source name, size, crop and
+  # caption; md5 now 52a4fc00…, in /originals with _lessyellow_1231. The yellower one below was on the site 31 Dec.
+  # Since 31 Dec: the 1:50 model, the whole tower, the background extended to the sides for the site ("make a
+  # landscape version of the tower one by simply extending the background for the website"). Sent by the model photo session (his words there: "render
+  # them all 3 in full and send all the 3 landscape ones to the website session"). His own photograph of the
+  # physical basswood and steel model, cut out and set on a rendered steel stand in front of a rendered wall:
+  # not an untouched photograph. Renderings/Final_Renders/Routhierville_Model_1-50_Tower_landscape.png (8640 x 5760, md5
+  # 355af31b…), also in /originals; cropped centred to 1.48 : 1 (53 px off each side) and resized to 2436 x 1644,
+  # no grading. Caption: DeepL, FR from "Scale model", DE from "Architectural model".
+  - src: ./images/model.jpg
+    size: full
+    caption: { fr: 'Maquette', en: 'Model', de: 'Architekturmodell' }
+    scale: '1:50'
+  # The two sections share one slide on the Work page, side by side, filling the same box as the
+  # landscape images (his ask, 21 Dec: "Can you put the two tower sections side by side so they fill
+  # up the same sort of space as the landscape images"); each file is unchanged, served as exported.
+  # The pair's caption from DeepL (asked as "Longitudinal and cross sections, 1:50", 21 Dec); each
+  # section keeps its own caption as its alt text.
+  - src: ./images/section-long.jpg
+    src2x: ./images/section-long@2x.jpg
+    size: half
+    pairCaption: { fr: 'Coupes longitudinales et transversales', en: 'Longitudinal and cross sections', de: 'Längs- und Querschnitte' }
+    caption: { fr: 'Coupe longitudinale', en: 'Longitudinal section', de: 'Längsschnitt' }
+    scale: '1:50'
+  - src: ./images/section-cross.jpg
+    src2x: ./images/section-cross@2x.jpg
+    size: half
+    caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
+    scale: '1:50'
+  - src: ./images/plan-lookout.jpg
+    src2x: ./images/plan-lookout@2x.jpg
+    size: full
+    caption: { fr: 'Plan d’étage du belvédère', en: 'Lookout plan', de: 'Grundriss der Aussichtsplattform' }
+    scale: '1:50'
   # View 5 (the tower's base) was taken off on 2 Dec with D3, when option 14 became the cover
   # (his words here: "publish 14, take the other two off"); since then option 14 is the tower's
   # only render. Its web file render-tower-base.jpg is in git history; the PNGs stay in
@@ -218,97 +314,6 @@ images:
   - src: ./images/render-interior.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
-  # Last on 31 Dec: colour matched to the exterior renderings, partway (his words in the model photo session: next to the
-  # renderings the model photos were "not the same vibe", then "Use partway instead"): the wood more muted, the
-  # background near neutral, deeper blacks, a fine grain. Same source name, size, crop and caption; md5 now 4ef98e25…,
-  # in /originals with _matched_1231. The versions below were on the site earlier on 31 Dec.
-  # Again 31 Dec, the wood slightly less yellow, the same correction on the three models, nothing else changed (his words
-  # in the website session: "make the wood slightly less yellow in color correction"). Same source name, size, crop and
-  # caption; md5 now 52a4fc00…, in /originals with _lessyellow_1231. The yellower one below was on the site 31 Dec.
-  # Since 31 Dec: the 1:50 model, the whole tower, the background extended to the sides for the site ("make a
-  # landscape version of the tower one by simply extending the background for the website"). Sent by the model photo session (his words there: "render
-  # them all 3 in full and send all the 3 landscape ones to the website session"). His own photograph of the
-  # physical basswood and steel model, cut out and set on a rendered steel stand in front of a rendered wall:
-  # not an untouched photograph. Renderings/Final_Renders/Routhierville_Model_1-50_Tower_landscape.png (8640 x 5760, md5
-  # 355af31b…), also in /originals; cropped centred to 1.48 : 1 (53 px off each side) and resized to 2436 x 1644,
-  # no grading. Caption: DeepL, FR from "Scale model", DE from "Architectural model".
-  - src: ./images/model.jpg
-    size: full
-    caption: { fr: 'Maquette', en: 'Model', de: 'Architekturmodell' }
-    scale: '1:50'
-  # Last on 31 Dec: colour matched to the exterior renderings, partway (his words in the model photo session: next to the
-  # renderings the model photos were "not the same vibe", then "Use partway instead"): the wood more muted, the
-  # background near neutral, deeper blacks, a fine grain. Same source name, size, crop and caption; md5 now f3cff87b…,
-  # in /originals with _matched_1231. The versions below were on the site earlier on 31 Dec.
-  # Again 31 Dec, the site model again (his words in the model photo session: "Looks good. Send to the website
-  # session and the PDF session."): the tower, the station and the inn's ten blocks in a soft gray oiled wood, so they
-  # stand out from the village and the bridge; the inn's blocks redrawn. The rest of the photo, the crop and the caption are
-  # unchanged. Same source name, md5 now d4e6f6bf…, in /originals as site/renders/..._photo_graywood_1231.png.
-  # The version below was on the site 31 Dec.
-  # Since 31 Dec: the 1:1000 site model, his photograph of the physical model (sand, nails, wood blocks), sent by the
-  # model photo session (his words there: "Can you also send the site model photo to the website and PDF session?").
-  # The inn's ten blocks were added digitally, at the river's edge as he asked there, not survey-accurate.
-  # Renderings/Final_Renders/Routhierville_SiteModel_1-1000.png (3968 x 5952, upright, md5 702384f2…), in /originals
-  # as site/renders/Routhierville_SiteModel_1-1000_photo_1231.png. Too tall for one horizontal crop with every
-  # building, so each project has its own, full width, 1.48 : 1, the tower in its forest (rows 141 to 2819), resized to
-  # 2436 x 1644, no grading. Caption: DeepL, FR from "Site model", DE from "Terrain model, 1:1000".
-  - src: ./images/site-model.jpg
-    size: full
-    caption: { fr: 'Maquette du site', en: 'Site model', de: 'Geländemodell' }
-    scale: '1:1000'
-  # Since 11 Dec (his "Publish everything" in the website session, with the four projects): the site plan with only this
-  # building in black, the other two drawn as the existing houses, no numbered circles, no legend (his words
-  # in the website projects restructure session, 10 Dec: "we're going to take the site plan and site sections
-  # and we're going to distribute them to the 3 buildings"). Drawings/Website_PerBuilding/
-  # Plan_RouthiervilleSite_tower_A1_1-1000.pdf (QGIS, A1, 600 dpi, round 2 of 10 Dec 23:59: the station's and
-  # tower's outlines from the current 3D), exported by export_web.py (Site_Plan_Tower) to the QGIS map
-  # frame like the site plan, copied unchanged; also in /originals. Caption and scale as the site plan on
-  # the old Aménagement page (to confirm with him). Placed first among the drawings (his call to make).
-  - src: ./images/site-plan.jpg
-    src2x: ./images/site-plan@2x.jpg
-    size: full
-    caption: { fr: 'Plan d’ensemble', en: 'Site plan', de: 'Lageplan' }
-    scale: '1:1000'
-  # Since 11 Dec (his "Publish both" in the website session): the site sections with only this building in black, the other
-  # buildings white with a 0.18 outline, no numbered circles or legend (his words, website session: "Where are the
-  # site sections?" / "Fucking started in Rhino."); the key plan with only this building black and the inn's current
-  # volumes ("The inn in the key needs to be updated as well with the most recent volume." / "In the key, also make sure
-  # that we're only putting in black the building that we're referencing."); the dashed sightline only on the tower's
-  # section B ("The dashed line that connects the road to the tower top should only be visible in Musée de la Foresterie
-  # site section B.").
-  # Printed from the drawing set's own layouts by Drawings/scripts/pipeline/runner_sitesec_focus_dec11.py
-  # (Drawings/Website_PerBuilding/Section_SiteA_tower_A1_1-1000.pdf, Section_SiteB_tower_A1_1-1000.pdf), exported by export_web.py (Site_Section_A_Tower, Site_Section_B_Tower), copied unchanged;
-  # also in /originals. Captions as the combined site sections had (DeepL), after the site plan. Section A taken off
-  # on 11 Dec (below).
-  # Since 11 Dec (his "Publish" in the website session): one site section per page, captioned without a letter (his words, website
-  # session: "Only include site section B on the tower page. And when we only have one section now per project, we
-  # don't have to call it A and B, just call it site section."); FR/DE from DeepL ("Section through the site").
-  - src: ./images/site-section-b.jpg
-    src2x: ./images/site-section-b@2x.jpg
-    size: full
-    caption: { fr: 'Coupe transversale du site', en: 'Site section', de: 'Schnitt durch das Gelände' }
-    scale: '1:1000'
-  - src: ./images/plan-lookout.jpg
-    src2x: ./images/plan-lookout@2x.jpg
-    size: full
-    caption: { fr: 'Plan d’étage du belvédère', en: 'Lookout plan', de: 'Grundriss der Aussichtsplattform' }
-    scale: '1:50'
-  # The two sections share one slide on the Work page, side by side, filling the same box as the
-  # landscape images (his ask, 21 Dec: "Can you put the two tower sections side by side so they fill
-  # up the same sort of space as the landscape images"); each file is unchanged, served as exported.
-  # The pair's caption from DeepL (asked as "Longitudinal and cross sections, 1:50", 21 Dec); each
-  # section keeps its own caption as its alt text.
-  - src: ./images/section-long.jpg
-    src2x: ./images/section-long@2x.jpg
-    size: half
-    pairCaption: { fr: 'Coupes longitudinales et transversales', en: 'Longitudinal and cross sections', de: 'Längs- und Querschnitte' }
-    caption: { fr: 'Coupe longitudinale', en: 'Longitudinal section', de: 'Längsschnitt' }
-    scale: '1:50'
-  - src: ./images/section-cross.jpg
-    src2x: ./images/section-cross@2x.jpg
-    size: half
-    caption: { fr: 'Coupe transversale', en: 'Cross section', de: 'Querschnitt' }
-    scale: '1:50'
   # The 1:10 bay section (10-13 Dec, last version round 11 of 10 Dec) came off on 13 Dec.
   # His words in the inn drawings session ("Inn: wider wall cap, 1:10 section across the walls"), 13 Dec: "send it to the
   # presentation session and website session to replace the current 1:10. remove the 1:10 drawings of the tower and station on

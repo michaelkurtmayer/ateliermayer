@@ -64,6 +64,10 @@ Michael's rules for this site. They hold in every session; see README.md for how
   taken off on his ask, 21 Dec). On phones the images run edge to edge, right under
   the header, as the About photo (his ask, 21 Dec), and all this sits under the image, at the
   margin.
+- Order of a project's images (his ask, 31 Dec): from zoomed out to zoomed in, images and drawings interspersed ("so it's
+  not so drawing heavy at the back and image heavy at the front"): the cover, site plan, site model, site section, 1:50
+  model, then the 1:50 sections and plans with the renderings between them, each interior after its plan, the 1:10
+  details, the spruce graph last.
 - No project pages (taken off on his "Remove them", 21 Dec): the Work page shows each project
   whole. Their old addresses open the Work page at the project.
 - Simplicity first (reference: Pelletier de Fontenay; layout after the Zumthor Ferienhäuser site).
