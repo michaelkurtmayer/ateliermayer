@@ -33,13 +33,12 @@
   /* One box for every image on the Work and About pages, 1.4818 : 1, the renders' and drawing
      sheets' proportions (his ask, 21 Dec: "I want all of the representation to fit in the same
      bounding box, have the same aspect ratio", then "crop the photo in the About section as well to
-     match this"). At most --box-max wide since 31 Dec (his ask: "I want all the photos on the
-     website to have a smaller max size. So that includes the about photo and then all the photos on
-     the work page"; it was up to 742 px, 703 on a 1440 x 900 screen). --box-h is its height: less
-     if the window is low, to fit below the header, or narrow, to leave room for the Work page's
-     right arrow. */
-  --box-max: 560px;
-  --box-h: min(var(--box-max) / 1.4818, 44vw / 1.321, var(--img-h), 100svh - var(--header) - 20px,
+     match this"). This is its height: as tall as the About photo was before it was cropped (its
+     width, 44 % of the window at most 662 px, over its proportions, 1.321, and fitting below the
+     header; "as big as the one on the about page", 21 Dec), less if the window is narrow, to leave
+     room for the Work page's right arrow. (A 560 px maximum was tried on 31 Dec and taken back the
+     same day: "I want the images to go larger again. Back to the original size.") */
+  --box-h: min(min(44vw, 662px, min(var(--img-h), 100svh - var(--header) - 20px) * 1.321) / 1.321,
     ((100vw - 2 * var(--margin)) * 2 / 3 - 80px) / 1.4818);
 }
 
