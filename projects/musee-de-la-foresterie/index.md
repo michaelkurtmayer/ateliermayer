@@ -218,6 +218,10 @@ images:
   - src: ./images/render-interior.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Last on 31 Dec: colour matched to the exterior renderings, partway (his words in the model photo session: next to the
+  # renderings the model photos were "not the same vibe", then "Use partway instead"): the wood more muted, the
+  # background near neutral, deeper blacks, a fine grain. Same source name, size, crop and caption; md5 now 4ef98e25…,
+  # in /originals with _matched_1231. The versions below were on the site earlier on 31 Dec.
   # Again 31 Dec, the wood slightly less yellow, the same correction on the three models, nothing else changed (his words
   # in the website session: "make the wood slightly less yellow in color correction"). Same source name, size, crop and
   # caption; md5 now 52a4fc00…, in /originals with _lessyellow_1231. The yellower one below was on the site 31 Dec.
@@ -232,7 +236,11 @@ images:
     size: full
     caption: { fr: 'Maquette', en: 'Model', de: 'Architekturmodell' }
     scale: '1:50'
-  # Again 31 Dec, the site model's final version (his words in the model photo session: "Looks good. Send to the website
+  # Last on 31 Dec: colour matched to the exterior renderings, partway (his words in the model photo session: next to the
+  # renderings the model photos were "not the same vibe", then "Use partway instead"): the wood more muted, the
+  # background near neutral, deeper blacks, a fine grain. Same source name, size, crop and caption; md5 now f3cff87b…,
+  # in /originals with _matched_1231. The versions below were on the site earlier on 31 Dec.
+  # Again 31 Dec, the site model again (his words in the model photo session: "Looks good. Send to the website
   # session and the PDF session."): the tower, the station and the inn's ten blocks in a soft gray oiled wood, so they
   # stand out from the village and the bridge; the inn's blocks redrawn. The rest of the photo, the crop and the caption are
   # unchanged. Same source name, md5 now d4e6f6bf…, in /originals as site/renders/..._photo_graywood_1231.png.
