@@ -232,6 +232,11 @@ images:
     size: full
     caption: { fr: 'Maquette', en: 'Model', de: 'Architekturmodell' }
     scale: '1:50'
+  # Again 31 Dec, the site model's final version (his words in the model photo session: "Looks good. Send to the website
+  # session and the PDF session."): the tower, the station and the inn's ten blocks in a soft gray oiled wood, so they
+  # stand out from the village and the bridge; the inn's blocks redrawn. The rest of the photo, the crop and the caption are
+  # unchanged. Same source name, md5 now d4e6f6bf…, in /originals as site/renders/..._photo_graywood_1231.png.
+  # The version below was on the site 31 Dec.
   # Since 31 Dec: the 1:1000 site model, his photograph of the physical model (sand, nails, wood blocks), sent by the
   # model photo session (his words there: "Can you also send the site model photo to the website and PDF session?").
   # The inn's ten blocks were added digitally, at the river's edge as he asked there, not survey-accurate.
