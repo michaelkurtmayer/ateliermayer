@@ -320,8 +320,13 @@ images:
   # A5 spread, run_build_wood_buildings.py), exported whole by export_web.py (Diagram_WoodAvailability_Tower); also in /originals.
   # Caption and credit as the combined diagram had them (his caption, his "épinette"). Last in the project since
   # 11 Dec (his words: "The diagram should go at the very last in each project", then "Publish"; was after the site section).
-  - src: ./images/diagram-wood-availability.jpg
-    src2x: ./images/diagram-wood-availability@2x.jpg
+  # Since 31 Dec: the same diagram without the small ticks along the top, cropped close to the graph (1.72 : 1), so it is as
+  # wide as the image box (his words in the library book session: "a little cleaner and takes up a larger portion of the
+  # bounding box"). Data, marks, counts, caption and credit unchanged. Drawings/Wood_Supply_Demand/Clean_2026-12-31/
+  # Diagram_WoodAvailability_tower_clean.png (5960 x 3464, md5 74af0ef7…), served as sent (@2x) with a half-size copy, both
+  # PNG; also in /originals. The JPEGs of the whole A5 page, on the site 11-31 Dec, are in git up to 2d0d10c.
+  - src: ./images/diagram-wood-availability.png
+    src2x: ./images/diagram-wood-availability@2x.png
     size: full
     caption: { fr: 'Disponibilité d’épinette dans un rayon de 20 km de Routhierville', en: 'Spruce availability within 20 km of Routhierville', de: 'Verfügbarkeit von Fichtenholz im Umkreis von 20 km um Routhierville' }
     credit:
