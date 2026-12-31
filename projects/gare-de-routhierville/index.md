@@ -257,6 +257,9 @@ images:
   - src: ./images/render-interior-upper.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Again 31 Dec, the wood slightly less yellow, the same correction on the three models, nothing else changed (his words
+  # in the website session: "make the wood slightly less yellow in color correction"). Same source name, size, crop and
+  # caption; md5 now 0fe82ac4…, in /originals with _lessyellow_1231. The yellower one below was on the site 31 Dec.
   # Since 31 Dec: the 1:50 model, the whole station. Sent by the model photo session (his words there: "render
   # them all 3 in full and send all the 3 landscape ones to the website session"). His own photograph of the
   # physical basswood and steel model, cut out and set on a rendered steel stand in front of a rendered wall:
@@ -267,6 +270,17 @@ images:
     size: full
     caption: { fr: 'Maquette', en: 'Model', de: 'Architekturmodell' }
     scale: '1:50'
+  # Since 31 Dec: the 1:1000 site model, his photograph of the physical model (sand, nails, wood blocks), sent by the
+  # model photo session (his words there: "Can you also send the site model photo to the website and PDF session?").
+  # The inn's ten blocks were added digitally, at the river's edge as he asked there, not survey-accurate.
+  # Renderings/Final_Renders/Routhierville_SiteModel_1-1000.png (3968 x 5952, upright, md5 702384f2…), in /originals
+  # as site/renders/Routhierville_SiteModel_1-1000_photo_1231.png. Too tall for one horizontal crop with every
+  # building, so each project has its own, full width, 1.48 : 1, the station, the inn, the village and the bridge (rows 2731 to 5409), resized to
+  # 2436 x 1644, no grading. Caption: DeepL, FR from "Site model", DE from "Terrain model, 1:1000".
+  - src: ./images/site-model.jpg
+    size: full
+    caption: { fr: 'Maquette du site', en: 'Site model', de: 'Geländemodell' }
+    scale: '1:1000'
   # Since 11 Dec (his "Publish everything" in the website session, with the four projects): the site plan with only this
   # building in black, the other two drawn as the existing houses, no numbered circles, no legend (his words
   # in the website projects restructure session, 10 Dec: "we're going to take the site plan and site sections
