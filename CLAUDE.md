@@ -43,7 +43,8 @@ Michael's rules for this site. They hold in every session; see README.md for how
   cropped off), so drawings and renders line up. Horizontal only on the site since 21 Dec (his
   ask: "I want all of the representation to fit in the same bounding box, have the same aspect
   ratio"): every image on the Work and About pages fills one 1.48 : 1 box, the same size and place
-  on both pages (on phones edge to edge, his "I still want the images to go edge to edge on
+  on both pages, at most 560 px wide since 31 Dec (his ask: "a smaller max size"; `--box-max` in
+  global.css, it was up to 742 px) (on phones edge to edge, his "I still want the images to go edge to edge on
   mobile"); upright drawings go two side by side in one slide (the tower's two sections), upright
   renders come off (the station's west end, 21 Dec); the About photo is cropped centred to it in
   CSS (the file stays whole). The web copies are cropped from the full renders, centred (e.g. 2436 × 1644);
