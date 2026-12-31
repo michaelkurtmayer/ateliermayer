@@ -145,6 +145,12 @@ images:
   - src: ./images/render-shore.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Since 31 Dec: view 54 in soft early-morning light, a plain Blender Cycles render with his picked colour correction
+  # ("2b") in it: no flash, no FLUX. Sent by the inn interior rendering session (his words there: "Send it to the website
+  # in PDF session as is. I don't even think we need to send it through Black Forest Labs."). Same camera and frame.
+  # inn54_towersky_2b.png, 5000 x 3532, md5 31edfe76…, in /originals as inn54_towersky_2b_1231.png; cropped centred to
+  # 1.48 : 1 (79 px off the top and bottom) and resized to 2436 x 1644 (JPEG quality 90, 4:4:4), no grading here. Same
+  # file name and caption. The picture before it (commit a962f8b):
   # Since 11 Dec, night (his words in the interiors session: "but can we use the one with the white bedding"; then
   # "Publish" in the website session): view 54 as below with the bedding whiter and a small orange speck on
   # the near duvet gone: film_inn54bed_whitebed …6012b0_v1_demag (md5 3f20bf82…). Sent by the interior renderings
