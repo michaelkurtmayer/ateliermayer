@@ -257,6 +257,16 @@ images:
   - src: ./images/render-interior-upper.jpg
     size: full
     caption: { fr: 'Perspective', en: 'Perspective', de: 'Perspektive' }
+  # Since 31 Dec: the 1:50 model, the whole station. Sent by the model photo session (his words there: "render
+  # them all 3 in full and send all the 3 landscape ones to the website session"). His own photograph of the
+  # physical basswood and steel model, cut out and set on a rendered steel stand in front of a rendered wall:
+  # not an untouched photograph. Renderings/Final_Renders/Routhierville_Model_1-50_Station.png (6000 x 4000, md5
+  # 61da7e9d…), also in /originals; cropped centred to 1.48 : 1 (37 px off each side) and resized to 2436 x 1644,
+  # no grading. Caption: DeepL, FR from "Scale model", DE from "Architectural model".
+  - src: ./images/model.jpg
+    size: full
+    caption: { fr: 'Maquette', en: 'Model', de: 'Architekturmodell' }
+    scale: '1:50'
   # Since 11 Dec (his "Publish everything" in the website session, with the four projects): the site plan with only this
   # building in black, the other two drawn as the existing houses, no numbered circles, no legend (his words
   # in the website projects restructure session, 10 Dec: "we're going to take the site plan and site sections
