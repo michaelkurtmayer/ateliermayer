@@ -325,6 +325,12 @@ images:
   # bounding box"). Data, marks, counts, caption and credit unchanged. Drawings/Wood_Supply_Demand/Clean_2026-12-31/
   # Diagram_WoodAvailability_tower_clean.png (5960 x 3464, md5 74af0ef7…), served as sent (@2x) with a half-size copy, both
   # PNG; also in /originals. The JPEGs of the whole A5 page, on the site 11-31 Dec, are in git up to 2d0d10c.
+  # Later on 31 Dec: redrawn in the image box's proportions (1.4818 : 1), with no white band below (his words: "There seems to
+  # be like a very large white band below the spruce diagrams on the website"), the same white border on all four sides (27 px
+  # at 640, 16 px on a phone, the text's margin: "there should be some consistent border around it") and, along the bottom,
+  # "only the ones at 1 meter, 2 meter, 3 meter, etc.". Not stretched: the same script and data (wood_export_rhino.py linear
+  # nostipple stipplefill, the frame 17.06 mm taller), printed in Rhino at 600 dpi; same marks, counts and text.
+  # tower: 6465 x 4363, md5 2e5676a1…, with a half-size copy; PNG, PDF and 3dm in /originals (.._web_2026-12-31).
   - src: ./images/diagram-wood-availability.png
     src2x: ./images/diagram-wood-availability@2x.png
     size: full
